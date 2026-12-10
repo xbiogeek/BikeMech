@@ -15,5 +15,21 @@
 <footer>Guidance only. If you are unsure about a safety-critical repair, ask your teacher before riding.</footer>
 <script src="js/engine.js"></script>
 <script src="js/app.js"></script>
+<script>
+// Diagnostic: if the app is still "Loading" after 2s, report which files can't be fetched.
+setTimeout(function () {
+  var app = document.getElementById("app");
+  if (!app || app.textContent.indexOf("Loading") !== 0) return;
+  var files = ["css/style.css", "js/engine.js", "js/app.js", "data/mentor-data.json"], problems = [];
+  Promise.all(files.map(function (f) {
+    return fetch(f).then(function (r) { if (!r.ok) problems.push(f + " (HTTP " + r.status + ")"); })
+                   .catch(function () { problems.push(f + " (failed to load)"); });
+  })).then(function () {
+    app.textContent = problems.length
+      ? "The app could not start. Missing or unreachable: " + problems.join(", ")
+      : "All files loaded but the app did not start. Open the browser console (F12) and look for a red error.";
+  });
+}, 2000);
+</script>
 </body>
 </html>
