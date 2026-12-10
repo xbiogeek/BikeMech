@@ -93,7 +93,7 @@
       h("div", { class: "row" },
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { const last = flow.history.pop(); flow.current = last.qid; viewSymptom(id); } }, "\u2190 Previous question") : null,
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { flow = null; viewSymptom(id); } }, "Start over") : null),
-      s.infoQuestions.length ? h("details", { class: "panel" }, h("summary", {}, "Other things worth checking on this bike"),
+      s.infoQuestions.length ? h("div", { class: "panel" }, h("h3", {}, "Other things worth checking on this bike"),
         h("ul", {}, s.infoQuestions.map(i => h("li", {}, data.questions[i].text)))) : null);
   }
 
