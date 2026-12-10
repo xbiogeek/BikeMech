@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "BikeShop_Database.xlsx"
+src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "BikeShopDatabaseV06.xlsx"
 out = ROOT / "data" / "mentor-data.json"
 
 x = pd.read_excel(src, sheet_name=None, dtype=str)
