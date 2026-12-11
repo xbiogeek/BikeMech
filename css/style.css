@@ -59,3 +59,10 @@ footer { text-align:center; color:var(--muted); font-size:.8rem; padding:20px 16
 .yt-links a { display:block; padding:12px 14px; min-height:48px; border:1px solid var(--line); border-radius:8px; background:var(--bg);
   color:var(--fg); text-decoration:none; font-weight:600; }
 .yt-links a:hover { border-color:var(--accent); }
+
+/* Detailed step text */
+.step-text { display:block; }
+.step-text strong { display:block; }
+.step-detail { display:block; color:var(--muted); font-size:.95rem; margin-top:2px; }
+.steps-list input:checked + .step-text strong { text-decoration:line-through; color:var(--muted); }
+.steps-list input:checked + .step-text { text-decoration:none; }
