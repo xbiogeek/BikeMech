@@ -6,17 +6,16 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR001-Q02",
-      "infoQuestions": [
-        "BR001-Q01"
-      ],
+      "entry": "BR001-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D001",
         "BR-D002",
         "BR-D007",
         "BR-D009",
         "BR-D011",
-        "BR-D020"
+        "BR-D020",
+        "DX-REVIEW"
       ]
     },
     {
@@ -25,16 +24,15 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR002-Q02",
-      "infoQuestions": [
-        "BR002-Q01"
-      ],
+      "entry": "BR002-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D002",
         "BR-D003",
         "BR-D012",
         "BR-D013",
-        "BR-D016"
+        "BR-D016",
+        "DX-REVIEW"
       ]
     },
     {
@@ -43,16 +41,15 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR003-Q02",
-      "infoQuestions": [
-        "BR003-Q01",
-        "BR003-Q04"
-      ],
+      "entry": "BR003-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D004",
         "BR-D005",
         "BR-D006",
-        "BR-D014"
+        "BR-D014",
+        "WT-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -61,15 +58,15 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR004-Q02",
-      "infoQuestions": [
-        "BR004-Q01",
-        "BR004-Q03"
-      ],
+      "entry": "BR004-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D005",
         "BR-D004",
-        "BR-D011"
+        "BR-D011",
+        "BR-D012",
+        "WT-D012",
+        "DX-REVIEW"
       ]
     },
     {
@@ -78,15 +75,15 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR005-Q01",
-      "infoQuestions": [
-        "BR005-Q02"
-      ],
+      "entry": "BR005-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D001",
         "BR-D007",
         "BR-D009",
-        "BR-D010"
+        "BR-D010",
+        "BR-D020",
+        "DX-REVIEW"
       ]
     },
     {
@@ -95,16 +92,15 @@
       "category": "Brakes",
       "subcategory": "Disc Brakes",
       "level": "Beginner",
-      "entry": "BR006-Q02",
-      "infoQuestions": [
-        "BR006-Q01",
-        "BR006-Q05"
-      ],
+      "entry": "BR006-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D008",
         "BR-D014",
         "BR-D015",
-        "BR-D006"
+        "BR-D006",
+        "BR-D019",
+        "DX-REVIEW"
       ]
     },
     {
@@ -147,15 +143,14 @@
       "category": "Brakes",
       "subcategory": "Hydraulic",
       "level": "Intermediate",
-      "entry": "BR009-Q02",
-      "infoQuestions": [
-        "BR009-Q01",
-        "BR009-Q05"
-      ],
+      "entry": "BR009-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D009",
         "BR-D010",
-        "BR-D014"
+        "BR-D014",
+        "BR-D001",
+        "DX-REVIEW"
       ]
     },
     {
@@ -181,14 +176,14 @@
       "category": "Brakes",
       "subcategory": "Hydraulic",
       "level": "Intermediate",
-      "entry": "BR011-Q01",
-      "infoQuestions": [
-        "BR011-Q05"
-      ],
+      "entry": "BR011-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D013",
         "BR-D011",
-        "BR-D012"
+        "BR-D012",
+        "BR-D020",
+        "DX-REVIEW"
       ]
     },
     {
@@ -197,14 +192,12 @@
       "category": "Brakes",
       "subcategory": "Hydraulic",
       "level": "Advanced",
-      "entry": "BR012-Q01",
-      "infoQuestions": [
-        "BR012-Q04",
-        "BR012-Q05"
-      ],
+      "entry": "BR012-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D010",
-        "BR-D014"
+        "BR-D014",
+        "DX-REVIEW"
       ]
     },
     {
@@ -246,15 +239,17 @@
       "category": "Brakes",
       "subcategory": "Rim Brakes",
       "level": "Intermediate",
-      "entry": "BR015-Q02",
-      "infoQuestions": [
-        "BR015-Q01"
-      ],
+      "entry": "BR015-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "BR-D005",
         "BR-D006",
         "BR-D017",
-        "BR-D020"
+        "BR-D020",
+        "BR-D018",
+        "SC-D001",
+        "WT-D012",
+        "DX-REVIEW"
       ]
     },
     {
@@ -263,15 +258,15 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Beginner",
-      "entry": "SH001-Q02",
-      "infoQuestions": [
-        "SH001-Q01"
-      ],
+      "entry": "SH001-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D001",
         "SH-D005",
         "SH-D006",
-        "SH-D003"
+        "SH-D003",
+        "SH-D016",
+        "DX-REVIEW"
       ]
     },
     {
@@ -280,16 +275,14 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Beginner",
-      "entry": "SH002-Q02",
-      "infoQuestions": [
-        "SH002-Q01",
-        "SH002-Q05"
-      ],
+      "entry": "SH002-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D002",
         "SH-D007",
         "SH-D003",
-        "SH-D019"
+        "SH-D019",
+        "DX-REVIEW"
       ]
     },
     {
@@ -298,16 +291,15 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Beginner",
-      "entry": "SH003-Q02",
-      "infoQuestions": [
-        "SH003-Q01",
-        "SH003-Q05"
-      ],
+      "entry": "SH003-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D001",
         "SH-D003",
         "SH-D004",
-        "SH-D012"
+        "SH-D012",
+        "SH-D011",
+        "DX-REVIEW"
       ]
     },
     {
@@ -316,15 +308,14 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Beginner",
-      "entry": "SH004-Q02",
-      "infoQuestions": [
-        "SH004-Q01",
-        "SH004-Q05"
-      ],
+      "entry": "SH004-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D003",
         "SH-D004",
-        "SH-D019"
+        "SH-D019",
+        "SH-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -350,17 +341,15 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Intermediate",
-      "entry": "SH006-Q03",
-      "infoQuestions": [
-        "SH006-Q01",
-        "SH006-Q02"
-      ],
+      "entry": "SH006-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D005",
         "SH-D008",
         "SH-D009",
         "SH-D017",
-        "SH-D003"
+        "SH-D003",
+        "DX-REVIEW"
       ]
     },
     {
@@ -369,16 +358,15 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Intermediate",
-      "entry": "SH007-Q02",
-      "infoQuestions": [
-        "SH007-Q01",
-        "SH007-Q05"
-      ],
+      "entry": "SH007-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D005",
         "SH-D003",
         "SH-D004",
-        "SH-D017"
+        "SH-D017",
+        "WT-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -404,16 +392,16 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Beginner",
-      "entry": "SH009-Q02",
-      "infoQuestions": [
-        "SH009-Q01",
-        "SH009-Q05"
-      ],
+      "entry": "SH009-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D018",
         "SH-D020",
         "SH-D008",
-        "SH-D017"
+        "SH-D017",
+        "DT-D020",
+        "SH-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -422,16 +410,15 @@
       "category": "Shifting",
       "subcategory": "Rear Derailleur",
       "level": "Intermediate",
-      "entry": "SH010-Q02",
-      "infoQuestions": [
-        "SH010-Q01",
-        "SH010-Q05"
-      ],
+      "entry": "SH010-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D003",
         "SH-D004",
         "SH-D005",
-        "SH-D017"
+        "SH-D017",
+        "SH-D019",
+        "DX-REVIEW"
       ]
     },
     {
@@ -440,15 +427,14 @@
       "category": "Shifting",
       "subcategory": "Front Derailleur",
       "level": "Beginner",
-      "entry": "SH011-Q02",
-      "infoQuestions": [
-        "SH011-Q01",
-        "SH011-Q05"
-      ],
+      "entry": "SH011-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D001",
         "SH-D014",
-        "SH-D007"
+        "SH-D007",
+        "SH-D015",
+        "DX-REVIEW"
       ]
     },
     {
@@ -465,7 +451,8 @@
       "possibleDiagnoses": [
         "SH-D003",
         "SH-D006",
-        "SH-D014"
+        "SH-D014",
+        "SH-D015"
       ]
     },
     {
@@ -491,14 +478,15 @@
       "category": "Shifting",
       "subcategory": "Front Derailleur",
       "level": "Intermediate",
-      "entry": "SH014-Q02",
-      "infoQuestions": [
-        "SH014-Q01"
-      ],
+      "entry": "SH014-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SH-D006",
         "SH-D014",
-        "SH-D008"
+        "SH-D008",
+        "SH-D013",
+        "DT-D003",
+        "DX-REVIEW"
       ]
     },
     {
@@ -524,16 +512,15 @@
       "category": "Wheels & Tires",
       "subcategory": "Flats",
       "level": "Beginner",
-      "entry": "WT001-Q02",
-      "infoQuestions": [
-        "WT001-Q01",
-        "WT001-Q05"
-      ],
+      "entry": "WT001-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D001",
         "WT-D003",
         "WT-D004",
-        "WT-D005"
+        "WT-D005",
+        "WT-D002",
+        "DX-REVIEW"
       ]
     },
     {
@@ -542,16 +529,15 @@
       "category": "Wheels & Tires",
       "subcategory": "Flats",
       "level": "Beginner",
-      "entry": "WT002-Q02",
-      "infoQuestions": [
-        "WT002-Q01",
-        "WT002-Q05"
-      ],
+      "entry": "WT002-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D001",
         "WT-D003",
         "WT-D004",
-        "WT-D005"
+        "WT-D005",
+        "WT-D007",
+        "DX-REVIEW"
       ]
     },
     {
@@ -560,15 +546,15 @@
       "category": "Wheels & Tires",
       "subcategory": "Flats",
       "level": "Intermediate",
-      "entry": "WT003-Q01",
-      "infoQuestions": [
-        "WT003-Q05"
-      ],
+      "entry": "WT003-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D001",
         "WT-D002",
         "WT-D005",
-        "WT-D007"
+        "WT-D007",
+        "WT-D019",
+        "DX-REVIEW"
       ]
     },
     {
@@ -577,15 +563,12 @@
       "category": "Wheels & Tires",
       "subcategory": "Flats",
       "level": "Intermediate",
-      "entry": "WT004-Q03",
-      "infoQuestions": [
-        "WT004-Q01",
-        "WT004-Q02",
-        "WT004-Q05"
-      ],
+      "entry": "WT004-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D003",
-        "WT-D004"
+        "WT-D004",
+        "DX-REVIEW"
       ]
     },
     {
@@ -594,15 +577,14 @@
       "category": "Wheels & Tires",
       "subcategory": "Flats",
       "level": "Advanced",
-      "entry": "WT005-Q02",
-      "infoQuestions": [
-        "WT005-Q01",
-        "WT005-Q05"
-      ],
+      "entry": "WT005-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D006",
         "WT-D008",
-        "WT-D020"
+        "WT-D020",
+        "WT-D007",
+        "DX-REVIEW"
       ]
     },
     {
@@ -645,15 +627,14 @@
       "category": "Wheels & Tires",
       "subcategory": "Tire",
       "level": "Beginner",
-      "entry": "WT008-Q03",
-      "infoQuestions": [
-        "WT008-Q01",
-        "WT008-Q02"
-      ],
+      "entry": "WT008-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D012",
         "WT-D017",
-        "WT-D011"
+        "WT-D011",
+        "WT-D021",
+        "DX-REVIEW"
       ]
     },
     {
@@ -686,7 +667,8 @@
       "possibleDiagnoses": [
         "WT-D001",
         "WT-D003",
-        "WT-D005"
+        "WT-D005",
+        "WT-D007"
       ]
     },
     {
@@ -695,16 +677,16 @@
       "category": "Wheels & Tires",
       "subcategory": "Wheel",
       "level": "Intermediate",
-      "entry": "WT011-Q02",
-      "infoQuestions": [
-        "WT011-Q01",
-        "WT011-Q05"
-      ],
+      "entry": "WT011-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D010",
         "WT-D011",
         "WT-D012",
-        "WT-D017"
+        "WT-D017",
+        "WT-D013",
+        "WT-D015",
+        "DX-REVIEW"
       ]
     },
     {
@@ -729,15 +711,13 @@
       "category": "Wheels & Tires",
       "subcategory": "Wheel",
       "level": "Intermediate",
-      "entry": "WT013-Q01",
-      "infoQuestions": [
-        "WT013-Q03",
-        "WT013-Q04",
-        "WT013-Q05"
-      ],
+      "entry": "WT013-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D010",
-        "WT-D011"
+        "WT-D011",
+        "WT-D018",
+        "DX-REVIEW"
       ]
     },
     {
@@ -763,15 +743,14 @@
       "category": "Wheels & Tires",
       "subcategory": "Hub",
       "level": "Advanced",
-      "entry": "WT015-Q02",
-      "infoQuestions": [
-        "WT015-Q01",
-        "WT015-Q05"
-      ],
+      "entry": "WT015-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "WT-D013",
         "WT-D014",
-        "WT-D016"
+        "WT-D016",
+        "WT-D015",
+        "DX-REVIEW"
       ]
     },
     {
@@ -780,16 +759,15 @@
       "category": "Drivetrain",
       "subcategory": "Chain",
       "level": "Beginner",
-      "entry": "DT001-Q03",
-      "infoQuestions": [
-        "DT001-Q01",
-        "DT001-Q02"
-      ],
+      "entry": "DT001-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D001",
         "DT-D002",
         "DT-D003",
-        "DT-D015"
+        "DT-D015",
+        "SH-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -815,14 +793,13 @@
       "category": "Drivetrain",
       "subcategory": "Chain",
       "level": "Beginner",
-      "entry": "DT003-Q03",
-      "infoQuestions": [
-        "DT003-Q01",
-        "DT003-Q02"
-      ],
+      "entry": "DT003-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D005",
-        "DT-D019"
+        "DT-D019",
+        "DT-D004",
+        "DX-REVIEW"
       ]
     },
     {
@@ -831,14 +808,15 @@
       "category": "Drivetrain",
       "subcategory": "Chain",
       "level": "Beginner",
-      "entry": "DT004-Q02",
-      "infoQuestions": [
-        "DT004-Q01"
-      ],
+      "entry": "DT004-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D005",
         "DT-D001",
-        "DT-D014"
+        "DT-D014",
+        "DT-D019",
+        "DT-D006",
+        "DX-REVIEW"
       ]
     },
     {
@@ -863,14 +841,12 @@
       "category": "Drivetrain",
       "subcategory": "Cassette",
       "level": "Intermediate",
-      "entry": "DT006-Q01",
-      "infoQuestions": [
-        "DT006-Q04",
-        "DT006-Q05"
-      ],
+      "entry": "DT006-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D002",
-        "DT-D017"
+        "DT-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -879,15 +855,12 @@
       "category": "Drivetrain",
       "subcategory": "Cassette",
       "level": "Advanced",
-      "entry": "DT007-Q01",
-      "infoQuestions": [
-        "DT007-Q03",
-        "DT007-Q04",
-        "DT007-Q05"
-      ],
+      "entry": "DT007-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D018",
-        "DT-D017"
+        "DT-D017",
+        "DX-REVIEW"
       ]
     },
     {
@@ -896,14 +869,12 @@
       "category": "Drivetrain",
       "subcategory": "Chainring",
       "level": "Advanced",
-      "entry": "DT008-Q01",
-      "infoQuestions": [
-        "DT008-Q03",
-        "DT008-Q05"
-      ],
+      "entry": "DT008-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D007",
-        "DT-D008"
+        "DT-D008",
+        "DX-REVIEW"
       ]
     },
     {
@@ -912,14 +883,12 @@
       "category": "Drivetrain",
       "subcategory": "Crankset",
       "level": "Intermediate",
-      "entry": "DT009-Q02",
-      "infoQuestions": [
-        "DT009-Q01",
-        "DT009-Q04"
-      ],
+      "entry": "DT009-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D008",
-        "DT-D010"
+        "DT-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -936,7 +905,8 @@
       "possibleDiagnoses": [
         "DT-D008",
         "DT-D009",
-        "DT-D010"
+        "DT-D010",
+        "DT-D012"
       ]
     },
     {
@@ -945,15 +915,16 @@
       "category": "Drivetrain",
       "subcategory": "Bottom Bracket",
       "level": "Intermediate",
-      "entry": "DT011-Q03",
-      "infoQuestions": [
-        "DT011-Q01",
-        "DT011-Q02"
-      ],
+      "entry": "DT011-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "DT-D009",
         "DT-D010",
-        "DT-D011"
+        "DT-D011",
+        "DT-D012",
+        "DT-D013",
+        "DT-D021",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1035,7 +1006,8 @@
       "possibleDiagnoses": [
         "SC-D001",
         "SC-D005",
-        "SC-D004"
+        "SC-D004",
+        "SC-D002"
       ]
     },
     {
@@ -1044,14 +1016,14 @@
       "category": "Steering",
       "subcategory": "Headset",
       "level": "Beginner",
-      "entry": "SC002-Q02",
-      "infoQuestions": [
-        "SC002-Q01"
-      ],
+      "entry": "SC002-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SC-D001",
         "SC-D002",
-        "SC-D005"
+        "SC-D005",
+        "SC-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1076,14 +1048,13 @@
       "category": "Steering",
       "subcategory": "Headset",
       "level": "Intermediate",
-      "entry": "SC004-Q02",
-      "infoQuestions": [
-        "SC004-Q01",
-        "SC004-Q05"
-      ],
+      "entry": "SC004-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SC-D002",
-        "SC-D003"
+        "SC-D003",
+        "SC-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1092,14 +1063,12 @@
       "category": "Cockpit",
       "subcategory": "Stem",
       "level": "Beginner",
-      "entry": "SC005-Q02",
-      "infoQuestions": [
-        "SC005-Q01",
-        "SC005-Q05"
-      ],
+      "entry": "SC005-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SC-D004",
-        "SC-D009"
+        "SC-D009",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1108,14 +1077,12 @@
       "category": "Cockpit",
       "subcategory": "Stem",
       "level": "Beginner",
-      "entry": "SC006-Q02",
-      "infoQuestions": [
-        "SC006-Q01",
-        "SC006-Q05"
-      ],
+      "entry": "SC006-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SC-D004",
-        "SC-D005"
+        "SC-D005",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1156,14 +1123,13 @@
       "category": "Suspension",
       "subcategory": "Fork",
       "level": "Intermediate",
-      "entry": "SU001-Q02",
-      "infoQuestions": [
-        "SU001-Q01",
-        "SU001-Q04"
-      ],
+      "entry": "SU001-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SU-D001",
-        "SU-D002"
+        "SU-D002",
+        "SU-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1189,14 +1155,14 @@
       "category": "Suspension",
       "subcategory": "Fork",
       "level": "Intermediate",
-      "entry": "SU003-Q01",
-      "infoQuestions": [
-        "SU003-Q04"
-      ],
+      "entry": "SU003-V10R-Q01",
+      "infoQuestions": [],
       "possibleDiagnoses": [
         "SU-D003",
         "SU-D001",
-        "SU-D004"
+        "SU-D004",
+        "SU-D010",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1212,7 +1178,9 @@
       ],
       "possibleDiagnoses": [
         "SU-D004",
-        "SU-D001"
+        "SU-D001",
+        "SU-D010",
+        "SU-D011"
       ]
     },
     {
@@ -1228,7 +1196,8 @@
       ],
       "possibleDiagnoses": [
         "SU-D006",
-        "SU-D005"
+        "SU-D005",
+        "SU-D010"
       ]
     },
     {
@@ -1244,7 +1213,8 @@
       ],
       "possibleDiagnoses": [
         "SU-D007",
-        "SU-D005"
+        "SU-D005",
+        "SU-D012"
       ]
     },
     {
@@ -1264,15 +1234,173 @@
       ]
     },
     {
+      "id": "BR016",
+      "name": "Rim brake has weak stopping power",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Beginner",
+      "entry": "BR016-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D021",
+        "BR-D022",
+        "BR-D023",
+        "BR-D025",
+        "BR-D034",
+        "DX-REVIEW"
+      ]
+    },
+    {
+      "id": "BR017",
+      "name": "Rim brake squeals during braking",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Beginner",
+      "entry": "BR017-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D022",
+        "BR-D023",
+        "BR-D033",
+        "BR-D034",
+        "DX-REVIEW"
+      ]
+    },
+    {
+      "id": "BR018",
+      "name": "Rim brake rubs or does not release fully",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Intermediate",
+      "entry": "BR018-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D023",
+        "BR-D024",
+        "BR-D025",
+        "BR-D026",
+        "BR-D027"
+      ]
+    },
+    {
+      "id": "BR019",
+      "name": "Rim brake lever pulls too close to the handlebar",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Beginner",
+      "entry": "BR019-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D021",
+        "BR-D023",
+        "BR-D024",
+        "BR-D025"
+      ]
+    },
+    {
+      "id": "BR020",
+      "name": "Rim brake pads contact the tire or wear unevenly",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Intermediate",
+      "entry": "BR020-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D021",
+        "BR-D023",
+        "BR-D026",
+        "BR-D033"
+      ]
+    },
+    {
+      "id": "BR021",
+      "name": "Rim brake cable sticks or feels rough",
+      "category": "Brakes",
+      "subcategory": "Rim Brakes",
+      "level": "Intermediate",
+      "entry": "BR021-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D024",
+        "BR-D025",
+        "BR-D027"
+      ]
+    },
+    {
+      "id": "BR022",
+      "name": "Mechanical disc brake has weak stopping power",
+      "category": "Brakes",
+      "subcategory": "Mechanical Disc Brakes",
+      "level": "Beginner",
+      "entry": "BR022-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D028",
+        "BR-D029",
+        "BR-D030",
+        "BR-D034",
+        "DX-REVIEW"
+      ]
+    },
+    {
+      "id": "BR023",
+      "name": "Mechanical disc brake rubs or drags",
+      "category": "Brakes",
+      "subcategory": "Mechanical Disc Brakes",
+      "level": "Intermediate",
+      "entry": "BR023-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D005",
+        "BR-D030",
+        "BR-D031",
+        "BR-D032",
+        "BR-D035",
+        "DX-REVIEW"
+      ]
+    },
+    {
+      "id": "BR024",
+      "name": "Mechanical disc brake lever has excessive travel",
+      "category": "Brakes",
+      "subcategory": "Mechanical Disc Brakes",
+      "level": "Beginner",
+      "entry": "BR024-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D028",
+        "BR-D030",
+        "BR-D032",
+        "DX-REVIEW"
+      ]
+    },
+    {
+      "id": "BR025",
+      "name": "Mechanical disc brake cable or actuator arm does not return",
+      "category": "Brakes",
+      "subcategory": "Mechanical Disc Brakes",
+      "level": "Intermediate",
+      "entry": "BR025-V10R-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "BR-D030",
+        "BR-D031",
+        "BR-D032",
+        "BR-D035",
+        "DX-REVIEW"
+      ]
+    },
+    {
       "id": "IN001",
       "name": "Bolt found loose during inspection",
       "category": "Inspection",
       "subcategory": "General Inspection",
       "level": "Beginner",
-      "entry": "IN001-Q01",
+      "entry": "IN001-V10R-Q01",
       "infoQuestions": [],
       "possibleDiagnoses": [
-        "IN-D001"
+        "IN-D001",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1281,10 +1409,11 @@
       "category": "Inspection",
       "subcategory": "Frame",
       "level": "Beginner",
-      "entry": "IN002-Q01",
+      "entry": "IN002-V10R-Q01",
       "infoQuestions": [],
       "possibleDiagnoses": [
-        "IN-D002"
+        "IN-D002",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1293,10 +1422,11 @@
       "category": "Inspection",
       "subcategory": "Accessories",
       "level": "Beginner",
-      "entry": "IN003-Q01",
+      "entry": "IN003-V10R-Q01",
       "infoQuestions": [],
       "possibleDiagnoses": [
-        "IN-D003"
+        "IN-D003",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1305,10 +1435,11 @@
       "category": "Inspection",
       "subcategory": "Crankset",
       "level": "Intermediate",
-      "entry": "IN004-Q01",
+      "entry": "IN004-V10R-Q01",
       "infoQuestions": [],
       "possibleDiagnoses": [
-        "IN-D004"
+        "IN-D004",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1317,10 +1448,11 @@
       "category": "Inspection",
       "subcategory": "Frame / Hanger",
       "level": "Advanced",
-      "entry": "IN005-Q01",
+      "entry": "IN005-V10R-Q01",
       "infoQuestions": [],
       "possibleDiagnoses": [
-        "IN-D005"
+        "IN-D005",
+        "DX-REVIEW"
       ]
     },
     {
@@ -1329,7 +1461,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Saddle",
       "level": "Intermediate",
-      "entry": "SA001-Q01",
+      "entry": "SA001-V10R-Q01",
       "infoQuestions": [
         "SA001-CHECK01",
         "SA001-CHECK02",
@@ -1338,7 +1470,8 @@
       "possibleDiagnoses": [
         "SA-D001",
         "SA-D002",
-        "SA-D003"
+        "SA-D003",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA002",
@@ -1400,7 +1533,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
-      "entry": "SA004-Q01",
+      "entry": "SA004-V10R-Q01",
       "infoQuestions": [
         "SA004-CHECK01",
         "SA004-CHECK02",
@@ -1409,7 +1542,8 @@
       "possibleDiagnoses": [
         "SA-D004",
         "SA-D005",
-        "SA-D010"
+        "SA-D010",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA007",
@@ -1423,7 +1557,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
-      "entry": "SA005-Q01",
+      "entry": "SA005-V10R-Q01",
       "infoQuestions": [
         "SA005-CHECK01",
         "SA005-CHECK02",
@@ -1431,7 +1565,8 @@
       ],
       "possibleDiagnoses": [
         "SA-D005",
-        "SA-D006"
+        "SA-D006",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA004",
@@ -1445,14 +1580,15 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Saddle",
       "level": "Intermediate",
-      "entry": "SA006-Q01",
+      "entry": "SA006-V10R-Q01",
       "infoQuestions": [
         "SA006-CHECK01",
         "SA006-CHECK02",
         "SA006-CHECK03"
       ],
       "possibleDiagnoses": [
-        "SA-D003"
+        "SA-D003",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA001",
@@ -1488,7 +1624,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
-      "entry": "SA008-Q01",
+      "entry": "SA008-V10R-Q01",
       "infoQuestions": [
         "SA008-CHECK01",
         "SA008-CHECK02",
@@ -1496,7 +1632,8 @@
       ],
       "possibleDiagnoses": [
         "SA-D008",
-        "SA-D009"
+        "SA-D009",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA009",
@@ -1509,7 +1646,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
-      "entry": "SA009-Q01",
+      "entry": "SA009-V10R-Q01",
       "infoQuestions": [
         "SA009-CHECK01",
         "SA009-CHECK02",
@@ -1517,7 +1654,8 @@
       ],
       "possibleDiagnoses": [
         "SA-D008",
-        "SA-D009"
+        "SA-D009",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA008",
@@ -1530,7 +1668,7 @@
       "category": "Saddle & Seatpost",
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
-      "entry": "SA010-Q01",
+      "entry": "SA010-V10R-Q01",
       "infoQuestions": [
         "SA010-CHECK01",
         "SA010-CHECK02",
@@ -1540,7 +1678,8 @@
         "SA-D004",
         "SA-D005",
         "SA-D006",
-        "SA-D010"
+        "SA-D010",
+        "DX-REVIEW"
       ],
       "relatedSymptoms": [
         "SA004",
@@ -1551,222 +1690,6 @@
     }
   ],
   "questions": {
-    "BR001-Q01": {
-      "text": "Which brake is affected?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR001-Q02": {
-      "text": "Are the brake pads above the wear line?",
-      "seq": 2,
-      "answers": {
-        "No": "BR-D001",
-        "Yes": "BR001-Q03"
-      }
-    },
-    "BR001-Q03": {
-      "text": "Does the brake lever feel firm?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D009",
-        "Yes": "BR001-Q04"
-      }
-    },
-    "BR001-Q04": {
-      "text": "Is the rotor or rim visibly contaminated?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D002",
-        "No": "BR001-Q05"
-      }
-    },
-    "BR001-Q05": {
-      "text": "Has the brake system been adjusted recently?",
-      "seq": 5,
-      "answers": {
-        "Yes": "BR-D020",
-        "No": "BR-D007"
-      }
-    },
-    "BR002-Q01": {
-      "text": "Does the squeal occur only during braking?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR002-Q02": {
-      "text": "Does the squeal occur only in wet conditions?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D013",
-        "No": "BR002-Q03"
-      }
-    },
-    "BR002-Q03": {
-      "text": "Are the brake pads contaminated?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D002",
-        "No": "BR002-Q04"
-      }
-    },
-    "BR002-Q04": {
-      "text": "Is the rotor surface clean?",
-      "seq": 4,
-      "answers": {
-        "No": "BR-D003",
-        "Yes": "BR002-Q05"
-      }
-    },
-    "BR002-Q05": {
-      "text": "Are the brake pads glazed?",
-      "seq": 5,
-      "answers": {
-        "Yes": "BR-D012",
-        "No": "BR-D016"
-      }
-    },
-    "BR003-Q01": {
-      "text": "Is the rotor rubbing on one pad or both pads?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR003-Q02": {
-      "text": "Is the wheel fully seated in the dropouts?",
-      "seq": 2,
-      "answers": {
-        "No": "BR-D006",
-        "Yes": "BR003-Q03"
-      }
-    },
-    "BR003-Q03": {
-      "text": "Does the rotor appear visually straight?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D005",
-        "Yes": "BR003-Q05"
-      }
-    },
-    "BR003-Q04": {
-      "text": "Has the wheel been removed recently?",
-      "seq": 4,
-      "answers": {}
-    },
-    "BR003-Q05": {
-      "text": "Does rubbing remain after centering the caliper?",
-      "seq": 5,
-      "answers": {
-        "Yes": "BR-D006",
-        "No": "BR-D014"
-      }
-    },
-    "BR004-Q01": {
-      "text": "Does the rubbing occur at the same location on every rotation?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR004-Q02": {
-      "text": "Can rotor wobble be observed visually?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D005",
-        "No": "BR004-Q04"
-      }
-    },
-    "BR004-Q03": {
-      "text": "Has the bike experienced an impact recently?",
-      "seq": 3,
-      "answers": {}
-    },
-    "BR004-Q04": {
-      "text": "Is the wheel properly trued?",
-      "seq": 4,
-      "answers": {
-        "No": "BR-D012",
-        "Yes": "BR004-Q05"
-      }
-    },
-    "BR004-Q05": {
-      "text": "Does the rotor contact only one brake pad?",
-      "seq": 5,
-      "answers": {
-        "Yes": "BR-D005",
-        "No": "BR-D004"
-      }
-    },
-    "BR005-Q01": {
-      "text": "Is the brake mechanical or hydraulic?",
-      "seq": 1,
-      "answers": {
-        "Mechanical": "BR005-Q03",
-        "Hydraulic": "BR005-Q04"
-      }
-    },
-    "BR005-Q02": {
-      "text": "Are the brake pads worn?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D001",
-        "No": "BR005-Q03"
-      }
-    },
-    "BR005-Q03": {
-      "text": "Is cable tension properly adjusted?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D007",
-        "Yes": "BR-D020"
-      }
-    },
-    "BR005-Q04": {
-      "text": "Are there signs of hydraulic fluid leakage?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D010",
-        "No": "BR005-Q05"
-      }
-    },
-    "BR005-Q05": {
-      "text": "Has the brake system been bled recently?",
-      "seq": 5,
-      "answers": {
-        "No": "BR-D009",
-        "Yes": "BR-D020"
-      }
-    },
-    "BR006-Q01": {
-      "text": "Does the brake release fully after use?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR006-Q02": {
-      "text": "Does the cable move freely?",
-      "seq": 2,
-      "answers": {
-        "No": "BR-D008",
-        "Yes": "BR006-Q03"
-      }
-    },
-    "BR006-Q03": {
-      "text": "Are the caliper pistons retracting properly?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D014",
-        "Yes": "BR006-Q04"
-      }
-    },
-    "BR006-Q04": {
-      "text": "Did the issue begin after recent maintenance?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D006",
-        "No": "BR-D015"
-      }
-    },
-    "BR006-Q05": {
-      "text": "Does wheel resistance disappear when the brake is opened?",
-      "seq": 5,
-      "answers": {}
-    },
     "BR007-Q01": {
       "text": "Is the inner or outer pad wearing faster?",
       "seq": 1,
@@ -1838,40 +1761,6 @@
       "seq": 5,
       "answers": {}
     },
-    "BR009-Q01": {
-      "text": "Does the lever contact the handlebar grip?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR009-Q02": {
-      "text": "Are the brake pads excessively worn?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D001",
-        "No": "BR009-Q03"
-      }
-    },
-    "BR009-Q03": {
-      "text": "Has the brake system been bled recently?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D009",
-        "Yes": "BR009-Q04"
-      }
-    },
-    "BR009-Q04": {
-      "text": "Are fluid leaks visible?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D010",
-        "No": "BR-D014"
-      }
-    },
-    "BR009-Q05": {
-      "text": "Does pumping the lever improve braking performance?",
-      "seq": 5,
-      "answers": {}
-    },
     "BR010-Q01": {
       "text": "Is the soft feel consistent every time the lever is pulled?",
       "seq": 1,
@@ -1905,77 +1794,6 @@
         "No": "BR-D009",
         "Yes": "BR-D015"
       }
-    },
-    "BR011-Q01": {
-      "text": "Does the issue occur on long descents?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR011-Q02",
-        "No": "BR-D020"
-      }
-    },
-    "BR011-Q02": {
-      "text": "Are the brake pads heavily worn?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D013",
-        "No": "BR011-Q03"
-      }
-    },
-    "BR011-Q03": {
-      "text": "Are there signs of excessive heat on the rotor?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D013",
-        "No": "BR011-Q04"
-      }
-    },
-    "BR011-Q04": {
-      "text": "Does performance return after cooling?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D013",
-        "No": "BR-D011"
-      }
-    },
-    "BR011-Q05": {
-      "text": "Is the rotor size appropriate for bicycle use?",
-      "seq": 5,
-      "answers": {}
-    },
-    "BR012-Q01": {
-      "text": "Is the leak located near the caliper?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D010",
-        "No": "BR012-Q02"
-      }
-    },
-    "BR012-Q02": {
-      "text": "Is the leak located near the lever?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D010",
-        "No": "BR012-Q03"
-      }
-    },
-    "BR012-Q03": {
-      "text": "Is the leak located at a hose fitting?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D010",
-        "No": "BR-D014"
-      }
-    },
-    "BR012-Q04": {
-      "text": "Did the leak begin after recent service?",
-      "seq": 4,
-      "answers": {}
-    },
-    "BR012-Q05": {
-      "text": "Has braking performance been affected?",
-      "seq": 5,
-      "answers": {}
     },
     "BR013-Q01": {
       "text": "Is only one piston affected?",
@@ -2042,182 +1860,6 @@
         "Yes": "BR-D015"
       }
     },
-    "BR015-Q01": {
-      "text": "Does vibration occur only during braking?",
-      "seq": 1,
-      "answers": {}
-    },
-    "BR015-Q02": {
-      "text": "Is the wheel properly trued?",
-      "seq": 2,
-      "answers": {
-        "No": "BR-D020",
-        "Yes": "BR015-Q03"
-      }
-    },
-    "BR015-Q03": {
-      "text": "Are brake pads aligned correctly?",
-      "seq": 3,
-      "answers": {
-        "No": "BR-D020",
-        "Yes": "BR015-Q04"
-      }
-    },
-    "BR015-Q04": {
-      "text": "Is headset play present?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D017",
-        "No": "BR015-Q05"
-      }
-    },
-    "BR015-Q05": {
-      "text": "Are brake mounting bolts properly torqued?",
-      "seq": 5,
-      "answers": {
-        "No": "BR-D017",
-        "Yes": "BR-D005"
-      }
-    },
-    "SH001-Q01": {
-      "text": "Is the bike unable to shift into easier gears on the cassette?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH001-Q02": {
-      "text": "Does the derailleur move when the shifter is clicked?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D016",
-        "Yes": "SH001-Q03"
-      }
-    },
-    "SH001-Q03": {
-      "text": "Is the shift cable moving freely?",
-      "seq": 3,
-      "answers": {
-        "No": "SH-D003",
-        "Yes": "SH001-Q04"
-      }
-    },
-    "SH001-Q04": {
-      "text": "Is the low limit screw preventing movement?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D006",
-        "No": "SH001-Q05"
-      }
-    },
-    "SH001-Q05": {
-      "text": "Is the derailleur hanger straight?",
-      "seq": 5,
-      "answers": {
-        "No": "SH-D005",
-        "Yes": "SH-D001"
-      }
-    },
-    "SH002-Q01": {
-      "text": "Is the bike unable to shift into harder gears?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH002-Q02": {
-      "text": "Does the derailleur return when cable tension is released?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D019",
-        "Yes": "SH002-Q03"
-      }
-    },
-    "SH002-Q03": {
-      "text": "Is cable friction present?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SH-D003",
-        "No": "SH002-Q04"
-      }
-    },
-    "SH002-Q04": {
-      "text": "Is the high limit screw preventing movement?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D007",
-        "No": "SH-D002"
-      }
-    },
-    "SH002-Q05": {
-      "text": "Is the derailleur spring functioning correctly?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SH003-Q01": {
-      "text": "Does the shift eventually complete after a delay?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH003-Q02": {
-      "text": "Is the shift cable dirty or corroded?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SH-D003",
-        "No": "SH003-Q03"
-      }
-    },
-    "SH003-Q03": {
-      "text": "Is cable tension low?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SH-D001",
-        "No": "SH003-Q04"
-      }
-    },
-    "SH003-Q04": {
-      "text": "Is the derailleur pivot moving freely?",
-      "seq": 4,
-      "answers": {
-        "No": "SH-D011",
-        "Yes": "SH-D012"
-      }
-    },
-    "SH003-Q05": {
-      "text": "Has the cable housing been replaced recently?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SH004-Q01": {
-      "text": "Does the shift eventually complete after a delay?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH004-Q02": {
-      "text": "Is the derailleur spring returning normally?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D019",
-        "Yes": "SH004-Q03"
-      }
-    },
-    "SH004-Q03": {
-      "text": "Is cable friction present?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SH-D003",
-        "No": "SH004-Q04"
-      }
-    },
-    "SH004-Q04": {
-      "text": "Is the housing damaged or kinked?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D004",
-        "No": "SH-D017"
-      }
-    },
-    "SH004-Q05": {
-      "text": "Has the derailleur been serviced recently?",
-      "seq": 5,
-      "answers": {}
-    },
     "SH005-Q01": {
       "text": "Does the skipping occur in only one gear?",
       "seq": 1,
@@ -2255,74 +1897,6 @@
         "Yes": "SH-D017"
       }
     },
-    "SH006-Q01": {
-      "text": "Does skipping occur in multiple gears?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH006-Q02": {
-      "text": "Does the problem occur under load?",
-      "seq": 2,
-      "answers": {}
-    },
-    "SH006-Q03": {
-      "text": "Is chain wear excessive?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SH-D008",
-        "No": "SH006-Q04"
-      }
-    },
-    "SH006-Q04": {
-      "text": "Is the cassette worn?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D009",
-        "No": "SH006-Q05"
-      }
-    },
-    "SH006-Q05": {
-      "text": "Is shifting accurate across the entire cassette?",
-      "seq": 5,
-      "answers": {
-        "No": "SH-D017",
-        "Yes": "SH-D003"
-      }
-    },
-    "SH007-Q01": {
-      "text": "Does the bike shift without touching the shifter?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH007-Q02": {
-      "text": "Is the derailleur hanger bent?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SH-D005",
-        "No": "SH007-Q03"
-      }
-    },
-    "SH007-Q03": {
-      "text": "Are cables moving freely?",
-      "seq": 3,
-      "answers": {
-        "No": "SH-D003",
-        "Yes": "SH007-Q04"
-      }
-    },
-    "SH007-Q04": {
-      "text": "Is the rear wheel properly installed?",
-      "seq": 4,
-      "answers": {
-        "No": "SH-D017",
-        "Yes": "SH-D004"
-      }
-    },
-    "SH007-Q05": {
-      "text": "Has the bike recently fallen or crashed?",
-      "seq": 5,
-      "answers": {}
-    },
     "SH008-Q01": {
       "text": "Does the chain move beyond the selected gear?",
       "seq": 1,
@@ -2354,108 +1928,6 @@
     },
     "SH008-Q05": {
       "text": "Are shifter clicks matching gear changes?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SH009-Q01": {
-      "text": "Is chain noise present only in certain gears?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH009-Q02": {
-      "text": "Is the drivetrain clean?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D020",
-        "Yes": "SH009-Q03"
-      }
-    },
-    "SH009-Q03": {
-      "text": "Is chain wear excessive?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SH-D008",
-        "No": "SH009-Q04"
-      }
-    },
-    "SH009-Q04": {
-      "text": "Is cross-chaining occurring?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D018",
-        "No": "SH-D017"
-      }
-    },
-    "SH009-Q05": {
-      "text": "Has indexing been checked recently?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SH010-Q01": {
-      "text": "Does shifting performance vary during a ride?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH010-Q02": {
-      "text": "Is cable housing contaminated?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SH-D004",
-        "No": "SH010-Q03"
-      }
-    },
-    "SH010-Q03": {
-      "text": "Are derailleur pivots moving freely?",
-      "seq": 3,
-      "answers": {
-        "No": "SH-D019",
-        "Yes": "SH010-Q04"
-      }
-    },
-    "SH010-Q04": {
-      "text": "Is the hanger straight?",
-      "seq": 4,
-      "answers": {
-        "No": "SH-D005",
-        "Yes": "SH-D017"
-      }
-    },
-    "SH010-Q05": {
-      "text": "Has the drivetrain been cleaned recently?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SH011-Q01": {
-      "text": "Can the chain move to the large chainring?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH011-Q02": {
-      "text": "Is cable tension sufficient?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D001",
-        "Yes": "SH011-Q03"
-      }
-    },
-    "SH011-Q03": {
-      "text": "Is the front derailleur height correct?",
-      "seq": 3,
-      "answers": {
-        "No": "SH-D014",
-        "Yes": "SH011-Q04"
-      }
-    },
-    "SH011-Q04": {
-      "text": "Is the high limit screw properly adjusted?",
-      "seq": 4,
-      "answers": {
-        "No": "SH-D007",
-        "Yes": "SH-D015"
-      }
-    },
-    "SH011-Q05": {
-      "text": "Is the cage aligned with the chainrings?",
       "seq": 5,
       "answers": {}
     },
@@ -2527,43 +1999,6 @@
       "seq": 5,
       "answers": {}
     },
-    "SH014-Q01": {
-      "text": "Does the chain fall toward the frame?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SH014-Q02": {
-      "text": "Is the low limit screw adjusted correctly?",
-      "seq": 2,
-      "answers": {
-        "No": "SH-D006",
-        "Yes": "SH014-Q03"
-      }
-    },
-    "SH014-Q03": {
-      "text": "Is the front derailleur positioned correctly?",
-      "seq": 3,
-      "answers": {
-        "No": "SH-D014",
-        "Yes": "SH014-Q04"
-      }
-    },
-    "SH014-Q04": {
-      "text": "Does the chainring show excessive wear?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SH-D013",
-        "No": "SH014-Q05"
-      }
-    },
-    "SH014-Q05": {
-      "text": "Is the chain worn?",
-      "seq": 5,
-      "answers": {
-        "Yes": "SH-D008",
-        "No": "SH-D014"
-      }
-    },
     "SH015-Q01": {
       "text": "Does the chain fall away from the crankset?",
       "seq": 1,
@@ -2595,176 +2030,6 @@
     },
     "SH015-Q05": {
       "text": "Has the drivetrain recently been adjusted?",
-      "seq": 5,
-      "answers": {}
-    },
-    "WT001-Q01": {
-      "text": "Does the tire lose air immediately after inflation?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT001-Q02": {
-      "text": "Can a puncture be located in the tube?",
-      "seq": 2,
-      "answers": {
-        "Yes": "WT-D001",
-        "No": "WT001-Q03"
-      }
-    },
-    "WT001-Q03": {
-      "text": "Is a foreign object embedded in the tire?",
-      "seq": 3,
-      "answers": {
-        "Yes": "WT-D001",
-        "No": "WT001-Q04"
-      }
-    },
-    "WT001-Q04": {
-      "text": "Is the valve stem damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D004",
-        "No": "WT-D005"
-      }
-    },
-    "WT001-Q05": {
-      "text": "Is the rim damaged near the tube failure?",
-      "seq": 5,
-      "answers": {}
-    },
-    "WT002-Q01": {
-      "text": "How quickly does the tire lose pressure?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT002-Q02": {
-      "text": "Has the valve been checked for leaks?",
-      "seq": 2,
-      "answers": {
-        "Yes": "WT-D003",
-        "No": "WT002-Q03"
-      }
-    },
-    "WT002-Q03": {
-      "text": "Has the tube been submerged in water for inspection?",
-      "seq": 3,
-      "answers": {
-        "Yes": "WT-D001",
-        "No": "WT002-Q04"
-      }
-    },
-    "WT002-Q04": {
-      "text": "Is the tire casing damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D007",
-        "No": "WT-D005"
-      }
-    },
-    "WT002-Q05": {
-      "text": "Is the rim tape intact?",
-      "seq": 5,
-      "answers": {}
-    },
-    "WT003-Q01": {
-      "text": "Are flats occurring in the same location repeatedly?",
-      "seq": 1,
-      "answers": {
-        "Yes": "WT-D001",
-        "No": "WT003-Q02"
-      }
-    },
-    "WT003-Q02": {
-      "text": "Is tire pressure checked regularly?",
-      "seq": 2,
-      "answers": {
-        "No": "WT-D019",
-        "Yes": "WT003-Q03"
-      }
-    },
-    "WT003-Q03": {
-      "text": "Is there debris remaining in the tire?",
-      "seq": 3,
-      "answers": {
-        "Yes": "WT-D001",
-        "No": "WT003-Q04"
-      }
-    },
-    "WT003-Q04": {
-      "text": "Is rim tape damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D005",
-        "No": "WT-D007"
-      }
-    },
-    "WT003-Q05": {
-      "text": "Is the tire sidewall compromised?",
-      "seq": 5,
-      "answers": {}
-    },
-    "WT004-Q01": {
-      "text": "Does air leak specifically from the valve?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT004-Q02": {
-      "text": "Is the valve core removable?",
-      "seq": 2,
-      "answers": {}
-    },
-    "WT004-Q03": {
-      "text": "Is the valve core tight?",
-      "seq": 3,
-      "answers": {
-        "No": "WT-D003",
-        "Yes": "WT004-Q04"
-      }
-    },
-    "WT004-Q04": {
-      "text": "Is the valve stem damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D004",
-        "No": "WT-D003"
-      }
-    },
-    "WT004-Q05": {
-      "text": "Has the tube been recently installed?",
-      "seq": 5,
-      "answers": {}
-    },
-    "WT005-Q01": {
-      "text": "Did the failure occur during inflation?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT005-Q02": {
-      "text": "Was tire pressure above recommended limits?",
-      "seq": 2,
-      "answers": {
-        "Yes": "WT-D020",
-        "No": "WT005-Q03"
-      }
-    },
-    "WT005-Q03": {
-      "text": "Is the tire bead seated correctly?",
-      "seq": 3,
-      "answers": {
-        "No": "WT-D008",
-        "Yes": "WT005-Q04"
-      }
-    },
-    "WT005-Q04": {
-      "text": "Is sidewall damage present?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D007",
-        "No": "WT-D006"
-      }
-    },
-    "WT005-Q05": {
-      "text": "Did the tube fail near the valve stem?",
       "seq": 5,
       "answers": {}
     },
@@ -2830,40 +2095,6 @@
       "seq": 5,
       "answers": {}
     },
-    "WT008-Q01": {
-      "text": "Does the tire contact the frame?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT008-Q02": {
-      "text": "Does the tire contact the fork?",
-      "seq": 2,
-      "answers": {}
-    },
-    "WT008-Q03": {
-      "text": "Is the wheel properly seated?",
-      "seq": 3,
-      "answers": {
-        "No": "WT-D017",
-        "Yes": "WT008-Q04"
-      }
-    },
-    "WT008-Q04": {
-      "text": "Is the wheel true?",
-      "seq": 4,
-      "answers": {
-        "No": "WT-D012",
-        "Yes": "WT008-Q05"
-      }
-    },
-    "WT008-Q05": {
-      "text": "Is the tire size appropriate for the frame?",
-      "seq": 5,
-      "answers": {
-        "No": "WT-D011",
-        "Yes": "WT-D017"
-      }
-    },
     "WT009-Q01": {
       "text": "Is one section of tire bead difficult to seat?",
       "seq": 1,
@@ -2904,7 +2135,7 @@
       "answers": {}
     },
     "WT010-Q02": {
-      "text": "Has the valve been inspected?",
+      "text": "Is the valve leaking?",
       "seq": 2,
       "answers": {
         "Yes": "WT-D003",
@@ -2912,7 +2143,7 @@
       }
     },
     "WT010-Q03": {
-      "text": "Has the tube been tested in water?",
+      "text": "Do bubbles appear when the tube is submerged?",
       "seq": 3,
       "answers": {
         "Yes": "WT-D001",
@@ -2928,43 +2159,9 @@
       "text": "Is rim tape intact?",
       "seq": 5,
       "answers": {
-        "No": "WT-D007",
-        "Yes": "WT-D005"
+        "No": "WT-D005",
+        "Yes": "WT-D007"
       }
-    },
-    "WT011-Q01": {
-      "text": "Does the wheel wobble side to side?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT011-Q02": {
-      "text": "Are any spokes loose?",
-      "seq": 2,
-      "answers": {
-        "Yes": "WT-D011",
-        "No": "WT011-Q03"
-      }
-    },
-    "WT011-Q03": {
-      "text": "Is the wheel properly seated?",
-      "seq": 3,
-      "answers": {
-        "No": "WT-D017",
-        "Yes": "WT011-Q04"
-      }
-    },
-    "WT011-Q04": {
-      "text": "Is rim damage visible?",
-      "seq": 4,
-      "answers": {
-        "Yes": "WT-D012",
-        "No": "WT-D013"
-      }
-    },
-    "WT011-Q05": {
-      "text": "Is hub play present?",
-      "seq": 5,
-      "answers": {}
     },
     "WT012-Q01": {
       "text": "Does the wheel move up and down as it rotates?",
@@ -3000,51 +2197,17 @@
       "seq": 5,
       "answers": {}
     },
-    "WT013-Q01": {
-      "text": "How many spokes are broken?",
-      "seq": 1,
-      "answers": {
-        "One": "WT013-Q02",
-        "Multiple": "WT-D011"
-      }
-    },
-    "WT013-Q02": {
-      "text": "Did the spoke fail near the hub or nipple?",
-      "seq": 2,
-      "answers": {
-        "Hub": "WT-D010",
-        "Nipple": "WT-D018"
-      }
-    },
-    "WT013-Q03": {
-      "text": "Are neighboring spokes loose?",
-      "seq": 3,
-      "answers": {
-        "Yes": "WT-D011",
-        "No": "WT-D010"
-      }
-    },
-    "WT013-Q04": {
-      "text": "Is the rim damaged?",
-      "seq": 4,
-      "answers": {}
-    },
-    "WT013-Q05": {
-      "text": "Has the wheel been recently trued?",
-      "seq": 5,
-      "answers": {}
-    },
     "WT014-Q01": {
       "text": "Are multiple spokes loose across the wheel?",
       "seq": 1,
       "answers": {}
     },
     "WT014-Q02": {
-      "text": "Has spoke tension been measured?",
+      "text": "Are spoke tensions uneven when measured?",
       "seq": 2,
       "answers": {
-        "No": "WT-D011",
-        "Yes": "WT014-Q03"
+        "No": "WT014-Q03",
+        "Yes": "WT-D011"
       }
     },
     "WT014-Q03": {
@@ -3067,74 +2230,6 @@
       "text": "Has the wheel been serviced recently?",
       "seq": 5,
       "answers": {}
-    },
-    "WT015-Q01": {
-      "text": "Does the wheel feel rough when spun?",
-      "seq": 1,
-      "answers": {}
-    },
-    "WT015-Q02": {
-      "text": "Is side-to-side hub play present?",
-      "seq": 2,
-      "answers": {
-        "Yes": "WT-D014",
-        "No": "WT015-Q03"
-      }
-    },
-    "WT015-Q03": {
-      "text": "Are bearings adequately lubricated?",
-      "seq": 3,
-      "answers": {
-        "No": "WT-D013",
-        "Yes": "WT015-Q04"
-      }
-    },
-    "WT015-Q04": {
-      "text": "Does roughness remain with the wheel removed?",
-      "seq": 4,
-      "answers": {
-        "No": "WT-D016",
-        "Yes": "WT-D013"
-      }
-    },
-    "WT015-Q05": {
-      "text": "Has the hub been serviced recently?",
-      "seq": 5,
-      "answers": {}
-    },
-    "DT001-Q01": {
-      "text": "Does the chain skip under load?",
-      "seq": 1,
-      "answers": {}
-    },
-    "DT001-Q02": {
-      "text": "Does the skipping occur in one gear or multiple gears?",
-      "seq": 2,
-      "answers": {}
-    },
-    "DT001-Q03": {
-      "text": "Is chain wear beyond recommended limits?",
-      "seq": 3,
-      "answers": {
-        "Yes": "DT-D001",
-        "No": "DT001-Q04"
-      }
-    },
-    "DT001-Q04": {
-      "text": "Is the cassette visibly worn?",
-      "seq": 4,
-      "answers": {
-        "Yes": "DT-D002",
-        "No": "DT001-Q05"
-      }
-    },
-    "DT001-Q05": {
-      "text": "Is derailleur indexing correct?",
-      "seq": 5,
-      "answers": {
-        "No": "DT-D015",
-        "Yes": "DT-D003"
-      }
     },
     "DT002-Q01": {
       "text": "Does the chain get pulled into the chainring?",
@@ -3168,77 +2263,6 @@
       "answers": {
         "Yes": "DT-D001",
         "No": "DT-D016"
-      }
-    },
-    "DT003-Q01": {
-      "text": "Is rust present on the entire chain?",
-      "seq": 1,
-      "answers": {}
-    },
-    "DT003-Q02": {
-      "text": "Has the chain been exposed to moisture recently?",
-      "seq": 2,
-      "answers": {}
-    },
-    "DT003-Q03": {
-      "text": "Does the chain move freely through the drivetrain?",
-      "seq": 3,
-      "answers": {
-        "No": "DT-D005",
-        "Yes": "DT003-Q04"
-      }
-    },
-    "DT003-Q04": {
-      "text": "Has the chain been lubricated recently?",
-      "seq": 4,
-      "answers": {
-        "No": "DT-D019",
-        "Yes": "DT003-Q05"
-      }
-    },
-    "DT003-Q05": {
-      "text": "Are any chain links seized?",
-      "seq": 5,
-      "answers": {
-        "Yes": "DT-D004",
-        "No": "DT-D005"
-      }
-    },
-    "DT004-Q01": {
-      "text": "Does the chain make noise in all gears?",
-      "seq": 1,
-      "answers": {}
-    },
-    "DT004-Q02": {
-      "text": "Is the chain properly lubricated?",
-      "seq": 2,
-      "answers": {
-        "No": "DT-D005",
-        "Yes": "DT004-Q03"
-      }
-    },
-    "DT004-Q03": {
-      "text": "Is the drivetrain clean?",
-      "seq": 3,
-      "answers": {
-        "No": "DT-D019",
-        "Yes": "DT004-Q04"
-      }
-    },
-    "DT004-Q04": {
-      "text": "Is chain wear excessive?",
-      "seq": 4,
-      "answers": {
-        "Yes": "DT-D001",
-        "No": "DT004-Q05"
-      }
-    },
-    "DT004-Q05": {
-      "text": "Does cross-chaining increase the noise?",
-      "seq": 5,
-      "answers": {
-        "Yes": "DT-D014",
-        "No": "DT-D005"
       }
     },
     "DT005-Q01": {
@@ -3275,139 +2299,6 @@
       "seq": 5,
       "answers": {}
     },
-    "DT006-Q01": {
-      "text": "Are cassette teeth visibly worn?",
-      "seq": 1,
-      "answers": {
-        "Yes": "DT-D002",
-        "No": "DT006-Q02"
-      }
-    },
-    "DT006-Q02": {
-      "text": "Does the chain skip under load?",
-      "seq": 2,
-      "answers": {
-        "Yes": "DT-D002",
-        "No": "DT006-Q03"
-      }
-    },
-    "DT006-Q03": {
-      "text": "Was a new chain recently installed?",
-      "seq": 3,
-      "answers": {
-        "Yes": "DT-D002",
-        "No": "DT-D017"
-      }
-    },
-    "DT006-Q04": {
-      "text": "Is wear concentrated on specific cogs?",
-      "seq": 4,
-      "answers": {}
-    },
-    "DT006-Q05": {
-      "text": "Has cassette wear been measured previously?",
-      "seq": 5,
-      "answers": {}
-    },
-    "DT007-Q01": {
-      "text": "Is a tooth visibly missing or damaged?",
-      "seq": 1,
-      "answers": {
-        "Yes": "DT-D018",
-        "No": "DT007-Q02"
-      }
-    },
-    "DT007-Q02": {
-      "text": "Is the cassette damaged?",
-      "seq": 2,
-      "answers": {
-        "Yes": "DT-D017",
-        "No": "DT-D018"
-      }
-    },
-    "DT007-Q03": {
-      "text": "Did the damage occur after an impact?",
-      "seq": 3,
-      "answers": {}
-    },
-    "DT007-Q04": {
-      "text": "Does the chain skip at the damaged location?",
-      "seq": 4,
-      "answers": {}
-    },
-    "DT007-Q05": {
-      "text": "Is replacement necessary to maintain safe operation?",
-      "seq": 5,
-      "answers": {}
-    },
-    "DT008-Q01": {
-      "text": "Is the chainring visibly bent?",
-      "seq": 1,
-      "answers": {
-        "Yes": "DT-D007",
-        "No": "DT008-Q02"
-      }
-    },
-    "DT008-Q02": {
-      "text": "Does the bend cause chain movement during rotation?",
-      "seq": 2,
-      "answers": {
-        "Yes": "DT-D007",
-        "No": "DT008-Q04"
-      }
-    },
-    "DT008-Q03": {
-      "text": "Did the chainring experience an impact?",
-      "seq": 3,
-      "answers": {}
-    },
-    "DT008-Q04": {
-      "text": "Is shifting performance affected?",
-      "seq": 4,
-      "answers": {
-        "No": "DT-D008",
-        "Yes": "DT-D007"
-      }
-    },
-    "DT008-Q05": {
-      "text": "Are chainring bolts properly tightened?",
-      "seq": 5,
-      "answers": {}
-    },
-    "DT009-Q01": {
-      "text": "Does the crank arm move independently of the spindle?",
-      "seq": 1,
-      "answers": {}
-    },
-    "DT009-Q02": {
-      "text": "Are crank arm bolts tight?",
-      "seq": 2,
-      "answers": {
-        "No": "DT-D008",
-        "Yes": "DT009-Q03"
-      }
-    },
-    "DT009-Q03": {
-      "text": "Can movement be felt by hand?",
-      "seq": 3,
-      "answers": {
-        "Yes": "DT-D008",
-        "No": "DT009-Q05"
-      }
-    },
-    "DT009-Q04": {
-      "text": "Has the crank arm been removed recently?",
-      "seq": 4,
-      "answers": {}
-    },
-    "DT009-Q05": {
-      "text": "Is damage visible around the crank interface?",
-      "seq": 5,
-      "answers": {
-        "Yes": "DT-D008",
-        "No": "DT-D010"
-      }
-    },
     "DT010-Q01": {
       "text": "Does the creak occur only under heavy pedaling loads?",
       "seq": 1,
@@ -3427,11 +2318,11 @@
       }
     },
     "DT010-Q04": {
-      "text": "Have the pedals been checked as a possible source?",
+      "text": "Is the noise coming from the pedals?",
       "seq": 4,
       "answers": {
-        "No": "DT-D012",
-        "Yes": "DT010-Q05"
+        "No": "DT010-Q05",
+        "Yes": "DT-D012"
       }
     },
     "DT010-Q05": {
@@ -3440,40 +2331,6 @@
       "answers": {
         "Yes": "DT-D009",
         "No": "DT-D010"
-      }
-    },
-    "DT011-Q01": {
-      "text": "Does the clicking occur only while pedaling?",
-      "seq": 1,
-      "answers": {}
-    },
-    "DT011-Q02": {
-      "text": "Does clicking occur in all gears?",
-      "seq": 2,
-      "answers": {}
-    },
-    "DT011-Q03": {
-      "text": "Can the source be localized to the bottom bracket area?",
-      "seq": 3,
-      "answers": {
-        "No": "DT-D012",
-        "Yes": "DT011-Q04"
-      }
-    },
-    "DT011-Q04": {
-      "text": "Is bottom bracket play present?",
-      "seq": 4,
-      "answers": {
-        "Yes": "DT-D009",
-        "No": "DT011-Q05"
-      }
-    },
-    "DT011-Q05": {
-      "text": "Have pedals and chainring bolts been inspected?",
-      "seq": 5,
-      "answers": {
-        "Yes": "DT-D010",
-        "No": "DT-D011"
       }
     },
     "DT012-Q01": {
@@ -3643,43 +2500,6 @@
       "seq": 5,
       "answers": {}
     },
-    "SC002-Q01": {
-      "text": "Is a knocking sound heard when applying the front brake?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SC002-Q02": {
-      "text": "Can play be felt in the headset?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SC-D001",
-        "No": "SC002-Q03"
-      }
-    },
-    "SC002-Q03": {
-      "text": "Are the headset bearings properly adjusted?",
-      "seq": 3,
-      "answers": {
-        "No": "SC-D005",
-        "Yes": "SC002-Q04"
-      }
-    },
-    "SC002-Q04": {
-      "text": "Are headset components installed correctly?",
-      "seq": 4,
-      "answers": {
-        "No": "SC-D001",
-        "Yes": "SC002-Q05"
-      }
-    },
-    "SC002-Q05": {
-      "text": "Does the knock disappear after adjusting preload?",
-      "seq": 5,
-      "answers": {
-        "Yes": "SC-D005",
-        "No": "SC-D002"
-      }
-    },
     "SC003-Q01": {
       "text": "Does the handlebar naturally return to a center position?",
       "seq": 1,
@@ -3711,108 +2531,6 @@
     },
     "SC003-Q05": {
       "text": "Are headset bearings worn?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SC004-Q01": {
-      "text": "Does steering feel rough while the front wheel is unloaded?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SC004-Q02": {
-      "text": "Are headset bearings contaminated?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SC-D002",
-        "No": "SC004-Q03"
-      }
-    },
-    "SC004-Q03": {
-      "text": "Has the headset been serviced recently?",
-      "seq": 3,
-      "answers": {
-        "No": "SC-D002",
-        "Yes": "SC004-Q04"
-      }
-    },
-    "SC004-Q04": {
-      "text": "Is corrosion visible on bearings?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SC-D002",
-        "No": "SC-D003"
-      }
-    },
-    "SC004-Q05": {
-      "text": "Does roughness remain after adjustment?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SC005-Q01": {
-      "text": "Can the handlebar rotate while the wheel remains stationary?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SC005-Q02": {
-      "text": "Are stem bolts torqued correctly?",
-      "seq": 2,
-      "answers": {
-        "No": "SC-D004",
-        "Yes": "SC005-Q03"
-      }
-    },
-    "SC005-Q03": {
-      "text": "Is the handlebar clamping surface clean?",
-      "seq": 3,
-      "answers": {
-        "No": "SC-D009",
-        "Yes": "SC005-Q04"
-      }
-    },
-    "SC005-Q04": {
-      "text": "Has the bike experienced a crash recently?",
-      "seq": 4,
-      "answers": {
-        "Yes": "SC-D009",
-        "No": "SC-D004"
-      }
-    },
-    "SC005-Q05": {
-      "text": "Is the stem damaged?",
-      "seq": 5,
-      "answers": {}
-    },
-    "SC006-Q01": {
-      "text": "Can stem movement be felt while braking?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SC006-Q02": {
-      "text": "Are steerer clamp bolts tightened correctly?",
-      "seq": 2,
-      "answers": {
-        "No": "SC-D004",
-        "Yes": "SC006-Q03"
-      }
-    },
-    "SC006-Q03": {
-      "text": "Is headset preload correct?",
-      "seq": 3,
-      "answers": {
-        "No": "SC-D005",
-        "Yes": "SC006-Q04"
-      }
-    },
-    "SC006-Q04": {
-      "text": "Are spacers installed correctly?",
-      "seq": 4,
-      "answers": {
-        "No": "SC-D005",
-        "Yes": "SC-D004"
-      }
-    },
-    "SC006-Q05": {
-      "text": "Is the stem compatible with the steerer tube?",
       "seq": 5,
       "answers": {}
     },
@@ -3884,40 +2602,6 @@
       "seq": 5,
       "answers": {}
     },
-    "SU001-Q01": {
-      "text": "Has the fork air pressure been checked against manufacturer recommendations?",
-      "seq": 1,
-      "answers": {}
-    },
-    "SU001-Q02": {
-      "text": "Has sag been measured?",
-      "seq": 2,
-      "answers": {
-        "No": "SU-D002",
-        "Yes": "SU001-Q03"
-      }
-    },
-    "SU001-Q03": {
-      "text": "Is the fork bottoming out during normal riding?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SU-D001",
-        "No": "SU001-Q05"
-      }
-    },
-    "SU001-Q04": {
-      "text": "Has air pressure recently been reduced?",
-      "seq": 4,
-      "answers": {}
-    },
-    "SU001-Q05": {
-      "text": "Has the fork been serviced according to the maintenance schedule?",
-      "seq": 5,
-      "answers": {
-        "No": "SU-D010",
-        "Yes": "SU-D001"
-      }
-    },
     "SU002-Q01": {
       "text": "Is the fork air pressure higher than recommended?",
       "seq": 1,
@@ -3927,7 +2611,7 @@
       }
     },
     "SU002-Q02": {
-      "text": "Has sag been measured?",
+      "text": "Is sag within the recommended range?",
       "seq": 2,
       "answers": {
         "No": "SU-D002",
@@ -3952,43 +2636,6 @@
       "seq": 5,
       "answers": {}
     },
-    "SU003-Q01": {
-      "text": "Is the lockout engaged?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SU-D003",
-        "No": "SU003-Q02"
-      }
-    },
-    "SU003-Q02": {
-      "text": "Does the fork compress at all?",
-      "seq": 2,
-      "answers": {
-        "No": "SU-D004",
-        "Yes": "SU003-Q03"
-      }
-    },
-    "SU003-Q03": {
-      "text": "Is air pressure excessively high?",
-      "seq": 3,
-      "answers": {
-        "Yes": "SU-D001",
-        "No": "SU003-Q05"
-      }
-    },
-    "SU003-Q04": {
-      "text": "Are stanchions visibly damaged?",
-      "seq": 4,
-      "answers": {}
-    },
-    "SU003-Q05": {
-      "text": "Is the fork overdue for service?",
-      "seq": 5,
-      "answers": {
-        "Yes": "SU-D010",
-        "No": "SU-D004"
-      }
-    },
     "SU004-Q01": {
       "text": "Does the fork make a clunking sound when extending?",
       "seq": 1,
@@ -3998,7 +2645,7 @@
       "text": "Has rebound been adjusted correctly?",
       "seq": 2,
       "answers": {
-        "No": "SU-D004",
+        "No": "SU-D011",
         "Yes": "SU004-Q03"
       }
     },
@@ -4019,8 +2666,8 @@
       "text": "Has internal damage been ruled out?",
       "seq": 5,
       "answers": {
-        "Yes": "SU-D004",
-        "No": "SU-D010"
+        "Yes": "SU-D010",
+        "No": "SU-D004"
       }
     },
     "SU005-Q01": {
@@ -4063,11 +2710,11 @@
       "answers": {}
     },
     "SU006-Q02": {
-      "text": "Has the air valve been checked for leaks?",
+      "text": "Is the air valve leaking?",
       "seq": 2,
       "answers": {
-        "No": "SU-D007",
-        "Yes": "SU006-Q03"
+        "No": "SU006-Q03",
+        "Yes": "SU-D012"
       }
     },
     "SU006-Q03": {
@@ -4128,60 +2775,132 @@
         "No": "SU-D008"
       }
     },
-    "IN001-Q01": {
-      "text": "Has a teacher or qualified mechanic confirmed this inspection finding?",
+    "BR018-Q01": {
+      "text": "Is one brake pad noticeably closer to the rim than the other?",
       "seq": 1,
       "answers": {
-        "Yes": "IN-D001",
-        "No": "IN-D001"
+        "Yes": "BR018-Q02",
+        "No": "BR018-Q03"
       }
     },
-    "IN002-Q01": {
-      "text": "Has a teacher or qualified mechanic confirmed this inspection finding?",
-      "seq": 1,
-      "answers": {
-        "Yes": "IN-D002",
-        "No": "IN-D002"
-      }
-    },
-    "IN003-Q01": {
-      "text": "Has a teacher or qualified mechanic confirmed this inspection finding?",
-      "seq": 1,
-      "answers": {
-        "Yes": "IN-D003",
-        "No": "IN-D003"
-      }
-    },
-    "IN004-Q01": {
-      "text": "Has a teacher or qualified mechanic confirmed this inspection finding?",
-      "seq": 1,
-      "answers": {
-        "Yes": "IN-D004",
-        "No": "IN-D004"
-      }
-    },
-    "IN005-Q01": {
-      "text": "Has a teacher or qualified mechanic confirmed this inspection finding?",
-      "seq": 1,
-      "answers": {
-        "Yes": "IN-D005",
-        "No": "IN-D005"
-      }
-    },
-    "SA001-Q01": {
-      "text": "Are the saddle rails visibly bent or cracked?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D003",
-        "No": "SA001-Q02"
-      }
-    },
-    "SA001-Q02": {
-      "text": "Is the clamp hardware loose or visibly worn?",
+    "BR018-Q02": {
+      "text": "Do the caliper arms return evenly when the lever is released?",
       "seq": 2,
       "answers": {
-        "Yes": "SA-D001",
-        "No": "SA-D002"
+        "Yes": "BR-D026",
+        "No": "BR-D023"
+      }
+    },
+    "BR018-Q03": {
+      "text": "Does the brake cable move freely and allow the caliper to open fully?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D024",
+        "No": "BR018-Q04"
+      }
+    },
+    "BR018-Q04": {
+      "text": "Do the caliper arms move freely at their pivots when the cable is disconnected?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D027",
+        "No": "BR-D025"
+      }
+    },
+    "BR019-Q01": {
+      "text": "Are the brake pads worn to or below their wear indicator?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D021",
+        "No": "BR019-Q02"
+      }
+    },
+    "BR019-Q02": {
+      "text": "Is the inner cable frayed, corroded, or kinked, or is the housing damaged?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D024",
+        "No": "BR019-Q03"
+      }
+    },
+    "BR019-Q03": {
+      "text": "Is cable tension too loose, with excessive slack at the brake?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D025",
+        "No": "BR019-Q04"
+      }
+    },
+    "BR019-Q04": {
+      "text": "Do the pads contact the rim before the lever approaches the handlebar?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D025",
+        "No": "BR-D023"
+      }
+    },
+    "BR020-Q01": {
+      "text": "Does any part of a brake pad touch the tire instead of only the rim?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D023",
+        "No": "BR020-Q02"
+      }
+    },
+    "BR020-Q02": {
+      "text": "Are the pads at the correct height and aligned with the rim braking surface?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D023",
+        "No": "BR020-Q03"
+      }
+    },
+    "BR020-Q03": {
+      "text": "Is the caliper centered so both pads contact and release evenly?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D026",
+        "No": "BR020-Q04"
+      }
+    },
+    "BR020-Q04": {
+      "text": "Is the rim braking surface visibly worn, damaged, or uneven?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D033",
+        "No": "BR-D021"
+      }
+    },
+    "BR021-Q01": {
+      "text": "Is the inner brake cable frayed, rusty, or kinked?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D024",
+        "No": "BR021-Q02"
+      }
+    },
+    "BR021-Q02": {
+      "text": "Is the cable housing cracked, sharply bent, corroded, or poorly seated?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D024",
+        "No": "BR021-Q03"
+      }
+    },
+    "BR021-Q03": {
+      "text": "With the cable disconnected from the caliper, does the inner cable still move roughly or resist movement?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D024",
+        "No": "BR021-Q04"
+      }
+    },
+    "BR021-Q04": {
+      "text": "With the cable disconnected, do the caliper arms move freely at their pivots?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D027",
+        "No": "BR-D025"
       }
     },
     "SA002-Q01": {
@@ -4216,54 +2935,6 @@
         "No": "SA-D002"
       }
     },
-    "SA004-Q01": {
-      "text": "Is the seatpost diameter incompatible with the frame specification?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D005",
-        "No": "SA004-Q02"
-      }
-    },
-    "SA004-Q02": {
-      "text": "Is the seatpost inserted below the minimum insertion mark?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D010",
-        "No": "SA-D004"
-      }
-    },
-    "SA005-Q01": {
-      "text": "Is the seatpost physically seized in the frame?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D006",
-        "No": "SA005-Q02"
-      }
-    },
-    "SA005-Q02": {
-      "text": "Is the post diameter incompatible with the frame?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D005",
-        "No": "SA-D006"
-      }
-    },
-    "SA006-Q01": {
-      "text": "Are saddle rails bent or cracked?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D003",
-        "No": "SA006-Q02"
-      }
-    },
-    "SA006-Q02": {
-      "text": "Does the rail or clamp show visible damage?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D003",
-        "No": "SA-D003"
-      }
-    },
     "SA007-Q01": {
       "text": "Is the seatpost clamp visibly damaged?",
       "seq": 1,
@@ -4278,54 +2949,6 @@
       "answers": {
         "Yes": "SA-D004",
         "No": "SA-D007"
-      }
-    },
-    "SA008-Q01": {
-      "text": "Does the remote lever or cable fail to move the actuator?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D008",
-        "No": "SA008-Q02"
-      }
-    },
-    "SA008-Q02": {
-      "text": "Does the post sink or stick despite normal actuator movement?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D009",
-        "No": "SA-D008"
-      }
-    },
-    "SA009-Q01": {
-      "text": "Does the remote cable or actuator remain engaged?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D008",
-        "No": "SA009-Q02"
-      }
-    },
-    "SA009-Q02": {
-      "text": "Does the post still sink with the remote fully released?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D009",
-        "No": "SA-D008"
-      }
-    },
-    "SA010-Q01": {
-      "text": "Is the post inserted less than the required minimum?",
-      "seq": 1,
-      "answers": {
-        "Yes": "SA-D010",
-        "No": "SA010-Q02"
-      }
-    },
-    "SA010-Q02": {
-      "text": "Is the seatpost seized in the frame?",
-      "seq": 2,
-      "answers": {
-        "Yes": "SA-D006",
-        "No": "SA-D004"
       }
     },
     "SA001-CHECK01": {
@@ -4477,6 +3100,1814 @@
       "text": "Would the desired saddle height violate the minimum insertion marking?",
       "seq": 103,
       "answers": {}
+    },
+    "BR001-V10R-Q01": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D001",
+        "No": "BR001-V10R-Q02"
+      }
+    },
+    "BR001-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D002",
+        "No": "BR001-V10R-Q03"
+      }
+    },
+    "BR001-V10R-Q03": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D007",
+        "No": "BR001-V10R-Q04"
+      }
+    },
+    "BR001-V10R-Q04": {
+      "text": "Does the hydraulic lever feel spongy or improve when pumped, after checking for leaks?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D009",
+        "No": "BR001-V10R-Q05"
+      }
+    },
+    "BR001-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of worn rotor?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D011",
+        "No": "BR001-V10R-Q06"
+      }
+    },
+    "BR001-V10R-Q06": {
+      "text": "Does the brake setup differ from the manufacturer specification after component condition is checked?",
+      "seq": 6,
+      "answers": {
+        "Yes": "BR-D020",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR002-V10R-Q01": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D002",
+        "No": "BR002-V10R-Q02"
+      }
+    },
+    "BR002-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D003",
+        "No": "BR002-V10R-Q03"
+      }
+    },
+    "BR002-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of glazed pads?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D012",
+        "No": "BR002-V10R-Q04"
+      }
+    },
+    "BR002-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of overheated pads?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D013",
+        "No": "BR002-V10R-Q05"
+      }
+    },
+    "BR002-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is pad improperly bedded supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D016",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR003-V10R-Q01": {
+      "text": "Is the wheel axle not fully seated or the retention mechanism incorrectly secured?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D017",
+        "No": "BR003-V10R-Q02"
+      }
+    },
+    "BR003-V10R-Q02": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D004",
+        "No": "BR003-V10R-Q03"
+      }
+    },
+    "BR003-V10R-Q03": {
+      "text": "Does the rotor visibly deviate sideways at the same point during each wheel rotation?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D005",
+        "No": "BR003-V10R-Q04"
+      }
+    },
+    "BR003-V10R-Q04": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D006",
+        "No": "BR003-V10R-Q05"
+      }
+    },
+    "BR003-V10R-Q05": {
+      "text": "Do the brake pistons fail to move or retract evenly during a controlled inspection?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D014",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR004-V10R-Q01": {
+      "text": "Does the rotor visibly deviate sideways at the same point during each wheel rotation?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D005",
+        "No": "BR004-V10R-Q02"
+      }
+    },
+    "BR004-V10R-Q02": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D004",
+        "No": "BR004-V10R-Q03"
+      }
+    },
+    "BR004-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of worn rotor?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D011",
+        "No": "BR004-V10R-Q04"
+      }
+    },
+    "BR004-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of glazed pads?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D012",
+        "No": "BR004-V10R-Q05"
+      }
+    },
+    "BR004-V10R-Q05": {
+      "text": "Does the rim show lateral or radial deformation independent of tire movement?",
+      "seq": 5,
+      "answers": {
+        "Yes": "WT-D012",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR005-V10R-Q01": {
+      "text": "Is fresh hydraulic fluid visibly leaking from a brake hose, lever, fitting, or caliper?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D010",
+        "No": "BR005-V10R-Q02"
+      }
+    },
+    "BR005-V10R-Q02": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D001",
+        "No": "BR005-V10R-Q03"
+      }
+    },
+    "BR005-V10R-Q03": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D007",
+        "No": "BR005-V10R-Q04"
+      }
+    },
+    "BR005-V10R-Q04": {
+      "text": "Does the hydraulic lever feel spongy or improve when pumped, after checking for leaks?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D009",
+        "No": "BR005-V10R-Q05"
+      }
+    },
+    "BR005-V10R-Q05": {
+      "text": "Does the brake setup differ from the manufacturer specification after component condition is checked?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D020",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR006-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D008",
+        "No": "BR006-V10R-Q02"
+      }
+    },
+    "BR006-V10R-Q02": {
+      "text": "Do the brake pistons fail to move or retract evenly during a controlled inspection?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D014",
+        "No": "BR006-V10R-Q03"
+      }
+    },
+    "BR006-V10R-Q03": {
+      "text": "Do the brake pistons fail to move or retract evenly during a controlled inspection?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D015",
+        "No": "BR006-V10R-Q04"
+      }
+    },
+    "BR006-V10R-Q04": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D006",
+        "No": "BR006-V10R-Q05"
+      }
+    },
+    "BR006-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is weak return spring supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D019",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR009-V10R-Q01": {
+      "text": "Is fresh hydraulic fluid visibly leaking from a brake hose, lever, fitting, or caliper?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D010",
+        "No": "BR009-V10R-Q02"
+      }
+    },
+    "BR009-V10R-Q02": {
+      "text": "Does the hydraulic lever feel spongy or improve when pumped, after checking for leaks?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D009",
+        "No": "BR009-V10R-Q03"
+      }
+    },
+    "BR009-V10R-Q03": {
+      "text": "Do the brake pistons fail to move or retract evenly during a controlled inspection?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D014",
+        "No": "BR009-V10R-Q04"
+      }
+    },
+    "BR009-V10R-Q04": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D001",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR011-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of overheated pads?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D013",
+        "No": "BR011-V10R-Q02"
+      }
+    },
+    "BR011-V10R-Q02": {
+      "text": "On inspection, is there observable or measurable evidence of worn rotor?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D011",
+        "No": "BR011-V10R-Q03"
+      }
+    },
+    "BR011-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of glazed pads?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D012",
+        "No": "BR011-V10R-Q04"
+      }
+    },
+    "BR011-V10R-Q04": {
+      "text": "Does the brake setup differ from the manufacturer specification after component condition is checked?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D020",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR012-V10R-Q01": {
+      "text": "Is fresh hydraulic fluid visibly leaking from a brake hose, lever, fitting, or caliper?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D010",
+        "No": "BR012-V10R-Q02"
+      }
+    },
+    "BR012-V10R-Q02": {
+      "text": "Do the brake pistons fail to move or retract evenly during a controlled inspection?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D014",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR015-V10R-Q01": {
+      "text": "Does the rotor visibly deviate sideways at the same point during each wheel rotation?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D005",
+        "No": "BR015-V10R-Q02"
+      }
+    },
+    "BR015-V10R-Q02": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D006",
+        "No": "BR015-V10R-Q03"
+      }
+    },
+    "BR015-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of loose caliper bolts?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D017",
+        "No": "BR015-V10R-Q04"
+      }
+    },
+    "BR015-V10R-Q04": {
+      "text": "Does the brake setup differ from the manufacturer specification after component condition is checked?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D020",
+        "No": "BR015-V10R-Q05"
+      }
+    },
+    "BR015-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is rim brake pad misalignment supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D018",
+        "No": "BR015-V10R-Q06"
+      }
+    },
+    "BR015-V10R-Q06": {
+      "text": "Does a controlled headset play test show looseness or incorrect preload?",
+      "seq": 6,
+      "answers": {
+        "Yes": "SC-D001",
+        "No": "BR015-V10R-Q07"
+      }
+    },
+    "BR015-V10R-Q07": {
+      "text": "Does the rim show lateral or radial deformation independent of tire movement?",
+      "seq": 7,
+      "answers": {
+        "Yes": "WT-D012",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH001-V10R-Q01": {
+      "text": "Is the low-limit stop incorrectly set, either blocking the largest cog or allowing travel toward the spokes?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D006",
+        "No": "SH001-V10R-Q02"
+      }
+    },
+    "SH001-V10R-Q02": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D001",
+        "No": "SH001-V10R-Q03"
+      }
+    },
+    "SH001-V10R-Q03": {
+      "text": "Does a derailleur hanger alignment gauge confirm the hanger is out of alignment?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D005",
+        "No": "SH001-V10R-Q04"
+      }
+    },
+    "SH001-V10R-Q04": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH001-V10R-Q05"
+      }
+    },
+    "SH001-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is shifter malfunction supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D016",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH002-V10R-Q01": {
+      "text": "Is the high-limit stop incorrectly set, either blocking the smallest cog or allowing the chain beyond it?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D007",
+        "No": "SH002-V10R-Q02"
+      }
+    },
+    "SH002-V10R-Q02": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D002",
+        "No": "SH002-V10R-Q03"
+      }
+    },
+    "SH002-V10R-Q03": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH002-V10R-Q04"
+      }
+    },
+    "SH002-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is derailleur spring issue supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D019",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH003-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D004",
+        "No": "SH003-V10R-Q02"
+      }
+    },
+    "SH003-V10R-Q02": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D001",
+        "No": "SH003-V10R-Q03"
+      }
+    },
+    "SH003-V10R-Q03": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH003-V10R-Q04"
+      }
+    },
+    "SH003-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D012",
+        "No": "SH003-V10R-Q05"
+      }
+    },
+    "SH003-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of bent derailleur cage?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D011",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH004-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D004",
+        "No": "SH004-V10R-Q02"
+      }
+    },
+    "SH004-V10R-Q02": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH004-V10R-Q03"
+      }
+    },
+    "SH004-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is derailleur spring issue supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D019",
+        "No": "SH004-V10R-Q04"
+      }
+    },
+    "SH004-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH006-V10R-Q01": {
+      "text": "Does a derailleur hanger alignment gauge confirm the hanger is out of alignment?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D005",
+        "No": "SH006-V10R-Q02"
+      }
+    },
+    "SH006-V10R-Q02": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D008",
+        "No": "SH006-V10R-Q03"
+      }
+    },
+    "SH006-V10R-Q03": {
+      "text": "Is there damaged or worn cassette tooth engagement confirmed after checking chain wear and indexing?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D009",
+        "No": "SH006-V10R-Q04"
+      }
+    },
+    "SH006-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "SH006-V10R-Q05"
+      }
+    },
+    "SH006-V10R-Q05": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH007-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D004",
+        "No": "SH007-V10R-Q02"
+      }
+    },
+    "SH007-V10R-Q02": {
+      "text": "Is the wheel axle not fully seated or the retention mechanism incorrectly secured?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D017",
+        "No": "SH007-V10R-Q03"
+      }
+    },
+    "SH007-V10R-Q03": {
+      "text": "Does a derailleur hanger alignment gauge confirm the hanger is out of alignment?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D005",
+        "No": "SH007-V10R-Q04"
+      }
+    },
+    "SH007-V10R-Q04": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH007-V10R-Q05"
+      }
+    },
+    "SH007-V10R-Q05": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH009-V10R-Q01": {
+      "text": "After checking the component and manufacturer specification, is chainline issue supported by the observed evidence?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D018",
+        "No": "SH009-V10R-Q02"
+      }
+    },
+    "SH009-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D020",
+        "No": "SH009-V10R-Q03"
+      }
+    },
+    "SH009-V10R-Q03": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D008",
+        "No": "SH009-V10R-Q04"
+      }
+    },
+    "SH009-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "SH009-V10R-Q05"
+      }
+    },
+    "SH009-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of incorrect chain length?",
+      "seq": 5,
+      "answers": {
+        "Yes": "DT-D020",
+        "No": "SH009-V10R-Q06"
+      }
+    },
+    "SH009-V10R-Q06": {
+      "text": "On inspection, is there observable or measurable evidence of worn derailleur pulleys?",
+      "seq": 6,
+      "answers": {
+        "Yes": "SH-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH010-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D004",
+        "No": "SH010-V10R-Q02"
+      }
+    },
+    "SH010-V10R-Q02": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D003",
+        "No": "SH010-V10R-Q03"
+      }
+    },
+    "SH010-V10R-Q03": {
+      "text": "Does a derailleur hanger alignment gauge confirm the hanger is out of alignment?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D005",
+        "No": "SH010-V10R-Q04"
+      }
+    },
+    "SH010-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "SH010-V10R-Q05"
+      }
+    },
+    "SH010-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is derailleur spring issue supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D019",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH011-V10R-Q01": {
+      "text": "Is the high-limit stop incorrectly set, either blocking the smallest cog or allowing the chain beyond it?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D007",
+        "No": "SH011-V10R-Q02"
+      }
+    },
+    "SH011-V10R-Q02": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D001",
+        "No": "SH011-V10R-Q03"
+      }
+    },
+    "SH011-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is front derailleur height problem supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D014",
+        "No": "SH011-V10R-Q04"
+      }
+    },
+    "SH011-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is front derailleur angle problem supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D015",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SH014-V10R-Q01": {
+      "text": "Is the low-limit stop incorrectly set, either blocking the largest cog or allowing travel toward the spokes?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SH-D006",
+        "No": "SH014-V10R-Q02"
+      }
+    },
+    "SH014-V10R-Q02": {
+      "text": "After checking the component and manufacturer specification, is front derailleur height problem supported by the observed evidence?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SH-D014",
+        "No": "SH014-V10R-Q03"
+      }
+    },
+    "SH014-V10R-Q03": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SH-D008",
+        "No": "SH014-V10R-Q04"
+      }
+    },
+    "SH014-V10R-Q04": {
+      "text": "Are chainring teeth visibly bent, broken, or excessively worn?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SH-D013",
+        "No": "SH014-V10R-Q05"
+      }
+    },
+    "SH014-V10R-Q05": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 5,
+      "answers": {
+        "Yes": "DT-D003",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT001-V10R-Q01": {
+      "text": "Does a soapy-water leak check show bubbles at the valve core?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D003",
+        "No": "WT001-V10R-Q02"
+      }
+    },
+    "WT001-V10R-Q02": {
+      "text": "Is the valve stem visibly torn, cracked, or leaking at its base?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D004",
+        "No": "WT001-V10R-Q03"
+      }
+    },
+    "WT001-V10R-Q03": {
+      "text": "Is rim tape visibly damaged, displaced, or exposing a spoke hole?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D005",
+        "No": "WT001-V10R-Q04"
+      }
+    },
+    "WT001-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is tire puncture supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D001",
+        "No": "WT001-V10R-Q05"
+      }
+    },
+    "WT001-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is pinch flat supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "WT-D002",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT002-V10R-Q01": {
+      "text": "Does a soapy-water leak check show bubbles at the valve core?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D003",
+        "No": "WT002-V10R-Q02"
+      }
+    },
+    "WT002-V10R-Q02": {
+      "text": "Is the valve stem visibly torn, cracked, or leaking at its base?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D004",
+        "No": "WT002-V10R-Q03"
+      }
+    },
+    "WT002-V10R-Q03": {
+      "text": "Is rim tape visibly damaged, displaced, or exposing a spoke hole?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D005",
+        "No": "WT002-V10R-Q04"
+      }
+    },
+    "WT002-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is tire puncture supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D001",
+        "No": "WT002-V10R-Q05"
+      }
+    },
+    "WT002-V10R-Q05": {
+      "text": "Is there visible casing separation, bulging, exposed cord, or a significant sidewall defect?",
+      "seq": 5,
+      "answers": {
+        "Yes": "WT-D007",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT003-V10R-Q01": {
+      "text": "Is rim tape visibly damaged, displaced, or exposing a spoke hole?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D005",
+        "No": "WT003-V10R-Q02"
+      }
+    },
+    "WT003-V10R-Q02": {
+      "text": "After checking the component and manufacturer specification, is tire puncture supported by the observed evidence?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D001",
+        "No": "WT003-V10R-Q03"
+      }
+    },
+    "WT003-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is pinch flat supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D002",
+        "No": "WT003-V10R-Q04"
+      }
+    },
+    "WT003-V10R-Q04": {
+      "text": "Is there visible casing separation, bulging, exposed cord, or a significant sidewall defect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D007",
+        "No": "WT003-V10R-Q05"
+      }
+    },
+    "WT003-V10R-Q05": {
+      "text": "Is tire pressure below the safe range for this tire, rim, load, and use?",
+      "seq": 5,
+      "answers": {
+        "Yes": "WT-D019",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT004-V10R-Q01": {
+      "text": "Does a soapy-water leak check show bubbles at the valve core?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D003",
+        "No": "WT004-V10R-Q02"
+      }
+    },
+    "WT004-V10R-Q02": {
+      "text": "Is the valve stem visibly torn, cracked, or leaking at its base?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D004",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT005-V10R-Q01": {
+      "text": "Is there visible casing separation, bulging, exposed cord, or a significant sidewall defect?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D006",
+        "No": "WT005-V10R-Q02"
+      }
+    },
+    "WT005-V10R-Q02": {
+      "text": "After checking the component and manufacturer specification, is tire bead issue supported by the observed evidence?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D008",
+        "No": "WT005-V10R-Q03"
+      }
+    },
+    "WT005-V10R-Q03": {
+      "text": "Is tire pressure above the maximum allowed by the tire or rim manufacturer, whichever is lower?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D020",
+        "No": "WT005-V10R-Q04"
+      }
+    },
+    "WT005-V10R-Q04": {
+      "text": "Is there visible casing separation, bulging, exposed cord, or a significant sidewall defect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D007",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT008-V10R-Q01": {
+      "text": "Is the wheel axle not fully seated or the retention mechanism incorrectly secured?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D017",
+        "No": "WT008-V10R-Q02"
+      }
+    },
+    "WT008-V10R-Q02": {
+      "text": "Does the rim show lateral or radial deformation independent of tire movement?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D012",
+        "No": "WT008-V10R-Q03"
+      }
+    },
+    "WT008-V10R-Q03": {
+      "text": "Does spoke tension measurement show an uneven or out-of-spec pattern?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D011",
+        "No": "WT008-V10R-Q04"
+      }
+    },
+    "WT008-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of incorrect tire size?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D021",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT011-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of broken spoke?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D010",
+        "No": "WT011-V10R-Q02"
+      }
+    },
+    "WT011-V10R-Q02": {
+      "text": "Is the wheel axle not fully seated or the retention mechanism incorrectly secured?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D017",
+        "No": "WT011-V10R-Q03"
+      }
+    },
+    "WT011-V10R-Q03": {
+      "text": "Is axle or hub movement confirmed with wheel retention checked first?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D015",
+        "No": "WT011-V10R-Q04"
+      }
+    },
+    "WT011-V10R-Q04": {
+      "text": "Does spoke tension measurement show an uneven or out-of-spec pattern?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D011",
+        "No": "WT011-V10R-Q05"
+      }
+    },
+    "WT011-V10R-Q05": {
+      "text": "Does the rim show lateral or radial deformation independent of tire movement?",
+      "seq": 5,
+      "answers": {
+        "Yes": "WT-D012",
+        "No": "WT011-V10R-Q06"
+      }
+    },
+    "WT011-V10R-Q06": {
+      "text": "After checking the component and manufacturer specification, is hub bearing wear supported by the observed evidence?",
+      "seq": 6,
+      "answers": {
+        "Yes": "WT-D013",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT013-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of broken spoke?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D010",
+        "No": "WT013-V10R-Q02"
+      }
+    },
+    "WT013-V10R-Q02": {
+      "text": "Does spoke tension measurement show an uneven or out-of-spec pattern?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D011",
+        "No": "WT013-V10R-Q03"
+      }
+    },
+    "WT013-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is corroded spoke nipple supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D018",
+        "No": "DX-REVIEW"
+      }
+    },
+    "WT015-V10R-Q01": {
+      "text": "Is axle or hub movement confirmed with wheel retention checked first?",
+      "seq": 1,
+      "answers": {
+        "Yes": "WT-D015",
+        "No": "WT015-V10R-Q02"
+      }
+    },
+    "WT015-V10R-Q02": {
+      "text": "After checking the component and manufacturer specification, is hub bearing wear supported by the observed evidence?",
+      "seq": 2,
+      "answers": {
+        "Yes": "WT-D013",
+        "No": "WT015-V10R-Q03"
+      }
+    },
+    "WT015-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is hub cone adjustment issue supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "WT-D014",
+        "No": "WT015-V10R-Q04"
+      }
+    },
+    "WT015-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is freehub issue supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "WT-D016",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT001-V10R-Q01": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D001",
+        "No": "DT001-V10R-Q02"
+      }
+    },
+    "DT001-V10R-Q02": {
+      "text": "Is there damaged or worn cassette tooth engagement confirmed after checking chain wear and indexing?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D002",
+        "No": "DT001-V10R-Q03"
+      }
+    },
+    "DT001-V10R-Q03": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 3,
+      "answers": {
+        "Yes": "DT-D003",
+        "No": "DT001-V10R-Q04"
+      }
+    },
+    "DT001-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is chainline issue supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "DT-D015",
+        "No": "DT001-V10R-Q05"
+      }
+    },
+    "DT001-V10R-Q05": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 5,
+      "answers": {
+        "Yes": "SH-D017",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT003-V10R-Q01": {
+      "text": "After checking the component and manufacturer specification, is dry chain supported by the observed evidence?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D005",
+        "No": "DT003-V10R-Q02"
+      }
+    },
+    "DT003-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D019",
+        "No": "DT003-V10R-Q03"
+      }
+    },
+    "DT003-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is stiff chain link supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "DT-D004",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT004-V10R-Q01": {
+      "text": "After checking the component and manufacturer specification, is dry chain supported by the observed evidence?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D005",
+        "No": "DT004-V10R-Q02"
+      }
+    },
+    "DT004-V10R-Q02": {
+      "text": "Does a compatible chain-wear gauge show wear beyond the drivetrain manufacturer limit?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D001",
+        "No": "DT004-V10R-Q03"
+      }
+    },
+    "DT004-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is cross-chaining supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "DT-D014",
+        "No": "DT004-V10R-Q04"
+      }
+    },
+    "DT004-V10R-Q04": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 4,
+      "answers": {
+        "Yes": "DT-D019",
+        "No": "DT004-V10R-Q05"
+      }
+    },
+    "DT004-V10R-Q05": {
+      "text": "After checking the component and manufacturer specification, is excess lubrication supported by the observed evidence?",
+      "seq": 5,
+      "answers": {
+        "Yes": "DT-D006",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT006-V10R-Q01": {
+      "text": "Is there damaged or worn cassette tooth engagement confirmed after checking chain wear and indexing?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D002",
+        "No": "DT006-V10R-Q02"
+      }
+    },
+    "DT006-V10R-Q02": {
+      "text": "Is there damaged or worn cassette tooth engagement confirmed after checking chain wear and indexing?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D017",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT007-V10R-Q01": {
+      "text": "Are chainring teeth visibly bent, broken, or excessively worn?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D018",
+        "No": "DT007-V10R-Q02"
+      }
+    },
+    "DT007-V10R-Q02": {
+      "text": "Is there damaged or worn cassette tooth engagement confirmed after checking chain wear and indexing?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D017",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT008-V10R-Q01": {
+      "text": "Are chainring teeth visibly bent, broken, or excessively worn?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D007",
+        "No": "DT008-V10R-Q02"
+      }
+    },
+    "DT008-V10R-Q02": {
+      "text": "On inspection, is there observable or measurable evidence of loose crank arm?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D008",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT009-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of loose crank arm?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D008",
+        "No": "DT009-V10R-Q02"
+      }
+    },
+    "DT009-V10R-Q02": {
+      "text": "On inspection, is there observable or measurable evidence of loose bottom bracket?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "DT011-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of worn bottom bracket?",
+      "seq": 1,
+      "answers": {
+        "Yes": "DT-D009",
+        "No": "DT011-V10R-Q02"
+      }
+    },
+    "DT011-V10R-Q02": {
+      "text": "On inspection, is there observable or measurable evidence of loose bottom bracket?",
+      "seq": 2,
+      "answers": {
+        "Yes": "DT-D010",
+        "No": "DT011-V10R-Q03"
+      }
+    },
+    "DT011-V10R-Q03": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 3,
+      "answers": {
+        "Yes": "DT-D011",
+        "No": "DT011-V10R-Q04"
+      }
+    },
+    "DT011-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is pedal bearing wear supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "DT-D012",
+        "No": "DT011-V10R-Q05"
+      }
+    },
+    "DT011-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of pedal body looseness?",
+      "seq": 5,
+      "answers": {
+        "Yes": "DT-D013",
+        "No": "DT011-V10R-Q06"
+      }
+    },
+    "DT011-V10R-Q06": {
+      "text": "On inspection, is there observable or measurable evidence of loose chainring bolts?",
+      "seq": 6,
+      "answers": {
+        "Yes": "DT-D021",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SC002-V10R-Q01": {
+      "text": "Does a controlled headset play test show looseness or incorrect preload?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SC-D001",
+        "No": "SC002-V10R-Q02"
+      }
+    },
+    "SC002-V10R-Q02": {
+      "text": "Does the headset feel notchy or rough with other steering components isolated?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SC-D002",
+        "No": "SC002-V10R-Q03"
+      }
+    },
+    "SC002-V10R-Q03": {
+      "text": "Does a controlled headset play test show looseness or incorrect preload?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SC-D005",
+        "No": "SC002-V10R-Q04"
+      }
+    },
+    "SC002-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is fork crown race issue supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SC-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SC004-V10R-Q01": {
+      "text": "Does the headset feel notchy or rough with other steering components isolated?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SC-D002",
+        "No": "SC004-V10R-Q02"
+      }
+    },
+    "SC004-V10R-Q02": {
+      "text": "After checking the component and manufacturer specification, is over-tightened headset supported by the observed evidence?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SC-D003",
+        "No": "SC004-V10R-Q03"
+      }
+    },
+    "SC004-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is fork crown race issue supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SC-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SC005-V10R-Q01": {
+      "text": "Is there movement at the handlebar or stem clamping interface, or visibly damaged clamp hardware?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SC-D004",
+        "No": "SC005-V10R-Q02"
+      }
+    },
+    "SC005-V10R-Q02": {
+      "text": "Is there movement at the handlebar or stem clamping interface, or visibly damaged clamp hardware?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SC-D009",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SC006-V10R-Q01": {
+      "text": "Is there movement at the handlebar or stem clamping interface, or visibly damaged clamp hardware?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SC-D004",
+        "No": "SC006-V10R-Q02"
+      }
+    },
+    "SC006-V10R-Q02": {
+      "text": "Does a controlled headset play test show looseness or incorrect preload?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SC-D005",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SU001-V10R-Q01": {
+      "text": "Is suspension air pressure outside the manufacturer setup recommendation for the rider?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SU-D001",
+        "No": "SU001-V10R-Q02"
+      }
+    },
+    "SU001-V10R-Q02": {
+      "text": "Does measured sag fall outside the suspension manufacturer recommended range?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SU-D002",
+        "No": "SU001-V10R-Q03"
+      }
+    },
+    "SU001-V10R-Q03": {
+      "text": "After checking the component and manufacturer specification, is suspension overdue for service supported by the observed evidence?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SU-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SU003-V10R-Q01": {
+      "text": "Does the suspension remain nonfunctional after settings and lockout have been checked, requiring teacher service?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SU-D004",
+        "No": "SU003-V10R-Q02"
+      }
+    },
+    "SU003-V10R-Q02": {
+      "text": "Is the suspension lockout actually engaged?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SU-D003",
+        "No": "SU003-V10R-Q03"
+      }
+    },
+    "SU003-V10R-Q03": {
+      "text": "Is suspension air pressure outside the manufacturer setup recommendation for the rider?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SU-D001",
+        "No": "SU003-V10R-Q04"
+      }
+    },
+    "SU003-V10R-Q04": {
+      "text": "After checking the component and manufacturer specification, is suspension overdue for service supported by the observed evidence?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SU-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR016-V10R-Q01": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D021",
+        "No": "BR016-V10R-Q02"
+      }
+    },
+    "BR016-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D022",
+        "No": "BR016-V10R-Q03"
+      }
+    },
+    "BR016-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of rim brake pads incorrectly positioned or aligned?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D023",
+        "No": "BR016-V10R-Q04"
+      }
+    },
+    "BR016-V10R-Q04": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D025",
+        "No": "BR016-V10R-Q05"
+      }
+    },
+    "BR016-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of rim brake pads glazed or hardened?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D034",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR017-V10R-Q01": {
+      "text": "On inspection, is there observable or measurable evidence of rim braking surface worn or damaged?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D033",
+        "No": "BR017-V10R-Q02"
+      }
+    },
+    "BR017-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D022",
+        "No": "BR017-V10R-Q03"
+      }
+    },
+    "BR017-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of rim brake pads incorrectly positioned or aligned?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D023",
+        "No": "BR017-V10R-Q04"
+      }
+    },
+    "BR017-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of rim brake pads glazed or hardened?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D034",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR022-V10R-Q01": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D028",
+        "No": "BR022-V10R-Q02"
+      }
+    },
+    "BR022-V10R-Q02": {
+      "text": "Is oil, grease, or another contaminant visibly present on the relevant component?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D029",
+        "No": "BR022-V10R-Q03"
+      }
+    },
+    "BR022-V10R-Q03": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D030",
+        "No": "BR022-V10R-Q04"
+      }
+    },
+    "BR022-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of rim brake pads glazed or hardened?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D034",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR023-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D032",
+        "No": "BR023-V10R-Q02"
+      }
+    },
+    "BR023-V10R-Q02": {
+      "text": "Does the rotor visibly deviate sideways at the same point during each wheel rotation?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D005",
+        "No": "BR023-V10R-Q03"
+      }
+    },
+    "BR023-V10R-Q03": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D030",
+        "No": "BR023-V10R-Q04"
+      }
+    },
+    "BR023-V10R-Q04": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D031",
+        "No": "BR023-V10R-Q05"
+      }
+    },
+    "BR023-V10R-Q05": {
+      "text": "On inspection, is there observable or measurable evidence of mechanical disc brake actuator arm or pivot binding?",
+      "seq": 5,
+      "answers": {
+        "Yes": "BR-D035",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR024-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D032",
+        "No": "BR024-V10R-Q02"
+      }
+    },
+    "BR024-V10R-Q02": {
+      "text": "Are the brake pads at or below the manufacturer wear limit?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D028",
+        "No": "BR024-V10R-Q03"
+      }
+    },
+    "BR024-V10R-Q03": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D030",
+        "No": "DX-REVIEW"
+      }
+    },
+    "BR025-V10R-Q01": {
+      "text": "Does the disconnected cable or housing show corrosion, fraying, kinks, or restricted movement?",
+      "seq": 1,
+      "answers": {
+        "Yes": "BR-D032",
+        "No": "BR025-V10R-Q02"
+      }
+    },
+    "BR025-V10R-Q02": {
+      "text": "Does a controlled cable tension or indexing check show this setting is incorrect?",
+      "seq": 2,
+      "answers": {
+        "Yes": "BR-D030",
+        "No": "BR025-V10R-Q03"
+      }
+    },
+    "BR025-V10R-Q03": {
+      "text": "Is the rotor or caliper visibly off-center relative to the pad clearance?",
+      "seq": 3,
+      "answers": {
+        "Yes": "BR-D031",
+        "No": "BR025-V10R-Q04"
+      }
+    },
+    "BR025-V10R-Q04": {
+      "text": "On inspection, is there observable or measurable evidence of mechanical disc brake actuator arm or pivot binding?",
+      "seq": 4,
+      "answers": {
+        "Yes": "BR-D035",
+        "No": "DX-REVIEW"
+      }
+    },
+    "IN001-V10R-Q01": {
+      "text": "Is a frame or component mounting bolt visibly loose or below its specified tightening condition?",
+      "seq": 1,
+      "answers": {
+        "Yes": "IN-D001",
+        "No": "DX-REVIEW"
+      }
+    },
+    "IN002-V10R-Q01": {
+      "text": "Is a suspected frame crack visible or confirmed at the affected area? Stop use and request teacher inspection.",
+      "seq": 1,
+      "answers": {
+        "Yes": "IN-D002",
+        "No": "DX-REVIEW"
+      }
+    },
+    "IN003-V10R-Q01": {
+      "text": "Does the bottle cage move because its mounting bolts are loose?",
+      "seq": 1,
+      "answers": {
+        "Yes": "IN-D003",
+        "No": "DX-REVIEW"
+      }
+    },
+    "IN004-V10R-Q01": {
+      "text": "Are the pedal or crank threads visibly stripped, crossed, or unable to hold the pedal securely?",
+      "seq": 1,
+      "answers": {
+        "Yes": "IN-D004",
+        "No": "DX-REVIEW"
+      }
+    },
+    "IN005-V10R-Q01": {
+      "text": "Is the derailleur hanger mounting interface visibly cracked, stripped, or unable to secure the hanger?",
+      "seq": 1,
+      "answers": {
+        "Yes": "IN-D005",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA001-V10R-Q01": {
+      "text": "Are the saddle rails visibly damaged, loose, or moving at their clamp?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA001-V10R-Q02"
+      }
+    },
+    "SA001-V10R-Q02": {
+      "text": "Are the saddle rails visibly damaged, loose, or moving at their clamp?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D001",
+        "No": "SA001-V10R-Q03"
+      }
+    },
+    "SA001-V10R-Q03": {
+      "text": "On inspection, is there observable or measurable evidence of incorrect saddle clamp torque?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SA-D002",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA004-V10R-Q01": {
+      "text": "Is the seatpost clamp visibly loose, damaged, or unable to hold the post?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D004",
+        "No": "SA004-V10R-Q02"
+      }
+    },
+    "SA004-V10R-Q02": {
+      "text": "Does a caliper measurement show a seatpost diameter incompatible with the frame specification?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D005",
+        "No": "SA004-V10R-Q03"
+      }
+    },
+    "SA004-V10R-Q03": {
+      "text": "Is the post above its minimum insertion mark or below the frame-required insertion depth?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SA-D010",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA005-V10R-Q01": {
+      "text": "Does a caliper measurement show a seatpost diameter incompatible with the frame specification?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D005",
+        "No": "SA005-V10R-Q02"
+      }
+    },
+    "SA005-V10R-Q02": {
+      "text": "Does the seatpost remain stuck with the clamp fully released, without forcing it?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D006",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA006-V10R-Q01": {
+      "text": "Are the saddle rails visibly damaged, loose, or moving at their clamp?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA008-V10R-Q01": {
+      "text": "Does the dropper fail to hold height despite the remote and actuator being fully released?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D009",
+        "No": "SA008-V10R-Q02"
+      }
+    },
+    "SA008-V10R-Q02": {
+      "text": "Does the remote cable or actuator fail to move or return correctly?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D008",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA009-V10R-Q01": {
+      "text": "Does the dropper fail to hold height despite the remote and actuator being fully released?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D009",
+        "No": "SA009-V10R-Q02"
+      }
+    },
+    "SA009-V10R-Q02": {
+      "text": "Does the remote cable or actuator fail to move or return correctly?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D008",
+        "No": "DX-REVIEW"
+      }
+    },
+    "SA010-V10R-Q01": {
+      "text": "Is the seatpost clamp visibly loose, damaged, or unable to hold the post?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D004",
+        "No": "SA010-V10R-Q02"
+      }
+    },
+    "SA010-V10R-Q02": {
+      "text": "Does a caliper measurement show a seatpost diameter incompatible with the frame specification?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D005",
+        "No": "SA010-V10R-Q03"
+      }
+    },
+    "SA010-V10R-Q03": {
+      "text": "Does the seatpost remain stuck with the clamp fully released, without forcing it?",
+      "seq": 3,
+      "answers": {
+        "Yes": "SA-D006",
+        "No": "SA010-V10R-Q04"
+      }
+    },
+    "SA010-V10R-Q04": {
+      "text": "Is the post above its minimum insertion mark or below the frame-required insertion depth?",
+      "seq": 4,
+      "answers": {
+        "Yes": "SA-D010",
+        "No": "DX-REVIEW"
+      }
     }
   },
   "diagnoses": {
@@ -9345,6 +9776,479 @@
         }
       ]
     },
+    "WT-D021": {
+      "name": "Incorrect tire size",
+      "category": "Wheels & Tires",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "A tire that is too large for the frame or fork can rub, jam the wheel and cause a crash."
+      ],
+      "repairs": [
+        "Replace With Correct Tire Size"
+      ],
+      "tools": [
+        "T021",
+        "T036"
+      ],
+      "bbb4": [
+        "BBB4 Ch.2, Tires & Tubes — Tire Installation and Inflation"
+      ],
+      "steps": []
+    },
+    "SU-D011": {
+      "name": "Incorrect rebound setting",
+      "category": "Suspension",
+      "difficulty": "Intermediate",
+      "safetyCritical": false,
+      "repairLevel": "Adjust",
+      "rideable": "Yes",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "10",
+      "warnings": [
+        "Incorrect rebound can make the fork top out harshly or pack down and reduce control."
+      ],
+      "repairs": [
+        "Set Rebound Damping"
+      ],
+      "tools": [
+        "T031"
+      ],
+      "bbb4": [
+        "BBB4 Ch.16, Suspension — Air Spring Setup and Adjustment"
+      ],
+      "steps": []
+    },
+    "SU-D012": {
+      "name": "Shock air valve leak",
+      "category": "Suspension",
+      "difficulty": "Advanced",
+      "safetyCritical": false,
+      "repairLevel": "Repair",
+      "rideable": "Caution",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "30",
+      "warnings": [
+        "A leaking air valve lets the shock lose pressure and ride poorly."
+      ],
+      "repairs": [
+        "Inspect Valve O-Rings or Replace Valve"
+      ],
+      "tools": [
+        "T031",
+        "T032"
+      ],
+      "bbb4": [
+        "BBB4 Ch.16, Suspension — Air Spring Inspection"
+      ],
+      "steps": []
+    },
+    "DT-D021": {
+      "name": "Loose chainring bolts",
+      "category": "Drivetrain",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "15",
+      "warnings": [
+        "Loose chainring bolts can strip or fall out, causing chain drops and crank damage."
+      ],
+      "repairs": [
+        "Tighten Chainring Bolts to Torque"
+      ],
+      "tools": [
+        "T035"
+      ],
+      "bbb4": [
+        "BBB4 Ch.7, Cranksets — Chainring Inspection and Replacement"
+      ],
+      "steps": []
+    },
+    "BR-D021": {
+      "name": "Rim brake pads worn",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "Caution",
+      "studentRepairable": "Yes",
+      "timeEstimate": "15",
+      "warnings": [
+        "Worn rim brake pads reduce stopping power. Replace pads before riding and confirm the wear indicators and pad type are correct."
+      ],
+      "repairs": [
+        "1. Inspect pad wear indicators and pad compound. 2. Remove worn pads and install the correct replacement pads. 3. Set pad position and toe-in as specified for the brake. 4. Check secure fasteners and test braking while stationary, then at walking speed."
+      ],
+      "tools": [
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Caliper Rim Brakes—Brake Pads, pp.173–175"
+      ],
+      "steps": []
+    },
+    "BR-D022": {
+      "name": "Rim or brake-pad braking surfaces contaminated",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Clean / replace",
+      "rideable": "No",
+      "studentRepairable": "Yes",
+      "timeEstimate": "20",
+      "warnings": [
+        "Oil or cleaning-product residue on pads or the rim can severely reduce braking. Do not ride until braking surfaces are cleaned and contaminated pads are replaced."
+      ],
+      "repairs": [
+        "1. Identify whether contamination is on the pad, rim, or both. 2. Clean the rim braking track with an appropriate non-oily cleaner. 3. Replace pads contaminated by oil or grease; do not rely on sanding to recover oil-soaked pads. 4. Recheck braking performance before riding."
+      ],
+      "tools": [
+        "T037",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Cable System and Caliper Rim Brakes—Brake Pads, pp.171–175"
+      ],
+      "steps": []
+    },
+    "BR-D023": {
+      "name": "Rim brake pads incorrectly positioned or aligned",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Yes",
+      "timeEstimate": "15",
+      "warnings": [
+        "A pad contacting the tire can damage the tire and cause sudden failure. Confirm the entire pad contacts only the rim braking track before riding."
+      ],
+      "repairs": [
+        "1. Loosen pad fixing hardware enough to adjust the pad. 2. Position the pad fully on the rim braking track, clear of the tire and rim edge. 3. Set the pad face and toe-in according to the brake design. 4. Tighten to the manufacturer's torque and verify clearance through a full wheel rotation."
+      ],
+      "tools": [
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Brake Pad Alignment—Vertical Height, Tangential, Vertical Face, and Pad Toe, pp.174–175"
+      ],
+      "steps": []
+    },
+    "BR-D024": {
+      "name": "Rim brake cable or housing damaged or sticking",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Replace / service",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "25",
+      "warnings": [
+        "A frayed, corroded, or sticking brake cable can fail or prevent the brake from releasing. Replace damaged cable or housing; do not ride until checked."
+      ],
+      "repairs": [
+        "1. Inspect the inner cable for fraying, corrosion, kinks, and broken strands. 2. Inspect housing for cracks, crushing, sharp bends, and poor seating. 3. Replace damaged cable and/or housing using correct brake-rated components. 4. Cut and cap cable ends, set tension, and verify smooth return."
+      ],
+      "tools": [
+        "T013",
+        "T014",
+        "T015",
+        "T035"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Cable System—Cable Lubrication and Cable Housing Length, pp.171–172; Ch.17, Broken Brake Cable, p.222"
+      ],
+      "steps": []
+    },
+    "BR-D025": {
+      "name": "Rim brake cable tension incorrectly adjusted",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Yes",
+      "timeEstimate": "10",
+      "warnings": [
+        "Incorrect cable tension can cause inadequate braking or excessive lever travel. Test both brakes and confirm full release before riding."
+      ],
+      "repairs": [
+        "1. Inspect pad wear and wheel seating first. 2. Use the barrel adjuster or cable clamp to set appropriate cable tension. 3. Confirm both pads clear the rim when released and engage before the lever approaches the handlebar. 4. Secure the cable pinch bolt to specification and test."
+      ],
+      "tools": [
+        "T013",
+        "T015",
+        "T035"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Brake Levers and Cable System, pp.170–172"
+      ],
+      "steps": []
+    },
+    "BR-D026": {
+      "name": "Rim brake caliper not centered or return spring unbalanced",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "An off-centre caliper or weak return spring can cause rubbing or uneven braking. Confirm both pads engage and release correctly."
+      ],
+      "repairs": [
+        "1. Confirm the wheel is correctly seated and rim is true. 2. Center the caliper using its mounting/centering adjustment. 3. Adjust return spring tension evenly where the brake design allows. 4. Confirm equal pad clearance and reliable return after repeated lever pulls."
+      ],
+      "tools": [
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Linear-Pull Caliper Adjustment, p.176; Cantilever Caliper Adjustment, p.177; Dual-Pivot Caliper Adjustment, p.180; Side-Pull Caliper Adjustment, p.181"
+      ],
+      "steps": []
+    },
+    "BR-D027": {
+      "name": "Rim brake caliper pivots binding",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Service / replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "25",
+      "warnings": [
+        "Binding caliper pivots can prevent reliable brake application or release. Service or replace the caliper and verify operation before riding."
+      ],
+      "repairs": [
+        "1. Disconnect the cable and check caliper arm movement. 2. Inspect pivots for corrosion, dirt, or damage. 3. Clean and service only as permitted by the brake manufacturer. 4. Replace a damaged or persistently binding caliper; verify return and braking."
+      ],
+      "tools": [
+        "T041",
+        "T037",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Caliper Rim Brakes and Caliper Adjustment, pp.173–181"
+      ],
+      "steps": []
+    },
+    "BR-D028": {
+      "name": "Mechanical disc brake pads worn",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "Caution",
+      "studentRepairable": "Yes",
+      "timeEstimate": "15",
+      "warnings": [
+        "Worn mechanical disc pads reduce braking and may damage the rotor. Replace pads before riding and verify the manufacturer's minimum thickness."
+      ],
+      "repairs": [
+        "1. Remove the wheel and inspect pad thickness against the manufacturer's limit. 2. Replace worn pads as a set using the correct compound and orientation. 3. Set fixed and moving pad clearance. 4. Reinstall the wheel, check rotor clearance, and follow the manufacturer's bedding-in procedure."
+      ],
+      "tools": [
+        "T010",
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Brake Pads, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
+      ],
+      "steps": []
+    },
+    "BR-D029": {
+      "name": "Mechanical disc brake pads or rotor contaminated",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Clean / replace",
+      "rideable": "No",
+      "studentRepairable": "Yes",
+      "timeEstimate": "20",
+      "warnings": [
+        "Contaminated pads or rotor can cause severe loss of braking. Replace contaminated pads and clean the rotor using an appropriate method before riding."
+      ],
+      "repairs": [
+        "1. Identify the contaminant and its source. 2. Clean the rotor with an appropriate disc-brake cleaner or isopropyl alcohol on a clean lint-free cloth. 3. Replace oil-contaminated pads. 4. Reinstall, set pad clearance, and bed in replacement pads as specified."
+      ],
+      "tools": [
+        "T037",
+        "T041",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Brake Pads and Disc Brake Rotors, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
+      ],
+      "steps": []
+    },
+    "BR-D030": {
+      "name": "Mechanical disc brake cable tension or pad clearance incorrectly adjusted",
+      "category": "Brakes",
+      "difficulty": "Beginner",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Yes",
+      "timeEstimate": "15",
+      "warnings": [
+        "Incorrect cable tension or pad clearance can cause poor braking or rotor drag. Adjust to the brake manufacturer's specifications and test before riding."
+      ],
+      "repairs": [
+        "1. Inspect pad wear and confirm the wheel is seated. 2. Set the fixed pad and moving-pad clearance according to the caliper design. 3. Adjust cable tension so the actuator has the specified travel and reserve. 4. Tighten all cable and caliper fasteners to specification and test."
+      ],
+      "tools": [
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever and Caliper Pad Alignment and Clearance, pp.162–163"
+      ],
+      "steps": []
+    },
+    "BR-D031": {
+      "name": "Mechanical disc brake caliper or rotor misaligned",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "A misaligned caliper or rotor can cause persistent rubbing and reduced braking. Correct alignment and verify secure mounting before riding."
+      ],
+      "repairs": [
+        "1. Confirm the wheel is fully seated and rotor is not visibly damaged. 2. Loosen caliper mounting bolts enough to align the caliper. 3. Set pad clearance using the caliper's adjustment method. 4. Tighten mounting bolts to specification and spin the wheel to confirm clearance."
+      ],
+      "tools": [
+        "T009",
+        "T041",
+        "T035",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Mechanical Disc Brake Systems—Caliper Pad Alignment and Clearance, pp.162–164"
+      ],
+      "steps": []
+    },
+    "BR-D032": {
+      "name": "Mechanical disc brake cable or housing damaged or sticking",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Replace / service",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "25",
+      "warnings": [
+        "A damaged or sticking cable can prevent braking or full release. Replace damaged cable/housing and confirm the actuator returns freely."
+      ],
+      "repairs": [
+        "1. Inspect cable and housing for corrosion, fraying, crushing, and tight bends. 2. Disconnect the cable and check for smooth movement. 3. Replace damaged brake cable/housing with compatible parts. 4. Reconnect, set tension, secure the pinch bolt, and confirm actuator return."
+      ],
+      "tools": [
+        "T013",
+        "T014",
+        "T015",
+        "T041",
+        "T035"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever, pp.162–163; Ch.12, Cable System, pp.171–172"
+      ],
+      "steps": []
+    },
+    "BR-D033": {
+      "name": "Rim braking surface worn or damaged",
+      "category": "Brakes",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / replace wheel or rim",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "30",
+      "warnings": [
+        "A worn, cracked, or damaged rim braking surface may fail under braking. Remove the wheel from service and have it assessed; replace if outside wear limits."
+      ],
+      "repairs": [
+        "1. Inspect the rim braking track for a wear-indicator change, concavity, cracks, bulges, or other damage. 2. Compare findings with the rim manufacturer's wear limits. 3. Do not attempt to repair a structurally worn or cracked rim. 4. Replace the rim/wheel as required and inspect brake-pad setup."
+      ],
+      "tools": [
+        "T037",
+        "T036",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Caliper Rim Brakes and Brake Pads, pp.173–175"
+      ],
+      "steps": []
+    },
+    "BR-D034": {
+      "name": "Rim brake pads glazed or hardened",
+      "category": "Brakes",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Prepare / replace",
+      "rideable": "Caution",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "Glazed or heat-damaged pads can reduce braking and cause noise. Prepare or replace pads according to manufacturer guidance and verify braking performance."
+      ],
+      "repairs": [
+        "1. Inspect pads for a shiny, hardened, or heat-damaged surface. 2. Replace pads if contaminated, overheated, or beyond service limits. 3. If manufacturer guidance permits, lightly prepare the pad surface and remove residue. 4. Clean the rim braking track, set pad alignment, and test."
+      ],
+      "tools": [
+        "T041",
+        "T037",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.12, Caliper Rim Brakes—Brake Pads and Pad Alignment, pp.173–175"
+      ],
+      "steps": []
+    },
+    "BR-D035": {
+      "name": "Mechanical disc brake actuator arm or pivot binding",
+      "category": "Brakes",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Service / replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "30",
+      "warnings": [
+        "A sticking actuator arm can prevent consistent brake application or release. Do not ride until the caliper is serviced or replaced and tested."
+      ],
+      "repairs": [
+        "1. Disconnect the cable and move the actuator arm through its range. 2. Inspect for damage, contamination, or seized pivot movement. 3. Service only according to the caliper manufacturer's procedure; do not dismantle sealed assemblies. 4. Replace the caliper if the arm still binds, then set pad clearance and test."
+      ],
+      "tools": [
+        "T041",
+        "T037",
+        "T038"
+      ],
+      "bbb4": [
+        "BBB4 Ch.11, Mechanical Disc Brake Systems—Caliper Pad Alignment and Clearance, pp.162–164"
+      ],
+      "steps": []
+    },
     "IN-D001": {
       "name": "Loose frame bolt",
       "category": "Inspection",
@@ -9550,7 +10454,10 @@
       "repairs": [
         "Inspect loose saddle rail clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T035",
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9584,7 +10491,9 @@
       "repairs": [
         "Inspect incorrect saddle clamp torque and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T035"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9618,7 +10527,9 @@
       "repairs": [
         "Inspect damaged saddle rails and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9652,7 +10563,10 @@
       "repairs": [
         "Inspect loose seatpost clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T035",
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9686,7 +10600,10 @@
       "repairs": [
         "Inspect incorrect seatpost diameter and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T036",
+        "T035"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9724,7 +10641,9 @@
       "repairs": [
         "Inspect seized seatpost and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9762,7 +10681,10 @@
       "repairs": [
         "Inspect damaged seatpost clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T035",
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9796,7 +10718,10 @@
       "repairs": [
         "Inspect dropper post cable or actuator malfunction and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T013",
+        "T014"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9830,7 +10755,9 @@
       "repairs": [
         "Inspect dropper post internal mechanism failure and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T037"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9864,7 +10791,10 @@
       "repairs": [
         "Inspect seatpost inserted below minimum insertion depth and follow manufacturer service instructions; replace damaged parts and verify safe function."
       ],
-      "tools": [],
+      "tools": [
+        "T035",
+        "T036"
+      ],
       "bbb4": [
         "BBB4 Ch.13, Handle Bars, Stems, Saddle, Seatpost"
       ],
@@ -9880,6 +10810,36 @@
         {
           "title": "If correct height is impossible, obtain a compatible post",
           "detail": "If correct height is impossible, obtain a compatible post. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "DX-REVIEW": {
+      "name": "Diagnosis not confirmed: teacher inspection required",
+      "category": "Inspection",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Inspect",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "Not estimated",
+      "warnings": [
+        "Do not return bicycle to service until the reported fault is identified and a teacher or qualified mechanic verifies safety."
+      ],
+      "repairs": [
+        "Record the symptom and observations; ask teacher to perform further inspection. Do not replace parts based on an unconfirmed cause."
+      ],
+      "tools": [],
+      "bbb4": [
+        "BBB4 Ch.1, Basic Mechanical Skills: diagnosing mechanical problems"
+      ],
+      "steps": [
+        {
+          "title": "Stop and document",
+          "detail": "Record what was checked and which observations were not confirmed."
+        },
+        {
+          "title": "Ask for inspection",
+          "detail": "Have a teacher or qualified mechanic inspect the bicycle before riding or repairing."
         }
       ]
     }
@@ -10044,6 +11004,10 @@
     "T040": {
       "name": "Threadlocker",
       "category": "General"
+    },
+    "T041": {
+      "name": "Hex Wrench Set",
+      "category": "Brakes"
     }
   }
 }
