@@ -68,7 +68,7 @@
   /* ---------- Views ---------- */
   function viewHome(showBrowse = false) {
     flow = null;
-    const cats = ["All", ...new Set(data.symptoms.map(s => s.category))];
+    const cats = ["All", ...[...new Set(data.symptoms.map(s => s.category))].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }))];
     const levels = ["All", "Beginner", "Intermediate", "Advanced"];
     const list = h("div", { id: "symptom-list" });
 
@@ -78,13 +78,17 @@
         (filters.category === "All" || s.category === filters.category) &&
         (filters.level === "All" || s.level === filters.level) &&
         (!q || (s.name + " " + s.category + " " + s.subcategory).toLowerCase().includes(q)));
-      hits.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
-      list.replaceChildren(...(hits.length ? [
-        h("ul", { class: "cards" }, hits.map(s => h("li", {},
-          h("a", { class: "card", href: "#/symptom/" + s.id },
-            h("span", { class: "card-title" }, s.name),
-            badge(s.level, "lvl-" + slug(s.level))))))
-      ] : [h("p", { class: "muted" }, "No symptoms match. Try a different word or clear the filters.")]));
+      const groups = {};
+      hits.forEach(s => ((groups[s.category] ||= {})[s.subcategory] ||= []).push(s));
+      list.replaceChildren(...(hits.length ? Object.entries(groups).sort(([a], [b]) => a.localeCompare(b, undefined, { sensitivity: "base" })).map(([cat, subs]) =>
+        h("section", { class: "group" }, h("h2", {}, cat),
+          Object.entries(subs).map(([sub, items]) => h("div", {},
+            h("h3", {}, sub),
+            h("ul", { class: "cards" }, items.map(s => h("li", {},
+              h("a", { class: "card", href: "#/symptom/" + s.id },
+                h("span", { class: "card-title" }, s.name),
+                badge(s.level, "lvl-" + slug(s.level))))))))))
+        : [h("p", { class: "muted" }, "No symptoms match. Try a different word or clear the filters.")]));
       notifyHeight();
     };
 
