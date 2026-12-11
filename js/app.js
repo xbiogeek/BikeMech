@@ -146,7 +146,7 @@
     const byCat = {};
     Object.values(data.tools).forEach(t => (byCat[t.category] ||= []).push(t.name));
     render(h("a", { class: "back", href: "#/" }, "\u2190 All symptoms"), h("h1", {}, "Tool library"),
-      Object.entries(byCat).map(([c, names]) => h("section", { class: "panel" }, h("h2", {}, c), h("ul", { class: "cols" }, names.sort().map(n => h("li", {}, n))))));
+      ...Object.entries(byCat).map(([c, names]) => h("section", { class: "panel" }, h("h2", {}, c), h("ul", { class: "cols" }, names.sort().map(n => h("li", {}, n))))));
   }
 
   /* ---------- Router ---------- */
