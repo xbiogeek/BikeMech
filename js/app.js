@@ -32,15 +32,16 @@
 
   /* Bike illustration with keyboard-accessible component hotspots. */
   const bikeParts = [
-    { name: "Rear wheel", x: 20, y: 65, cats: ["Wheels & Tires"] },
-    { name: "Front wheel", x: 80, y: 65, cats: ["Wheels & Tires"] },
+    { name: "Rear wheel", x: 2.5, y: 65, cats: ["Wheels & Tires"] },
+    { name: "Front wheel", x: 97.5, y: 65, cats: ["Wheels & Tires"] },
     { name: "Brakes", x: 77, y: 42, cats: ["Brakes"] },
     { name: "Handlebars", x: 76, y: 13, cats: ["Cockpit", "Steering", "Brakes"] },
     { name: "Suspension fork", x: 73, y: 31, cats: ["Suspension", "Steering"] },
     { name: "Frame", x: 52, y: 44, cats: ["Inspection"] },
     { name: "Chain and crank", x: 46, y: 73, cats: ["Drivetrain"] },
     { name: "Rear derailleur", x: 19, y: 79, cats: ["Shifting", "Drivetrain"] },
-    { name: "Pedals", x: 57, y: 73, cats: ["Drivetrain"] }
+    { name: "Pedals", x: 57, y: 73, cats: ["Drivetrain"] },
+    { name: "Saddle & Seatpost", x: 34, y: 15, cats: ["Saddle & Seatpost"] }
   ];
   const bikeStyle = document.createElement("style");
   bikeStyle.textContent = `.bike-chooser{margin:1rem 0;padding:1rem;border:1px solid #cbd5e1;border-radius:16px;background:#f8fafc;color:#172334}.bike-chooser h2{margin:.1rem 0 .4rem}.bike-chooser p{margin:.2rem 0 .8rem;color:#334155}.bike-picture{position:relative;max-width:900px;margin:auto}.bike-picture img{width:100%;height:auto;display:block;border-radius:10px}.bike-hotspot{position:absolute;transform:translate(-50%,-50%);min-width:28px;min-height:28px;width:4.5%;aspect-ratio:1;border:2px solid white;border-radius:50%;background:#086c9b;color:white;box-shadow:0 0 0 3px #086c9b77;cursor:pointer;font-weight:bold}.bike-hotspot:hover,.bike-hotspot:focus-visible,.bike-hotspot.active{background:#f59e0b;color:#111827;outline:3px solid #1e40af;outline-offset:2px}.bike-part-buttons{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}.bike-part-buttons button{border:1px solid #64748b;border-radius:20px;background:white;color:#172334;padding:.4rem .7rem;cursor:pointer}.bike-part-buttons button.active{background:#075985;color:white}.bike-results{padding:.8rem;border-radius:10px;background:white;border:1px solid #cbd5e1}.bike-results ul{margin:.5rem 0;padding-left:1.4rem;columns:2}.bike-results li{break-inside:avoid;margin:.35rem 0}.bike-results a{color:#075985}.bike-chooser button:focus-visible{outline:3px solid #1d4ed8}@media(max-width:600px){.bike-results ul{columns:1}.bike-hotspot{min-width:24px;min-height:24px}}`;
