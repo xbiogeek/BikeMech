@@ -1,0 +1,168 @@
+"""Adds detailed `steps` [{title, detail}] to every diagnosis in mentor-data.json.
+Usage: python add_steps.py mentor-data.json   (safe to re-run; rewrites `steps` each time)"""
+import json, sys
+S = lambda t, d: {"title": t, "detail": d}
+
+PREP = {
+ "Brakes": S("Set up", "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."),
+ "Shifting": S("Set up", "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."),
+ "Wheels & Tires": S("Set up", "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."),
+ "Drivetrain": S("Set up", "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."),
+ "Steering & Cockpit": S("Set up", "Put the bike in the work stand or hold it steady. Gather the tools listed above."),
+ "Suspension": S("Set up", "Put the bike in the work stand, clean the area around the part, and note the current settings before changing anything."),
+}
+FINAL = {
+ "Brakes": S("Test the brakes", "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."),
+ "Shifting": S("Test the shifting", "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."),
+ "Wheels & Tires": S("Final check", "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."),
+ "Drivetrain": S("Final check", "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."),
+ "Steering & Cockpit": S("Final check", "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."),
+ "Suspension": S("Final check", "Cycle the suspension a few times, check pressure and settings, and look for leaks or noise."),
+}
+SIGNOFF = S("Teacher sign-off", "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service.")
+ASSIST = S("Get your teacher first", "Have your teacher with you for this repair and for the final check.")
+TORQUE = "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+
+PAD = [S("Remove the wheel", "Take the wheel off and note how the pads sit. Don't squeeze the brake lever while the wheel is out."),
+ S("Remove the old pads", "Pull the retaining pin or bolt, slide out the pads and spring, and check the caliper and pistons for oil or damage."),
+ S("Reset the pistons", "Gently push the pistons back with a pad spreader or plastic lever. Never use a screwdriver on the piston faces."),
+ S("Fit the new pads", "Check the new pads match the brake, install pads and spring, and secure the pin or bolt."),
+ S("Refit and bed in", "Refit the wheel, pump the lever until firm, check the rotor runs without rub, then bed the pads in using the BBB4 procedure.")]
+CLEAN_ROTOR = [S("Remove the wheel and pads", "Take the wheel off and remove the pads. Contaminated pads can't be cleaned reliably, so plan to replace them."),
+ S("Clean the rotor", "Wipe both sides with isopropyl alcohol or disc brake cleaner on a clean cloth. Don't spray near the pads, bearings or seals."),
+ S("Find the source", "Look for a leaking brake, lube overspray or greasy hands, and fix the cause so it doesn't happen again."),
+ S("Refit and bed in", "Fit new pads if they were contaminated, refit the wheel, then bed in using the BBB4 procedure.")]
+CENTER = [S("Loosen the caliper bolts", "Loosen the two caliper mounting bolts just enough for the caliper to move."),
+ S("Squeeze and hold", "Pull and hold the brake lever so the caliper centers itself on the rotor."),
+ S("Tighten while held", "Keep the lever held and tighten the bolts a little at a time, alternating sides. " + TORQUE),
+ S("Check the gaps", "Release the lever and spin the wheel. The gap should be even on both sides with no rub.")]
+CHAIN = [S("Measure wear", "Use the chain checker to confirm the chain is worn. Replace the cassette too if the chain was well past its limit."),
+ S("Note the routing", "Photograph how the chain runs through the derailleur before removing it."),
+ S("Remove the old chain", "Open it with the master link pliers or break a pin with the chain tool."),
+ S("Size the new chain", "Match the old chain's length. If parts changed, size with the largest ring and cog, skipping the derailleur, then add one full link."),
+ S("Install and join", "Thread the chain through the derailleur, join with the correct master link for your drivetrain speed, and check the link is fully seated."),
+ S("Check for stiff links", "Flex the chain sideways at each link. Free any stiff link before riding.")]
+CASS = [S("Remove the wheel", "Take the wheel off and lay it flat or hold it steady."),
+ S("Remove the lockring", "Hold the cassette with the chain whip and turn the lockring tool counterclockwise."),
+ S("Swap the cassette", "Slide the old cassette off, clean the freehub body, and fit the new one so the splines line up in the correct order."),
+ S("Tighten the lockring", TORQUE),
+ S("Check the chain", "A new cassette with a worn chain will skip. Measure the chain and replace it if needed.")]
+FLAT = [S("Deflate and unseat", "Let out all the air and push the tire bead into the center of the rim."),
+ S("Remove the tire and tube", "Use tire levers on one side only, then pull the tube out, starting opposite the valve."),
+ S("Find the cause", "Run your fingers carefully inside the tire and over the rim tape to find the thorn, glass or sharp edge."),
+ S("Patch or replace the tube", "Patch small holes following the kit, or fit a new tube. Add a little air so the tube holds its shape."),
+ S("Refit the tire", "Tuck the tube in, work the tire back onto the rim by hand, and check the tube isn't pinched under the bead."),
+ S("Inflate", "Pump to the pressure range on the tire sidewall and check the bead line is even all the way round.")]
+VALVE = [S("Check the valve", "Remove the cap and listen or use soapy water to confirm where the air is escaping."),
+ S("Snug or replace the core", "Turn the core snug with the valve core tool. Replace it if the leak continues."),
+ S("Re-inflate and recheck", "Inflate to the pressure on the sidewall and check again for leaks after a few minutes.")]
+HEADSET = [S("Loosen the stem", "Loosen the stem's side (steerer) pinch bolts so the stem can move on the steerer."),
+ S("Set the preload", "Tighten the top cap bolt in small steps (about 1/8 turn) until play is gone. This only sets bearing preload; it doesn't hold the bars."),
+ S("Check for play and binding", "Hold the front brake and rock the bike forward and back. Feel for knocking. The bars should turn freely with no tight spots."),
+ S("Align and clamp the stem", "Line the stem up with the front wheel, then tighten the pinch bolts evenly, alternating. " + TORQUE)]
+STEM = [S("Check alignment", "Make sure the stem points straight ahead in line with the front wheel."),
+ S("Tighten evenly", "Tighten the faceplate bolts a little at a time in a cross pattern, keeping the gap even top and bottom. " + TORQUE),
+ S("Check the steerer clamp", "Check the side pinch bolts are at the same torque."),
+ S("Twist test", "Hold the front wheel between your knees and try to twist the bars. Nothing should move.")]
+CABLE = [S("Shift to the smallest cog", "Shift to the hardest gear so the cable is relaxed."),
+ S("Adjust the barrel adjuster", "Turn it a half turn at a time. Counterclockwise adds cable tension, clockwise reduces it."),
+ S("Test one shift at a time", "Pedal in the stand and shift up and down one gear. Repeat until each shift is crisp with no noise."),
+ S("Check the end gears", "Make sure the chain reaches both the largest and smallest cogs without rub.")]
+LIMIT = [S("Find the screws", "On the rear derailleur, H (high) stops the chain at the smallest cog and L (low) at the largest cog."),
+ S("Adjust in small turns", "Turn the screw an eighth of a turn at a time. The chain must never go past the smallest cog or into the spokes."),
+ S("Test both ends", "Shift to the extreme gears by hand while turning the cranks, and confirm the chain stops cleanly.")]
+FD = [S("Loosen the clamp", "Loosen the front derailleur clamp bolt so it can slide and rotate."),
+ S("Set height and angle", "The outer cage plate should clear the tallest chainring tooth by about 1–3 mm and sit parallel to the chainring."),
+ S("Tighten and recheck", TORQUE + " Then shift through the front rings to check."),]
+LUBE = [S("Degrease", "Apply degreaser with a brush and scrub the chain, cassette, chainrings and derailleur pulleys."),
+ S("Rinse and dry", "Wipe the parts clean and dry. Keep water and degreaser off the brakes and bearings."),
+ S("Lubricate", "Turn the cranks backward and put one drop of lube on each chain roller."),
+ S("Wipe the excess", "Let the lube soak in, then wipe the outside of the chain. Excess lube attracts dirt.")]
+PRESSURE = [S("Read the sidewall", "Find the minimum and maximum pressure printed on the tire."),
+ S("Pump or release air", "Use a floor pump with a gauge. Choose a pressure inside that range for your weight and where you ride."),
+ S("Recheck", "Check the pressure again with the gauge and look at the tire for bulges.")]
+WHEEL = [S("Open the wheel fastener", "Open the quick release or unscrew the thru-axle fully."),
+ S("Seat the wheel", "Drop the wheel straight into the dropouts until the axle is fully seated and the wheel is centered."),
+ S("Close it properly", "Close the quick release with firm resistance, or tighten the thru-axle to spec."),
+ S("Check clearance and brakes", "Spin the wheel to check for rub and squeeze the brakes to confirm they work.")]
+CRANK = [S("Check the bolt", "Check the crank bolt or nut is the right type and the threads look undamaged."),
+ S("Torque the crank", TORQUE),
+ S("Check for play", "Grip the crank arm and wiggle it sideways. If there's movement, stop and tell your teacher.")]
+RIMPAD = [S("Loosen the pad", "Loosen the pad bolt just enough to move the pad."),
+ S("Position the pad", "The pad should hit the flat of the rim, not the tire, with slight toe-in so the front touches first."),
+ S("Tighten and check", TORQUE + " Squeeze the lever and check both pads touch the rim evenly.")]
+SEATPOST = [S("Check insertion", "Make sure the seatpost isn't above its minimum insertion line."),
+ S("Set the height", "Adjust the saddle height and keep the saddle straight with the frame."),
+ S("Tighten the clamp", TORQUE + " Then check the saddle doesn't move under your weight.")]
+AIR = [S("Check the settings", "Note the current pressure and sag, and find the manufacturer's pressure chart for the rider's weight."),
+ S("Set the pressure", "Use the shock pump, attaching and removing it smoothly to avoid losing air."),
+ S("Measure sag", "Sit on the bike in your riding position and measure sag against the manufacturer's target (often 20–30%)."),
+ S("Check the lockout", "Make sure the lockout is open before testing.")]
+LOCK = [S("Find the lockout", "Locate the lockout lever on the fork or shock and note its position."),
+ S("Open it", "Switch it to open and bounce the suspension to confirm it moves freely.")]
+GEAR = [S("Spot cross-chaining", "Cross-chaining is using the big ring with the biggest cog, or the small ring with the smallest cog."),
+ S("Change gears", "Shift the front ring so the chain stays closer to straight.")]
+
+MAP = {}
+def reg(proc, *names):
+    for n in names: MAP[n] = proc
+reg(PAD, "Replace Brake Pads", "Replace Glazed Pads", "Replace Overheated Pads")
+reg(CLEAN_ROTOR, "Clean Rotor and Replace Pads", "Clean Brake Rotor")
+reg(CENTER, "Center Brake Caliper", "Align Rotor", "Torque Caliper Bolts")
+reg(CHAIN, "Replace Chain", "Install Correct Chain Length")
+reg(CASS, "Replace Cassette")
+reg(FLAT, "Repair Tube Puncture", "Repair Pinch Flat", "Replace Tube")
+reg(VALVE, "Tighten or Replace Valve Core")
+reg(HEADSET, "Adjust Headset", "Adjust Headset Preload", "Set Correct Headset Preload")
+reg(STEM, "Torque Stem Bolts")
+reg(CABLE, "Increase Cable Tension", "Reduce Cable Tension", "Index Gears")
+reg(LIMIT, "Adjust Low Limit Screw", "Adjust High Limit Screw")
+reg(FD, "Adjust Front Derailleur Height", "Adjust Front Derailleur Angle")
+reg(LUBE, "Clean and Lubricate Chain", "Clean Drivetrain", "Degrease Drivetrain")
+reg(PRESSURE, "Inflate Tire to Proper Pressure", "Reduce Tire Pressure", "Seat Tire Properly")
+reg(WHEEL, "Install Wheel Correctly")
+reg(CRANK, "Torque Crank Arm")
+reg(RIMPAD, "Align Rim Brake Pads")
+reg(SEATPOST, "Adjust Seatpost Clamp")
+reg(AIR, "Set Correct Air Pressure", "Set Suspension Sag")
+reg(LOCK, "Disengage Lockout")
+reg(GEAR, "Correct Gear Selection")
+
+def generic(d, repair):
+    ref = (d.get("bbb4") or ["the BBB4 section"])[0]
+    confirm = S("Confirm the problem", f"Inspect the part and confirm: {d['name'].lower()}. Read the BBB4 section \"{ref}\" before you start.")
+    lvl = d.get("repairLevel")
+    if lvl == "Replace":
+        return [confirm, S("Note how it's fitted", "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."),
+                S("Fit the new part", "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."),
+                S("Tighten to spec", TORQUE)]
+    if lvl in ("Service", "Clean", "Lubricate"):
+        return [confirm, S("Take it apart", "Disassemble in order and keep parts laid out in sequence."),
+                S("Clean and inspect", "Clean every part and look for wear, pitting or cracks. Replace anything damaged."),
+                S("Regrease and reassemble", "Apply fresh grease or lube where BBB4 says to, reassemble and tighten to spec.")]
+    if lvl == "Repair":
+        return [confirm, S("Carry out the repair", f"Follow the BBB4 procedure for \"{repair}\" step by step."),
+                S("Refit and check", "Refit the part, tighten fasteners to spec, and confirm the original problem is gone.")]
+    return [confirm, S("Make one small change", "Adjust one thing at a time in small steps, following BBB4."),
+            S("Retest", "Test after each change until the problem is gone, then tighten any fasteners to spec.")]
+
+def build(d):
+    repair = (d.get("repairs") or [d["name"]])[0]
+    cat, lvl = d["category"], d.get("studentRepairable")
+    if lvl == "Teacher Only":
+        ride = "Tag the bike 'Do not ride'" if d.get("rideable") != "Yes" else "Tag the bike so it isn't used until checked"
+        return [S("Stop: teacher repair", f"\"{repair}\" is teacher-only. Don't take the part apart."),
+                S("Tag the bike and report", f"{ride}. Tell your teacher the symptom, what you checked and what you saw."),
+                S("Learn from it", f"Ask to watch the repair, and read BBB4 \"{(d.get('bbb4') or ['the matching section'])[0]}\" beforehand.")]
+    mid = MAP.get(repair) or generic(d, repair)
+    steps = ([ASSIST] if lvl == "Teacher Assist" else []) + [PREP[cat]] + mid + [FINAL[cat]]
+    if d.get("safetyCritical"): steps.append(SIGNOFF)
+    return steps
+
+if __name__ == "__main__":
+    path = sys.argv[1] if len(sys.argv) > 1 else "mentor-data.json"
+    data = json.load(open(path, encoding="utf-8"))
+    for d in data["diagnoses"].values(): d["steps"] = build(d)
+    json.dump(data, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print("steps added to", len(data["diagnoses"]), "diagnoses;",
+          sum(r in MAP for d in data["diagnoses"].values() for r in d["repairs"][:1]), "use detailed procedures")
