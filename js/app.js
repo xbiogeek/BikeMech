@@ -93,7 +93,7 @@
       h("div", { class: "row" },
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { const last = flow.history.pop(); flow.current = last.qid; viewSymptom(id); } }, "\u2190 Previous question") : null,
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { flow = null; viewSymptom(id); } }, "Start over") : null),
-      s.infoQuestions.length ? h("div", { class: "panel" }, h("summary", {}, "Other things worth checking on this bike"),
+      s.infoQuestions.length ? h("details", { class: "panel" }, h("summary", {}, "Other things worth checking on this bike"),
         h("ul", {}, s.infoQuestions.map(i => h("li", {}, data.questions[i].text)))) : null);
   }
 
@@ -118,10 +118,12 @@
         fact("Repair type", d.repairLevel), fact("Time estimate", time), fact("Who can do it", student), fact("Difficulty", d.difficulty)),
       d.tools.length ? h("section", { class: "panel" }, h("h2", {}, "Tools needed"),
         h("ul", {}, d.tools.map(t => h("li", {}, (data.tools[t] || { name: t }).name, data.tools[t] ? h("span", { class: "muted" }, " \u00b7 " + data.tools[t].category) : null)))) : null,
-      d.repairs.length ? h("section", { class: "panel steps" }, h("h2", {}, "Repair steps"),
+      (d.steps && d.steps.length) ? h("section", { class: "panel steps" }, h("h2", {}, "Repair steps"),
         h("p", { class: "muted" }, "Tick each step off as you go."),
-        h("ol", { class: "steps-list" }, d.repairs.map(r => h("li", {},
-          h("label", {}, h("input", { type: "checkbox" }), h("span", { class: "step-text" }, r)))))) : null,
+        h("ol", { class: "steps-list" }, d.steps.map(st => h("li", {},
+          h("label", {}, h("input", { type: "checkbox" }),
+            h("span", { class: "step-text" }, h("strong", {}, st.title), h("span", { class: "step-detail" }, st.detail))))))) :
+      d.repairs.length ? h("section", { class: "panel steps" }, h("h2", {}, "Repair"), h("ul", {}, d.repairs.map(r => h("li", {}, r)))) : null,
       d.bbb4.length ? h("section", { class: "panel" }, h("h2", {}, "Big Blue Book of Bicycle Repair (BBB4)"), h("ul", {}, d.bbb4.map(r => h("li", {}, r)))) : null,
       h("section", { class: "panel youtube" }, h("h2", {}, "Watch a video"),
         h("p", { class: "muted" }, "Opens a YouTube search in a new tab. Check that the video matches your bike before you follow it."),
