@@ -86,7 +86,14 @@
       h("div", { class: "meta" }, badge(s.category), badge(s.subcategory), badge(s.level, "lvl-" + slug(s.level))),
       h("h1", {}, s.name),
       flow.history.length ? h("ol", { class: "trail", "aria-label": "Your answers so far" },
-        flow.history.map(x => h("li", {}, data.questions[x.qid].text + " ", h("strong", {}, x.answer)))) : null,
+        flow.history.map(x => {
+          const qText = data.questions[x.qid]?.text;
+          return h("li", {},
+            qText || "",
+            qText ? " " : "",
+            h("strong", {}, x.answer ?? "")
+          );
+        })) : null,
       h("div", { class: "question", role: "group", "aria-live": "polite" },
         h("p", { class: "q-text" }, q.text),
         h("div", { class: "answers" }, opts.map(answerBtn))),
