@@ -1330,11 +1330,21 @@
       "subcategory": "Saddle",
       "level": "Intermediate",
       "entry": "SA001-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA001-CHECK01",
+        "SA001-CHECK02",
+        "SA001-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D001",
         "SA-D002",
         "SA-D003"
+      ],
+      "relatedSymptoms": [
+        "SA002",
+        "SA003",
+        "SA006",
+        "SA007"
       ]
     },
     {
@@ -1344,11 +1354,20 @@
       "subcategory": "Saddle",
       "level": "Intermediate",
       "entry": "SA002-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA002-CHECK01",
+        "SA002-CHECK02",
+        "SA002-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D001",
         "SA-D002",
         "SA-D003"
+      ],
+      "relatedSymptoms": [
+        "SA001",
+        "SA006",
+        "SA003"
       ]
     },
     {
@@ -1358,11 +1377,21 @@
       "subcategory": "Saddle",
       "level": "Intermediate",
       "entry": "SA003-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA003-CHECK01",
+        "SA003-CHECK02",
+        "SA003-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D001",
         "SA-D002",
         "SA-D003"
+      ],
+      "relatedSymptoms": [
+        "SA001",
+        "SA002",
+        "SA004",
+        "SA006"
       ]
     },
     {
@@ -1372,11 +1401,20 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA004-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA004-CHECK01",
+        "SA004-CHECK02",
+        "SA004-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D004",
         "SA-D005",
         "SA-D010"
+      ],
+      "relatedSymptoms": [
+        "SA007",
+        "SA010",
+        "SA005"
       ]
     },
     {
@@ -1386,10 +1424,19 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA005-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA005-CHECK01",
+        "SA005-CHECK02",
+        "SA005-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D005",
         "SA-D006"
+      ],
+      "relatedSymptoms": [
+        "SA004",
+        "SA007",
+        "SA010"
       ]
     },
     {
@@ -1399,9 +1446,18 @@
       "subcategory": "Saddle",
       "level": "Intermediate",
       "entry": "SA006-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA006-CHECK01",
+        "SA006-CHECK02",
+        "SA006-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D003"
+      ],
+      "relatedSymptoms": [
+        "SA001",
+        "SA002",
+        "SA003"
       ]
     },
     {
@@ -1411,10 +1467,19 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA007-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA007-CHECK01",
+        "SA007-CHECK02",
+        "SA007-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D004",
         "SA-D007"
+      ],
+      "relatedSymptoms": [
+        "SA004",
+        "SA005",
+        "SA010"
       ]
     },
     {
@@ -1424,10 +1489,18 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA008-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA008-CHECK01",
+        "SA008-CHECK02",
+        "SA008-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D008",
         "SA-D009"
+      ],
+      "relatedSymptoms": [
+        "SA009",
+        "SA010"
       ]
     },
     {
@@ -1437,10 +1510,18 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA009-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA009-CHECK01",
+        "SA009-CHECK02",
+        "SA009-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D008",
         "SA-D009"
+      ],
+      "relatedSymptoms": [
+        "SA008",
+        "SA010"
       ]
     },
     {
@@ -1450,12 +1531,22 @@
       "subcategory": "Seatpost / Dropper",
       "level": "Intermediate",
       "entry": "SA010-Q01",
-      "infoQuestions": [],
+      "infoQuestions": [
+        "SA010-CHECK01",
+        "SA010-CHECK02",
+        "SA010-CHECK03"
+      ],
       "possibleDiagnoses": [
         "SA-D004",
         "SA-D005",
         "SA-D006",
         "SA-D010"
+      ],
+      "relatedSymptoms": [
+        "SA004",
+        "SA005",
+        "SA007",
+        "SA008"
       ]
     }
   ],
@@ -4236,6 +4327,156 @@
         "Yes": "SA-D006",
         "No": "SA-D004"
       }
+    },
+    "SA001-CHECK01": {
+      "text": "Is the saddle rail clamp loose or worn?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA001-CHECK02": {
+      "text": "Are either of the saddle rails cracked or bent?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA001-CHECK03": {
+      "text": "Does the movement come from the seatpost rather than the saddle?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA002-CHECK01": {
+      "text": "Are saddle clamp bolts loose or unevenly tightened?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA002-CHECK02": {
+      "text": "Are saddle rails seated correctly in the clamp?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA002-CHECK03": {
+      "text": "Is the saddle or clamp hardware visibly damaged?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA003-CHECK01": {
+      "text": "Does the creak occur when pressing on the saddle without pedalling?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA003-CHECK02": {
+      "text": "Are saddle rails or clamp interfaces loose or damaged?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA003-CHECK03": {
+      "text": "Could the noise be coming from the seatpost or bottom bracket instead?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA004-CHECK01": {
+      "text": "Is the seatpost the correct diameter for the frame?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA004-CHECK02": {
+      "text": "Is the clamp cracked, stripped or insufficiently tightened?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA004-CHECK03": {
+      "text": "Is the seatpost inserted to the required minimum depth?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA005-CHECK01": {
+      "text": "Is the seatpost clamp completely released?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA005-CHECK02": {
+      "text": "Is corrosion visible where the seatpost enters the frame?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA005-CHECK03": {
+      "text": "Could the seatpost diameter be incorrect?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA006-CHECK01": {
+      "text": "Are there visible cracks or bends in either saddle rail?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA006-CHECK02": {
+      "text": "Is the rail clamp also bent or damaged?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA006-CHECK03": {
+      "text": "Has the saddle shifted position or begun creaking?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA007-CHECK01": {
+      "text": "Is the clamp bolt stripped or damaged?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA007-CHECK02": {
+      "text": "Is the frame collar or seat tube cracked?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA007-CHECK03": {
+      "text": "Does the seatpost slip even when the clamp is correctly tightened?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA008-CHECK01": {
+      "text": "Does the remote lever move the cable or actuator?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA008-CHECK02": {
+      "text": "Is the cable or housing damaged or incorrectly tensioned?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA008-CHECK03": {
+      "text": "Does the dropper move when the actuator is released?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA009-CHECK01": {
+      "text": "Does the remote fully release when not pressed?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA009-CHECK02": {
+      "text": "Is the cable tension holding the actuator partly open?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA009-CHECK03": {
+      "text": "Does the post sink even with the actuator fully released?",
+      "seq": 103,
+      "answers": {}
+    },
+    "SA010-CHECK01": {
+      "text": "Is the post seized or obstructed in the frame?",
+      "seq": 101,
+      "answers": {}
+    },
+    "SA010-CHECK02": {
+      "text": "Is the post diameter compatible with the frame?",
+      "seq": 102,
+      "answers": {}
+    },
+    "SA010-CHECK03": {
+      "text": "Would the desired saddle height violate the minimum insertion marking?",
+      "seq": 103,
+      "answers": {}
     }
   },
   "diagnoses": {
