@@ -149,11 +149,43 @@
   ];
 
   function viewTools() {
-    const byCat = {};
-    Object.values(data.tools).forEach(t => (byCat[t.category] ||= []).push(t.name));
-    render(h("a", { class: "back", href: "#/" }, "\u2190 All symptoms"), h("h1", {}, "Tool library"),
-      Object.entries(byCat).map(([c, names]) => h("section", { class: "panel" }, h("h2", {}, c), h("ul", { class: "cols" }, names.sort().map(n => h("li", {}, n))))));
-  }
+  const tools = Object.values(data.tools || {});
+
+  const byCat = {};
+
+  tools.forEach(t => {
+    if (!t || !t.name) return;
+
+    const category = t.category || "Other";
+
+    if (!byCat[category]) {
+      byCat[category] = [];
+    }
+
+    byCat[category].push(t.name);
+  });
+
+  const sections = Object.entries(byCat)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([category, names]) =>
+      h("section", { class: "panel" },
+        h("h2", {}, category),
+        h("ul", { class: "cols" },
+          names.sort((a, b) => a.localeCompare(b))
+            .map(name => h("li", {}, name))
+        )
+      )
+    );
+
+  render(
+    h("a", { class: "back", href: "#/" }, "← All symptoms"),
+    h("h1", {}, "Tool library"),
+
+    sections.length
+      ? sections
+      : h("p", { class: "muted" }, "No tools are currently available.")
+  );
+}
 
   /* ---------- Router ---------- */
   function route() {
