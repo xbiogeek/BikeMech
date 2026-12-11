@@ -80,21 +80,27 @@
     const opts = Engine.options(data, cur);
     const answerBtn = (a) => h("button", { type: "button", class: "answer" + (a === "Yes" ? " yes" : a === "No" ? " no" : ""),
       onclick: () => { flow.history.push({ qid: cur, answer: a }); flow.current = Engine.next(data, cur, a); viewSymptom(id); } }, a);
-
+    
     render(
       h("a", { class: "back", href: "#/" }, "\u2190 All symptoms"),
       h("div", { class: "meta" }, badge(s.category), badge(s.subcategory), badge(s.level, "lvl-" + slug(s.level))),
       h("h1", {}, s.name),
+  
       flow.history.length ? h("ol", { class: "trail", "aria-label": "Your answers so far" },
         flow.history.map(x => h("li", {}, data.questions[x.qid].text + " ", h("strong", {}, x.answer)))) : null,
-      h("div", { class: "question", role: "group", "aria-live": "polite" },
+  
+      q ? h("div", { class: "question", role: "group", "aria-live": "polite" },
         h("p", { class: "q-text" }, q.text),
-        h("div", { class: "answers" }, opts.map(answerBtn))),
+        h("div", { class: "answers" }, opts.map(answerBtn))) : null,
+  
       h("div", { class: "row" },
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { const last = flow.history.pop(); flow.current = last.qid; viewSymptom(id); } }, "\u2190 Previous question") : null,
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { flow = null; viewSymptom(id); } }, "Start over") : null),
+  
       s.infoQuestions.length ? h("div", { class: "panel" }, h("summary", {}, "Other things worth checking on this bike"),
-        h("ul", {}, s.infoQuestions.map(i => h("li", {}, data.questions[i].text)))) : null);
+        h("ul", {}, s.infoQuestions.map(i => h("li", {}, data.questions[i].text)))) : null
+    ].filter(Boolean)
+  );
   }
 
   function viewDiagnosis(id, fromSymptom) {
