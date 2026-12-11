@@ -20,7 +20,7 @@
     }
     return el;
   }
-  const render = (...nodes) => { $app.replaceChildren(...nodes); window.scrollTo(0, 0); notifyHeight(); };
+  const render = (...nodes) => { $app.replaceChildren(...nodes.flat(Infinity).filter(node => node != null && node !== false)); window.scrollTo(0, 0); notifyHeight(); };
   const go = (hash) => { location.hash = hash; };
   const badge = (text, cls) => h("span", { class: "badge " + (cls || "") }, text);
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-");
