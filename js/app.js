@@ -66,7 +66,7 @@
   }
 
   /* ---------- Views ---------- */
-  function viewHome() {
+  function viewHome(showBrowse = false) {
     flow = null;
     const cats = ["All", ...new Set(data.symptoms.map(s => s.category))];
     const levels = ["All", "Beginner", "Intermediate", "Advanced"];
@@ -99,10 +99,14 @@
     const search = h("input", { type: "search", id: "search", placeholder: "Search symptoms (e.g. squeal, skipping, flat)", value: filters.q, "aria-label": "Search symptoms",
       oninput: (e) => { filters.q = e.target.value; refresh(); } });
 
-    render(
-      h("p", { class: "lead" }, "What is the bike doing? Pick the closest symptom and answer a few questions to narrow down the cause."),
-      bikeChooser(), h("h2", {}, "Browse all symptoms"), search, chips("Category", cats, "category"), chips("Level", levels, "level"), list);
-    refresh();
+    if (showBrowse) {
+      render(h("h1", {}, "Browse all symptoms"),
+        h("p", { class: "lead" }, "Search or filter symptoms to start troubleshooting."),
+        search, chips("Category", cats, "category"), chips("Level", levels, "level"), list);
+      refresh();
+    } else {
+      render(h("p", { class: "lead" }, "Select a bicycle part to find the related symptoms and start diagnosing."), bikeChooser());
+    }
   }
 
   function viewSymptom(id) {
@@ -190,11 +194,20 @@
     const [path, qs] = location.hash.replace(/^#/, "").split("?");
     const parts = path.split("/").filter(Boolean);
     const params = new URLSearchParams(qs || "");
-    document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#/" + (parts[0] === "tools" ? "tools" : "")));
+    const nav = document.querySelector("nav");
+    if (nav && !nav.querySelector('a[href="#/browse"]')) {
+      const browseLink = h("a", { href: "#/browse" }, "Browse all symptoms");
+      const toolsLink = nav.querySelector('a[href="#/tools"]');
+      if (toolsLink) toolsLink.before(browseLink);
+      else nav.append(browseLink);
+    }
+    const activeHref = parts[0] === "tools" ? "#/tools" : parts[0] === "browse" ? "#/browse" : "#/";
+    document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === activeHref));
     if (parts[0] === "symptom" && parts[1]) viewSymptom(parts[1]);
     else if (parts[0] === "diagnosis" && parts[1]) viewDiagnosis(parts[1], params.get("from"));
     else if (parts[0] === "tools") viewTools();
-    else viewHome();
+    else if (parts[0] === "browse") viewHome(true);
+    else viewHome(false);
   }
 
   fetch("data/mentor-data.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
