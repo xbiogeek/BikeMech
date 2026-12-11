@@ -1322,6 +1322,141 @@
       "possibleDiagnoses": [
         "IN-D005"
       ]
+    },
+    {
+      "id": "SA001",
+      "name": "Saddle moves side to side",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Saddle",
+      "level": "Intermediate",
+      "entry": "SA001-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D001",
+        "SA-D002",
+        "SA-D003"
+      ]
+    },
+    {
+      "id": "SA002",
+      "name": "Saddle tilts forward or backward unexpectedly",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Saddle",
+      "level": "Intermediate",
+      "entry": "SA002-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D001",
+        "SA-D002",
+        "SA-D003"
+      ]
+    },
+    {
+      "id": "SA003",
+      "name": "Saddle creaks while riding",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Saddle",
+      "level": "Intermediate",
+      "entry": "SA003-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D001",
+        "SA-D002",
+        "SA-D003"
+      ]
+    },
+    {
+      "id": "SA004",
+      "name": "Seatpost slips down into frame",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA004-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D004",
+        "SA-D005",
+        "SA-D010"
+      ]
+    },
+    {
+      "id": "SA005",
+      "name": "Seatpost stuck in frame",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA005-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D005",
+        "SA-D006"
+      ]
+    },
+    {
+      "id": "SA006",
+      "name": "Saddle rails bent or damaged",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Saddle",
+      "level": "Intermediate",
+      "entry": "SA006-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D003"
+      ]
+    },
+    {
+      "id": "SA007",
+      "name": "Seatpost clamp loose or damaged",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA007-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D004",
+        "SA-D007"
+      ]
+    },
+    {
+      "id": "SA008",
+      "name": "Dropper post will not raise or lower",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA008-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D008",
+        "SA-D009"
+      ]
+    },
+    {
+      "id": "SA009",
+      "name": "Dropper post sinks under rider weight",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA009-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D008",
+        "SA-D009"
+      ]
+    },
+    {
+      "id": "SA010",
+      "name": "Saddle height cannot be adjusted",
+      "category": "Saddle & Seatpost",
+      "subcategory": "Seatpost / Dropper",
+      "level": "Intermediate",
+      "entry": "SA010-Q01",
+      "infoQuestions": [],
+      "possibleDiagnoses": [
+        "SA-D004",
+        "SA-D005",
+        "SA-D006",
+        "SA-D010"
+      ]
     }
   ],
   "questions": {
@@ -3940,6 +4075,166 @@
       "answers": {
         "Yes": "IN-D005",
         "No": "IN-D005"
+      }
+    },
+    "SA001-Q01": {
+      "text": "Are the saddle rails visibly bent or cracked?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA001-Q02"
+      }
+    },
+    "SA001-Q02": {
+      "text": "Is the clamp hardware loose or visibly worn?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D001",
+        "No": "SA-D002"
+      }
+    },
+    "SA002-Q01": {
+      "text": "Are the saddle rails visibly bent or cracked?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA002-Q02"
+      }
+    },
+    "SA002-Q02": {
+      "text": "Is the clamp loose or unable to hold its set angle?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D002",
+        "No": "SA-D001"
+      }
+    },
+    "SA003-Q01": {
+      "text": "Are the saddle rails visibly bent or cracked?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA003-Q02"
+      }
+    },
+    "SA003-Q02": {
+      "text": "Does the noise come from the saddle clamp?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D001",
+        "No": "SA-D002"
+      }
+    },
+    "SA004-Q01": {
+      "text": "Is the seatpost diameter incompatible with the frame specification?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D005",
+        "No": "SA004-Q02"
+      }
+    },
+    "SA004-Q02": {
+      "text": "Is the seatpost inserted below the minimum insertion mark?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D010",
+        "No": "SA-D004"
+      }
+    },
+    "SA005-Q01": {
+      "text": "Is the seatpost physically seized in the frame?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D006",
+        "No": "SA005-Q02"
+      }
+    },
+    "SA005-Q02": {
+      "text": "Is the post diameter incompatible with the frame?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D005",
+        "No": "SA-D006"
+      }
+    },
+    "SA006-Q01": {
+      "text": "Are saddle rails bent or cracked?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA006-Q02"
+      }
+    },
+    "SA006-Q02": {
+      "text": "Does the rail or clamp show visible damage?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D003",
+        "No": "SA-D003"
+      }
+    },
+    "SA007-Q01": {
+      "text": "Is the seatpost clamp visibly damaged?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D007",
+        "No": "SA007-Q02"
+      }
+    },
+    "SA007-Q02": {
+      "text": "Is the seatpost clamp loose but intact?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D004",
+        "No": "SA-D007"
+      }
+    },
+    "SA008-Q01": {
+      "text": "Does the remote lever or cable fail to move the actuator?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D008",
+        "No": "SA008-Q02"
+      }
+    },
+    "SA008-Q02": {
+      "text": "Does the post sink or stick despite normal actuator movement?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D009",
+        "No": "SA-D008"
+      }
+    },
+    "SA009-Q01": {
+      "text": "Does the remote cable or actuator remain engaged?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D008",
+        "No": "SA009-Q02"
+      }
+    },
+    "SA009-Q02": {
+      "text": "Does the post still sink with the remote fully released?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D009",
+        "No": "SA-D008"
+      }
+    },
+    "SA010-Q01": {
+      "text": "Is the post inserted less than the required minimum?",
+      "seq": 1,
+      "answers": {
+        "Yes": "SA-D010",
+        "No": "SA010-Q02"
+      }
+    },
+    "SA010-Q02": {
+      "text": "Is the seatpost seized in the frame?",
+      "seq": 2,
+      "answers": {
+        "Yes": "SA-D006",
+        "No": "SA-D004"
       }
     }
   },
@@ -8996,6 +9291,354 @@
         {
           "title": "Verify and approve",
           "detail": "Check attachment and derailleur alignment after repair; obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D001": {
+      "name": "Loose saddle rail clamp",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "Saddle clamp hardware may be loose or worn."
+      ],
+      "repairs": [
+        "Inspect loose saddle rail clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Inspect saddle rail clamp and rails",
+          "detail": "Inspect saddle rail clamp and rails. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Tighten undamaged clamp to manufacturer specification",
+          "detail": "Tighten undamaged clamp to manufacturer specification. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Verify no movement under controlled load",
+          "detail": "Verify no movement under controlled load. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D002": {
+      "name": "Incorrect saddle clamp torque",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "Saddle tilt can change suddenly and cause loss of control."
+      ],
+      "repairs": [
+        "Inspect incorrect saddle clamp torque and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Check saddle tilt and clamp hardware",
+          "detail": "Check saddle tilt and clamp hardware. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Set saddle position and torque clamp as specified",
+          "detail": "Set saddle position and torque clamp as specified. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Verify saddle holds its angle",
+          "detail": "Verify saddle holds its angle. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D003": {
+      "name": "Damaged saddle rails",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "Creaking alone does not prove rail damage; inspect other contact points."
+      ],
+      "repairs": [
+        "Inspect damaged saddle rails and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Locate creak while bike is stationary",
+          "detail": "Locate creak while bike is stationary. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Inspect rails and clamp for cracks or deformation",
+          "detail": "Inspect rails and clamp for cracks or deformation. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Replace damaged saddle or hardware; verify silence",
+          "detail": "Replace damaged saddle or hardware; verify silence. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D004": {
+      "name": "Loose seatpost clamp",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "A slipping seatpost may indicate incorrect sizing or damaged frame/clamp."
+      ],
+      "repairs": [
+        "Inspect loose seatpost clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Check seatpost size, insertion mark and clamp",
+          "detail": "Check seatpost size, insertion mark and clamp. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Inspect for cracks and contamination; use approved assembly method",
+          "detail": "Inspect for cracks and contamination; use approved assembly method. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Torque clamp to specification and verify height",
+          "detail": "Torque clamp to specification and verify height. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D005": {
+      "name": "Incorrect seatpost diameter",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "20",
+      "warnings": [
+        "Do not force or twist a seized post; frame damage may result."
+      ],
+      "repairs": [
+        "Inspect incorrect seatpost diameter and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Verify diameter",
+          "detail": "Measure seatpost and check frame manufacturer specification."
+        },
+        {
+          "title": "Inspect fit",
+          "detail": "Do not force an oversized post or overtighten an undersized post."
+        },
+        {
+          "title": "Correct incompatibility",
+          "detail": "Use the correct diameter seatpost or approved shim only where permitted."
+        },
+        {
+          "title": "Verify retention",
+          "detail": "Set minimum insertion and clamp torque to specification; obtain teacher sign-off."
+        }
+      ]
+    },
+    "SA-D006": {
+      "name": "Seized seatpost",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "20",
+      "warnings": [
+        "Do not ride with bent or cracked saddle rails."
+      ],
+      "repairs": [
+        "Inspect seized seatpost and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Stop forcing the post",
+          "detail": "Avoid twisting or striking a seized seatpost; this can damage the frame."
+        },
+        {
+          "title": "Inspect safely",
+          "detail": "Check clamp release, visible corrosion and frame material."
+        },
+        {
+          "title": "Refer removal",
+          "detail": "Have a qualified mechanic choose a frame-compatible extraction method."
+        },
+        {
+          "title": "Check after removal",
+          "detail": "Inspect post and frame, use manufacturer-approved assembly method and verify fit."
+        }
+      ]
+    },
+    "SA-D007": {
+      "name": "Damaged seatpost clamp",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Intermediate",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "A broken clamp or frame collar may fail under load."
+      ],
+      "repairs": [
+        "Inspect damaged seatpost clamp and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Inspect clamp and frame collar for cracks",
+          "detail": "Inspect clamp and frame collar for cracks. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Replace damaged clamp with compatible component",
+          "detail": "Replace damaged clamp with compatible component. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Torque to specification and check retention",
+          "detail": "Torque to specification and check retention. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D008": {
+      "name": "Dropper post cable or actuator malfunction",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Advanced",
+      "safetyCritical": false,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "Caution",
+      "studentRepairable": "Teacher Assist",
+      "timeEstimate": "20",
+      "warnings": [
+        "Do not pull aggressively on a stuck dropper; refer internal faults."
+      ],
+      "repairs": [
+        "Inspect dropper post cable or actuator malfunction and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Check remote lever and cable/hose actuation",
+          "detail": "Check remote lever and cable/hose actuation. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Adjust or replace accessible cable components per manufacturer",
+          "detail": "Adjust or replace accessible cable components per manufacturer. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Test full travel and return",
+          "detail": "Test full travel and return. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D009": {
+      "name": "Dropper post internal mechanism failure",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Replace",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "20",
+      "warnings": [
+        "A dropper that sinks unexpectedly may cause loss of control."
+      ],
+      "repairs": [
+        "Inspect dropper post internal mechanism failure and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Check remote is fully released and cable not over-tensioned",
+          "detail": "Check remote is fully released and cable not over-tensioned. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "If still sinking, refer internal service to qualified mechanic",
+          "detail": "If still sinking, refer internal service to qualified mechanic. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Verify post stays at selected height",
+          "detail": "Verify post stays at selected height. Follow manufacturer instructions and obtain teacher approval before riding."
+        }
+      ]
+    },
+    "SA-D010": {
+      "name": "Seatpost inserted below minimum insertion depth",
+      "category": "Saddle & Seatpost",
+      "difficulty": "Advanced",
+      "safetyCritical": true,
+      "repairLevel": "Inspect / Adjust",
+      "rideable": "No",
+      "studentRepairable": "Teacher Only",
+      "timeEstimate": "20",
+      "warnings": [
+        "A post below minimum insertion can damage frame or fail."
+      ],
+      "repairs": [
+        "Inspect seatpost inserted below minimum insertion depth and follow manufacturer service instructions; replace damaged parts and verify safe function."
+      ],
+      "tools": [],
+      "bbb4": [
+        "Saddle, seatpost and dropper installation; consult manufacturer manual"
+      ],
+      "steps": [
+        {
+          "title": "Locate minimum insertion marking and frame requirement",
+          "detail": "Locate minimum insertion marking and frame requirement. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "Set insertion at or deeper than both applicable minimums",
+          "detail": "Set insertion at or deeper than both applicable minimums. Follow manufacturer instructions and obtain teacher approval before riding."
+        },
+        {
+          "title": "If correct height is impossible, obtain a compatible post",
+          "detail": "If correct height is impossible, obtain a compatible post. Follow manufacturer instructions and obtain teacher approval before riding."
         }
       ]
     }
