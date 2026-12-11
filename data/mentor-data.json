@@ -10852,15 +10852,13 @@
         "INV015",
         "INV016"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/product/chain-tool-ct-3-3"
     },
     "T002": {
       "name": "Chain Checker",
       "category": "Drivetrain",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/chain"
     },
     "T003": {
       "name": "Chain Whip",
@@ -10868,8 +10866,7 @@
       "inventoryIds": [
         "INV008"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/cassette-freewheel"
     },
     "T004": {
       "name": "Cassette Lockring Tool",
@@ -10877,8 +10874,7 @@
       "inventoryIds": [
         "INV007"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/cassette-freewheel"
     },
     "T005": {
       "name": "Crank Puller",
@@ -10886,8 +10882,7 @@
       "inventoryIds": [
         "INV012"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/crank-bottom-bracket"
     },
     "T006": {
       "name": "Bottom Bracket Tool",
@@ -10896,8 +10891,7 @@
         "INV009",
         "INV010"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/crank-bottom-bracket"
     },
     "T007": {
       "name": "Pedal Wrench",
@@ -10906,8 +10900,7 @@
         "INV013",
         "INV014"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T008": {
       "name": "Master Link Pliers",
@@ -10915,22 +10908,19 @@
       "inventoryIds": [
         "INV017"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/product/master-link-pliers-mlp-1-2"
     },
     "T009": {
       "name": "Rotor Truing Fork",
       "category": "Brakes",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/brakes"
     },
     "T010": {
       "name": "Brake Pad Spreader",
       "category": "Brakes",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/brakes"
     },
     "T011": {
       "name": "Hydraulic Bleed Kit",
@@ -10938,43 +10928,37 @@
       "inventoryIds": [
         "INV023"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/brakes"
     },
     "T012": {
       "name": "T25 Torx Wrench",
       "category": "Brakes",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/hex-torx-compatible-tools"
     },
     "T013": {
       "name": "Cable Cutters",
       "category": "Shifting",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/product/professional-cable-and-housing-cutter-cn-10"
     },
     "T014": {
       "name": "Housing Cutters",
       "category": "Shifting",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/product/professional-cable-and-housing-cutter-cn-10"
     },
     "T015": {
       "name": "Cable Puller",
       "category": "Shifting",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T016": {
       "name": "Derailleur Hanger Alignment Gauge",
       "category": "Shifting",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/product/derailleur-hanger-alignment-gauge-dag-2-2"
     },
     "T017": {
       "name": "Truing Stand",
@@ -10982,8 +10966,7 @@
       "inventoryIds": [
         "INV003"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/wheel-spoke"
     },
     "T018": {
       "name": "Spoke Wrench",
@@ -10991,22 +10974,19 @@
       "inventoryIds": [
         "INV019"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/wheel-spoke"
     },
     "T019": {
       "name": "Dishing Gauge",
       "category": "Wheels",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/wheel-spoke"
     },
     "T020": {
       "name": "Spoke Tension Meter",
       "category": "Wheels",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/wheel-spoke"
     },
     "T021": {
       "name": "Tire Levers",
@@ -11015,8 +10995,7 @@
         "INV025",
         "INV026"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/tube-tire"
     },
     "T022": {
       "name": "Floor Pump",
@@ -11024,22 +11003,19 @@
       "inventoryIds": [
         "INV028"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/pumps"
     },
     "T023": {
       "name": "Tube Patch Kit",
       "category": "Wheels",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tube-tire"
     },
     "T024": {
       "name": "Valve Core Tool",
       "category": "Wheels",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tube-tire"
     },
     "T025": {
       "name": "Cone Wrench 13 mm",
@@ -11047,8 +11023,7 @@
       "inventoryIds": [
         "INV018"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-us/category/hub-axle"
     },
     "T026": {
       "name": "Cone Wrench 14 mm",
@@ -11056,8 +11031,7 @@
       "inventoryIds": [
         "INV018"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-us/category/hub-axle"
     },
     "T027": {
       "name": "Cone Wrench 15 mm",
@@ -11065,8 +11039,7 @@
       "inventoryIds": [
         "INV018"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-us/category/hub-axle"
     },
     "T028": {
       "name": "Cone Wrench 17 mm",
@@ -11074,50 +11047,43 @@
       "inventoryIds": [
         "INV018"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-us/category/hub-axle"
     },
     "T029": {
       "name": "Bearing Press",
       "category": "Hubs",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-us/category/hub-axle"
     },
     "T030": {
       "name": "Grease Gun",
       "category": "Hubs",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T031": {
       "name": "Shock Pump",
       "category": "Suspension",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T032": {
       "name": "Suspension Seal Pick",
       "category": "Suspension",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T033": {
       "name": "Suspension Socket Set",
       "category": "Suspension",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T034": {
       "name": "Suspension Oil Syringe",
       "category": "Suspension",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T035": {
       "name": "Torque Wrench",
@@ -11125,22 +11091,19 @@
       "inventoryIds": [
         "INV024"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/torque-tools"
     },
     "T036": {
       "name": "Digital Calipers",
       "category": "General",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/measurement"
     },
     "T037": {
       "name": "Inspection Light",
       "category": "General",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T038": {
       "name": "Work Stand",
@@ -11148,22 +11111,19 @@
       "inventoryIds": [
         "INV001"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/repair-stands"
     },
     "T039": {
       "name": "Pick Set",
       "category": "General",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T040": {
       "name": "Threadlocker",
       "category": "General",
       "inventoryIds": [],
-      "inventoryStatus": "unverified",
-      "inventoryNote": "Not listed in the supplied inventory; shop ownership has not been verified."
+      "infoUrl": "https://www.parktool.com/en-int/category/tools"
     },
     "T041": {
       "name": "Hex Wrench Set",
@@ -11172,8 +11132,7 @@
         "INV002",
         "INV027"
       ],
-      "inventoryStatus": "available",
-      "inventoryNote": "Matched to user-confirmed shop inventory."
+      "infoUrl": "https://www.parktool.com/en-int/category/hex-torx-compatible-tools"
     }
   },
   "inventory": [
@@ -11188,8 +11147,6 @@
       "name": "Home mechanic repair stand",
       "category": "Workshop",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+PCS-9.3+Home+mechanic+repair+stand+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11204,8 +11161,6 @@
       "name": "P-handle hex wrench set with holder",
       "category": "General",
       "quantity": 8,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+PTH-1.2+P-handle+hex+wrench+set+with+holder+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11220,8 +11175,6 @@
       "name": "Wheel truing stand",
       "category": "Wheels",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+TS-2.3+Wheel+truing+stand+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11234,8 +11187,6 @@
       "name": "Atom Regina Zeus freewheel remover",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+FR-4C+Atom+Regina+Zeus+freewheel+remover+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11248,8 +11199,6 @@
       "name": "Falcon freewheel remover",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+FR-7C+Falcon+freewheel+remover+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11262,8 +11211,6 @@
       "name": "Lockring wrench",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+HCW-17+Lockring+wrench+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11278,8 +11225,6 @@
       "name": "Shimano/SRAM cassette lockring tool",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+FR-5.2+Shimano%2FSRAM+cassette+lockring+tool+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11294,8 +11239,6 @@
       "name": "Chain whip / sprocket remover",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+SR-12.2+Chain+whip+%2F+sprocket+remover+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11310,8 +11253,6 @@
       "name": "Cartridge bottom bracket tool 32 mm",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+BBT-32+Cartridge+bottom+bracket+tool+32+mm+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11326,8 +11267,6 @@
       "name": "Bottom bracket tool 44 mm external cups",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+BBT-69.4+Bottom+bracket+tool+44+mm+external+cups+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11340,8 +11279,6 @@
       "name": "Crank bolt wrench 14 mm / 8 mm",
       "category": "Drivetrain",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+CCW-5+Crank+bolt+wrench+14+mm+%2F+8+mm+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11356,8 +11293,6 @@
       "name": "Cotterless crank puller",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+CCP-22C+Cotterless+crank+puller+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11372,8 +11307,6 @@
       "name": "Pedal wrench",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Pedro%E2%80%99s+Equalizer+Pedal+Wrench+II+Pedal+wrench+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11388,8 +11321,6 @@
       "name": "Pedal wrench",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+PW-5+Pedal+wrench+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11404,8 +11335,6 @@
       "name": "Chain tool",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+CT-5+Chain+tool+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11420,8 +11349,6 @@
       "name": "Chain tool",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+CT-3.3+Chain+tool+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11436,8 +11363,6 @@
       "name": "Master link pliers",
       "category": "Drivetrain",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+MLP+%28model+unspecified%29+Master+link+pliers+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11455,8 +11380,6 @@
       "name": "Cone wrench set",
       "category": "Wheels",
       "quantity": 3,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+SCW-SET.3+Cone+wrench+set+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11471,8 +11394,6 @@
       "name": "Spoke wrench",
       "category": "Wheels",
       "quantity": 4,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Lezyne+3-Way+Spoke+Wrench+Spoke+wrench+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11485,8 +11406,6 @@
       "name": "Rotor truing gauge",
       "category": "Brakes",
       "quantity": 8,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+DT-3+Rotor+truing+gauge+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11499,8 +11418,6 @@
       "name": "Pin spanner green",
       "category": "General",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+SPA-1+Pin+spanner+green+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11513,8 +11430,6 @@
       "name": "Pin spanner red",
       "category": "General",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+SPA-2+Pin+spanner+red+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11529,8 +11444,6 @@
       "name": "Bleed kit for 5.0 mm hydraulic hose",
       "category": "Brakes",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Tektro+Basic+Bleed+Kit+Bleed+kit+for+5.0+mm+hydraulic+hose+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11545,8 +11458,6 @@
       "name": "Torque wrench",
       "category": "General",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+TW-1.2+Torque+wrench+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11561,8 +11472,6 @@
       "name": "Steel tire lever",
       "category": "Wheels",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=IceToolz+Steel+Tire+Lever+3+Steel+tire+lever+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11577,8 +11486,6 @@
       "name": "Tire levers, three-piece set",
       "category": "Wheels",
       "quantity": 8,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=IceToolz+Tire+Levers+%2F3+Tire+levers%2C+three-piece+set+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11593,8 +11500,6 @@
       "name": "Professional L-shaped hex wrench set",
       "category": "General",
       "quantity": 8,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+HXS-1.2+Professional+L-shaped+hex+wrench+set+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11609,8 +11514,6 @@
       "name": "Floor pump",
       "category": "Wheels",
       "quantity": 2,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Specialized+Air+Tool+Pro+Floor+pump+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11623,8 +11526,6 @@
       "name": "Truing stand base",
       "category": "Wheels",
       "quantity": 1,
-      "availabilityStatus": "available",
-      "sourceStatus": "quoted_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Park+Tool+TSB-2.2+Truing+stand+base+product+photo",
       "notes": "Quote dated 2026-12-06; confirm delivery and quantity"
     },
@@ -11637,8 +11538,6 @@
       "name": "Adjustable wrenches",
       "category": "General",
       "quantity": null,
-      "availabilityStatus": "available",
-      "sourceStatus": "user_confirmed_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Adjustable+wrenches+bicycle+mechanic+tool",
       "notes": "Quantity/model not provided"
     },
@@ -11651,8 +11550,6 @@
       "name": "Hex keys",
       "category": "General",
       "quantity": null,
-      "availabilityStatus": "available",
-      "sourceStatus": "user_confirmed_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Hex+keys+bicycle+mechanic+tool",
       "notes": "Quantity/model not provided"
     },
@@ -11665,8 +11562,6 @@
       "name": "Needle-nose pliers",
       "category": "General",
       "quantity": null,
-      "availabilityStatus": "available",
-      "sourceStatus": "user_confirmed_owned",
       "pictureUrl": "https://www.google.com/search?tbm=isch&q=Needle-nose+pliers+bicycle+mechanic+tool",
       "notes": "Quantity/model not provided"
     }
@@ -11675,13 +11570,7 @@
   "inventoryMetadata": {
     "sourceFile": "BikeMech_Shop_Tool_Inventory_Picture_Links.xlsx",
     "lastUpdated": "2026-12-11",
-    "availabilityRule": "All items in the supplied quote and all rows marked Confirmed by user are treated as owned, based on the user clarification.",
-    "unlistedToolLibraryRule": "Tool Library entries with no matching inventory entry are marked unverified, not unavailable.",
-    "statusDefinitions": {
-      "available": "User confirmed ownership, either through the supplied quote or an explicit confirmed inventory row.",
-      "needs_verification": "Ownership has not been confirmed.",
-      "not_available": "Confirmed not present in the shop."
-    },
     "mappingNote": "toolId/toolIds are populated only where the inventory item has a clear match to an existing Tool Library entry. Similar but non-identical tools are not automatically treated as equivalent."
-  }
+  },
+  "toolInfoUrlSource": "Park Tool official website. Direct product pages are used where verified; official Park Tool category pages are used where a specific matching product page was not verified."
 }
