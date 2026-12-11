@@ -132,8 +132,10 @@
       h("div", { class: "row" },
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { const last = flow.history.pop(); flow.current = last.qid; viewSymptom(id); } }, "\u2190 Previous question") : null,
         flow.history.length ? h("button", { type: "button", class: "link", onclick: () => { flow = null; viewSymptom(id); } }, "Start over") : null),
-      s.infoQuestions.length ? h("div", { class: "panel" }, h("summary", {}, "Other things worth checking on this bike"),
-        h("ul", {}, s.infoQuestions.map(i => h("li", {}, data.questions[i].text)))) : null);
+      s.infoQuestions.length ? h("section", { class: "panel" }, h("h2", {}, "Other things to check"),
+        h("ul", {}, s.infoQuestions.filter(i => data.questions[i]).map(i => h("li", {}, data.questions[i].text)))) : null,
+      (s.relatedSymptoms || []).length ? h("section", { class: "panel" }, h("h2", {}, "Other symptoms to check"),
+        h("ul", {}, s.relatedSymptoms.map(rid => data.symptoms.find(x => x.id === rid)).filter(Boolean).map(other => h("li", {}, h("a", { href: "#/symptom/" + other.id, onclick: () => { flow = null; } }, other.name))))) : null);
   }
 
   function viewDiagnosis(id, fromSymptom) {
