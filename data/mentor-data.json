@@ -52,8 +52,7 @@
         "BR-D004",
         "BR-D005",
         "BR-D006",
-        "BR-D014",
-        "WT-D017"
+        "BR-D014"
       ]
     },
     {
@@ -70,9 +69,7 @@
       "possibleDiagnoses": [
         "BR-D005",
         "BR-D004",
-        "BR-D011",
-        "BR-D012",
-        "WT-D012"
+        "BR-D011"
       ]
     },
     {
@@ -89,8 +86,7 @@
         "BR-D001",
         "BR-D007",
         "BR-D009",
-        "BR-D010",
-        "BR-D020"
+        "BR-D010"
       ]
     },
     {
@@ -108,8 +104,7 @@
         "BR-D008",
         "BR-D014",
         "BR-D015",
-        "BR-D006",
-        "BR-D019"
+        "BR-D006"
       ]
     },
     {
@@ -160,8 +155,7 @@
       "possibleDiagnoses": [
         "BR-D009",
         "BR-D010",
-        "BR-D014",
-        "BR-D001"
+        "BR-D014"
       ]
     },
     {
@@ -194,8 +188,7 @@
       "possibleDiagnoses": [
         "BR-D013",
         "BR-D011",
-        "BR-D012",
-        "BR-D020"
+        "BR-D012"
       ]
     },
     {
@@ -261,10 +254,7 @@
         "BR-D005",
         "BR-D006",
         "BR-D017",
-        "BR-D020",
-        "BR-D018",
-        "SC-D001",
-        "WT-D012"
+        "BR-D020"
       ]
     },
     {
@@ -281,8 +271,7 @@
         "SH-D001",
         "SH-D005",
         "SH-D006",
-        "SH-D003",
-        "SH-D016"
+        "SH-D003"
       ]
     },
     {
@@ -318,8 +307,7 @@
         "SH-D001",
         "SH-D003",
         "SH-D004",
-        "SH-D012",
-        "SH-D011"
+        "SH-D012"
       ]
     },
     {
@@ -336,8 +324,7 @@
       "possibleDiagnoses": [
         "SH-D003",
         "SH-D004",
-        "SH-D019",
-        "SH-D017"
+        "SH-D019"
       ]
     },
     {
@@ -391,8 +378,7 @@
         "SH-D005",
         "SH-D003",
         "SH-D004",
-        "SH-D017",
-        "WT-D017"
+        "SH-D017"
       ]
     },
     {
@@ -427,9 +413,7 @@
         "SH-D018",
         "SH-D020",
         "SH-D008",
-        "SH-D017",
-        "DT-D020",
-        "SH-D010"
+        "SH-D017"
       ]
     },
     {
@@ -447,8 +431,7 @@
         "SH-D003",
         "SH-D004",
         "SH-D005",
-        "SH-D017",
-        "SH-D019"
+        "SH-D017"
       ]
     },
     {
@@ -465,8 +448,7 @@
       "possibleDiagnoses": [
         "SH-D001",
         "SH-D014",
-        "SH-D007",
-        "SH-D015"
+        "SH-D007"
       ]
     },
     {
@@ -483,8 +465,7 @@
       "possibleDiagnoses": [
         "SH-D003",
         "SH-D006",
-        "SH-D014",
-        "SH-D015"
+        "SH-D014"
       ]
     },
     {
@@ -517,9 +498,7 @@
       "possibleDiagnoses": [
         "SH-D006",
         "SH-D014",
-        "SH-D008",
-        "SH-D013",
-        "DT-D003"
+        "SH-D008"
       ]
     },
     {
@@ -554,8 +533,7 @@
         "WT-D001",
         "WT-D003",
         "WT-D004",
-        "WT-D005",
-        "WT-D002"
+        "WT-D005"
       ]
     },
     {
@@ -573,8 +551,7 @@
         "WT-D001",
         "WT-D003",
         "WT-D004",
-        "WT-D005",
-        "WT-D007"
+        "WT-D005"
       ]
     },
     {
@@ -591,8 +568,7 @@
         "WT-D001",
         "WT-D002",
         "WT-D005",
-        "WT-D007",
-        "WT-D019"
+        "WT-D007"
       ]
     },
     {
@@ -626,8 +602,7 @@
       "possibleDiagnoses": [
         "WT-D006",
         "WT-D008",
-        "WT-D020",
-        "WT-D007"
+        "WT-D020"
       ]
     },
     {
@@ -678,8 +653,7 @@
       "possibleDiagnoses": [
         "WT-D012",
         "WT-D017",
-        "WT-D011",
-        "WT-D021"
+        "WT-D011"
       ]
     },
     {
@@ -712,8 +686,7 @@
       "possibleDiagnoses": [
         "WT-D001",
         "WT-D003",
-        "WT-D005",
-        "WT-D007"
+        "WT-D005"
       ]
     },
     {
@@ -731,9 +704,7 @@
         "WT-D010",
         "WT-D011",
         "WT-D012",
-        "WT-D017",
-        "WT-D013",
-        "WT-D015"
+        "WT-D017"
       ]
     },
     {
@@ -766,8 +737,7 @@
       ],
       "possibleDiagnoses": [
         "WT-D010",
-        "WT-D011",
-        "WT-D018"
+        "WT-D011"
       ]
     },
     {
@@ -801,8 +771,7 @@
       "possibleDiagnoses": [
         "WT-D013",
         "WT-D014",
-        "WT-D016",
-        "WT-D015"
+        "WT-D016"
       ]
     },
     {
@@ -820,8 +789,7 @@
         "DT-D001",
         "DT-D002",
         "DT-D003",
-        "DT-D015",
-        "SH-D017"
+        "DT-D015"
       ]
     },
     {
@@ -854,8 +822,7 @@
       ],
       "possibleDiagnoses": [
         "DT-D005",
-        "DT-D019",
-        "DT-D004"
+        "DT-D019"
       ]
     },
     {
@@ -871,9 +838,7 @@
       "possibleDiagnoses": [
         "DT-D005",
         "DT-D001",
-        "DT-D014",
-        "DT-D019",
-        "DT-D006"
+        "DT-D014"
       ]
     },
     {
@@ -971,8 +936,7 @@
       "possibleDiagnoses": [
         "DT-D008",
         "DT-D009",
-        "DT-D010",
-        "DT-D012"
+        "DT-D010"
       ]
     },
     {
@@ -989,10 +953,7 @@
       "possibleDiagnoses": [
         "DT-D009",
         "DT-D010",
-        "DT-D011",
-        "DT-D012",
-        "DT-D013",
-        "DT-D021"
+        "DT-D011"
       ]
     },
     {
@@ -1074,8 +1035,7 @@
       "possibleDiagnoses": [
         "SC-D001",
         "SC-D005",
-        "SC-D004",
-        "SC-D002"
+        "SC-D004"
       ]
     },
     {
@@ -1091,8 +1051,7 @@
       "possibleDiagnoses": [
         "SC-D001",
         "SC-D002",
-        "SC-D005",
-        "SC-D010"
+        "SC-D005"
       ]
     },
     {
@@ -1124,8 +1083,7 @@
       ],
       "possibleDiagnoses": [
         "SC-D002",
-        "SC-D003",
-        "SC-D010"
+        "SC-D003"
       ]
     },
     {
@@ -1205,8 +1163,7 @@
       ],
       "possibleDiagnoses": [
         "SU-D001",
-        "SU-D002",
-        "SU-D010"
+        "SU-D002"
       ]
     },
     {
@@ -1239,8 +1196,7 @@
       "possibleDiagnoses": [
         "SU-D003",
         "SU-D001",
-        "SU-D004",
-        "SU-D010"
+        "SU-D004"
       ]
     },
     {
@@ -1256,9 +1212,7 @@
       ],
       "possibleDiagnoses": [
         "SU-D004",
-        "SU-D001",
-        "SU-D010",
-        "SU-D011"
+        "SU-D001"
       ]
     },
     {
@@ -1274,8 +1228,7 @@
       ],
       "possibleDiagnoses": [
         "SU-D006",
-        "SU-D005",
-        "SU-D010"
+        "SU-D005"
       ]
     },
     {
@@ -1291,8 +1244,7 @@
       ],
       "possibleDiagnoses": [
         "SU-D007",
-        "SU-D005",
-        "SU-D012"
+        "SU-D005"
       ]
     },
     {
@@ -1309,157 +1261,6 @@
         "SU-D008",
         "SU-D009",
         "SU-D010"
-      ]
-    },
-    {
-      "id": "BR016",
-      "name": "Rim brake has weak stopping power",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Beginner",
-      "entry": "BR016-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D021",
-        "BR-D022",
-        "BR-D023",
-        "BR-D025",
-        "BR-D034"
-      ]
-    },
-    {
-      "id": "BR017",
-      "name": "Rim brake squeals during braking",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Beginner",
-      "entry": "BR017-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D022",
-        "BR-D023",
-        "BR-D033",
-        "BR-D034"
-      ]
-    },
-    {
-      "id": "BR018",
-      "name": "Rim brake rubs or does not release fully",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Intermediate",
-      "entry": "BR018-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D023",
-        "BR-D024",
-        "BR-D025",
-        "BR-D026",
-        "BR-D027"
-      ]
-    },
-    {
-      "id": "BR019",
-      "name": "Rim brake lever pulls too close to the handlebar",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Beginner",
-      "entry": "BR019-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D021",
-        "BR-D023",
-        "BR-D024",
-        "BR-D025"
-      ]
-    },
-    {
-      "id": "BR020",
-      "name": "Rim brake pads contact the tire or wear unevenly",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Intermediate",
-      "entry": "BR020-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D021",
-        "BR-D023",
-        "BR-D026",
-        "BR-D033"
-      ]
-    },
-    {
-      "id": "BR021",
-      "name": "Rim brake cable sticks or feels rough",
-      "category": "Brakes",
-      "subcategory": "Rim Brakes",
-      "level": "Intermediate",
-      "entry": "BR021-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D024",
-        "BR-D025",
-        "BR-D027"
-      ]
-    },
-    {
-      "id": "BR022",
-      "name": "Mechanical disc brake has weak stopping power",
-      "category": "Brakes",
-      "subcategory": "Mechanical Disc Brakes",
-      "level": "Beginner",
-      "entry": "BR022-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D028",
-        "BR-D029",
-        "BR-D030",
-        "BR-D034"
-      ]
-    },
-    {
-      "id": "BR023",
-      "name": "Mechanical disc brake rubs or drags",
-      "category": "Brakes",
-      "subcategory": "Mechanical Disc Brakes",
-      "level": "Intermediate",
-      "entry": "BR023-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D005",
-        "BR-D030",
-        "BR-D031",
-        "BR-D032",
-        "BR-D035"
-      ]
-    },
-    {
-      "id": "BR024",
-      "name": "Mechanical disc brake lever has excessive travel",
-      "category": "Brakes",
-      "subcategory": "Mechanical Disc Brakes",
-      "level": "Beginner",
-      "entry": "BR024-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D028",
-        "BR-D030",
-        "BR-D032"
-      ]
-    },
-    {
-      "id": "BR025",
-      "name": "Mechanical disc brake cable or actuator arm does not return",
-      "category": "Brakes",
-      "subcategory": "Mechanical Disc Brakes",
-      "level": "Intermediate",
-      "entry": "BR025-Q01",
-      "infoQuestions": [],
-      "possibleDiagnoses": [
-        "BR-D030",
-        "BR-D031",
-        "BR-D032",
-        "BR-D035"
       ]
     },
     {
@@ -1570,7 +1371,7 @@
       "text": "Does the squeal occur only in wet conditions?",
       "seq": 2,
       "answers": {
-        "Yes": "BR-D002",
+        "Yes": "BR-D013",
         "No": "BR002-Q03"
       }
     },
@@ -1607,7 +1408,7 @@
       "text": "Is the wheel fully seated in the dropouts?",
       "seq": 2,
       "answers": {
-        "No": "WT-D017",
+        "No": "BR-D006",
         "Yes": "BR003-Q03"
       }
     },
@@ -1628,8 +1429,8 @@
       "text": "Does rubbing remain after centering the caliper?",
       "seq": 5,
       "answers": {
-        "Yes": "BR-D014",
-        "No": "BR-D006"
+        "Yes": "BR-D006",
+        "No": "BR-D014"
       }
     },
     "BR004-Q01": {
@@ -1654,7 +1455,7 @@
       "text": "Is the wheel properly trued?",
       "seq": 4,
       "answers": {
-        "No": "WT-D012",
+        "No": "BR-D012",
         "Yes": "BR004-Q05"
       }
     },
@@ -2024,7 +1825,7 @@
       "text": "Is the wheel properly trued?",
       "seq": 2,
       "answers": {
-        "No": "WT-D012",
+        "No": "BR-D020",
         "Yes": "BR015-Q03"
       }
     },
@@ -2040,7 +1841,7 @@
       "text": "Is headset play present?",
       "seq": 4,
       "answers": {
-        "Yes": "SC-D001",
+        "Yes": "BR-D017",
         "No": "BR015-Q05"
       }
     },
@@ -2287,7 +2088,7 @@
       "text": "Is the rear wheel properly installed?",
       "seq": 4,
       "answers": {
-        "No": "WT-D017",
+        "No": "SH-D017",
         "Yes": "SH-D004"
       }
     },
@@ -2525,7 +2326,7 @@
       "text": "Does the chainring show excessive wear?",
       "seq": 4,
       "answers": {
-        "Yes": "DT-D003",
+        "Yes": "SH-D013",
         "No": "SH014-Q05"
       }
     },
@@ -2611,7 +2412,7 @@
       "answers": {}
     },
     "WT002-Q02": {
-      "text": "Does the valve leak when tested?",
+      "text": "Has the valve been checked for leaks?",
       "seq": 2,
       "answers": {
         "Yes": "WT-D003",
@@ -2619,7 +2420,7 @@
       }
     },
     "WT002-Q03": {
-      "text": "Do bubbles appear when the tube is submerged?",
+      "text": "Has the tube been submerged in water for inspection?",
       "seq": 3,
       "answers": {
         "Yes": "WT-D001",
@@ -2833,7 +2634,7 @@
       "text": "Is the tire size appropriate for the frame?",
       "seq": 5,
       "answers": {
-        "No": "WT-D021",
+        "No": "WT-D011",
         "Yes": "WT-D017"
       }
     },
@@ -2877,7 +2678,7 @@
       "answers": {}
     },
     "WT010-Q02": {
-      "text": "Is the valve leaking?",
+      "text": "Has the valve been inspected?",
       "seq": 2,
       "answers": {
         "Yes": "WT-D003",
@@ -2885,7 +2686,7 @@
       }
     },
     "WT010-Q03": {
-      "text": "Do bubbles appear when the tube is submerged?",
+      "text": "Has the tube been tested in water?",
       "seq": 3,
       "answers": {
         "Yes": "WT-D001",
@@ -2901,8 +2702,8 @@
       "text": "Is rim tape intact?",
       "seq": 5,
       "answers": {
-        "No": "WT-D005",
-        "Yes": "WT-D007"
+        "No": "WT-D007",
+        "Yes": "WT-D005"
       }
     },
     "WT011-Q01": {
@@ -3013,11 +2814,11 @@
       "answers": {}
     },
     "WT014-Q02": {
-      "text": "Are spoke tensions uneven when measured?",
+      "text": "Has spoke tension been measured?",
       "seq": 2,
       "answers": {
-        "No": "WT014-Q03",
-        "Yes": "WT-D011"
+        "No": "WT-D011",
+        "Yes": "WT014-Q03"
       }
     },
     "WT014-Q03": {
@@ -3105,7 +2906,7 @@
       "text": "Is derailleur indexing correct?",
       "seq": 5,
       "answers": {
-        "No": "SH-D017",
+        "No": "DT-D015",
         "Yes": "DT-D003"
       }
     },
@@ -3165,7 +2966,7 @@
       "text": "Has the chain been lubricated recently?",
       "seq": 4,
       "answers": {
-        "No": "DT-D005",
+        "No": "DT-D019",
         "Yes": "DT003-Q05"
       }
     },
@@ -3400,11 +3201,11 @@
       }
     },
     "DT010-Q04": {
-      "text": "Is the noise coming from the pedals?",
+      "text": "Have the pedals been checked as a possible source?",
       "seq": 4,
       "answers": {
-        "No": "DT010-Q05",
-        "Yes": "DT-D012"
+        "No": "DT-D012",
+        "Yes": "DT010-Q05"
       }
     },
     "DT010-Q05": {
@@ -3442,11 +3243,11 @@
       }
     },
     "DT011-Q05": {
-      "text": "Are the pedals loose or do they have play?",
+      "text": "Have pedals and chainring bolts been inspected?",
       "seq": 5,
       "answers": {
-        "Yes": "DT-D013",
-        "No": "DT011-Q06"
+        "Yes": "DT-D010",
+        "No": "DT-D011"
       }
     },
     "DT012-Q01": {
@@ -3863,7 +3664,7 @@
       "answers": {}
     },
     "SU001-Q02": {
-      "text": "Is sag within the recommended range?",
+      "text": "Has sag been measured?",
       "seq": 2,
       "answers": {
         "No": "SU-D002",
@@ -3900,7 +3701,7 @@
       }
     },
     "SU002-Q02": {
-      "text": "Is sag within the recommended range?",
+      "text": "Has sag been measured?",
       "seq": 2,
       "answers": {
         "No": "SU-D002",
@@ -3971,7 +3772,7 @@
       "text": "Has rebound been adjusted correctly?",
       "seq": 2,
       "answers": {
-        "No": "SU-D011",
+        "No": "SU-D004",
         "Yes": "SU004-Q03"
       }
     },
@@ -3992,8 +3793,8 @@
       "text": "Has internal damage been ruled out?",
       "seq": 5,
       "answers": {
-        "Yes": "SU-D010",
-        "No": "SU-D004"
+        "Yes": "SU-D004",
+        "No": "SU-D010"
       }
     },
     "SU005-Q01": {
@@ -4036,11 +3837,11 @@
       "answers": {}
     },
     "SU006-Q02": {
-      "text": "Is the air valve leaking?",
+      "text": "Has the air valve been checked for leaks?",
       "seq": 2,
       "answers": {
-        "No": "SU006-Q03",
-        "Yes": "SU-D012"
+        "No": "SU-D007",
+        "Yes": "SU006-Q03"
       }
     },
     "SU006-Q03": {
@@ -4099,334 +3900,6 @@
       "answers": {
         "Yes": "SU-D010",
         "No": "SU-D008"
-      }
-    },
-    "DT011-Q06": {
-      "text": "Are the chainring bolts loose?",
-      "seq": 6,
-      "answers": {
-        "Yes": "DT-D021",
-        "No": "DT-D011"
-      }
-    },
-    "BR016-Q01": {
-      "text": "Are the brake pads worn to or below their wear indicator?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D021",
-        "No": "BR016-Q02"
-      }
-    },
-    "BR016-Q02": {
-      "text": "Are the pads or rim braking surfaces dirty, oily, or wet?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D022",
-        "No": "BR016-Q03"
-      }
-    },
-    "BR016-Q03": {
-      "text": "Do the pads contact the braking surface squarely without touching the tire?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D023",
-        "No": "BR016-Q04"
-      }
-    },
-    "BR016-Q04": {
-      "text": "Does the lever engage too close to the handlebar or feel under-tensioned?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D025",
-        "No": "BR-D034"
-      }
-    },
-    "BR017-Q01": {
-      "text": "Do the pads contact the tire or sit partly above/below the rim braking surface?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D023",
-        "No": "BR017-Q02"
-      }
-    },
-    "BR017-Q02": {
-      "text": "Are the pad or rim braking surfaces dirty, oily, or wet?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D022",
-        "No": "BR017-Q03"
-      }
-    },
-    "BR017-Q03": {
-      "text": "Are the pads aligned with appropriate toe-in for this brake?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D023",
-        "No": "BR017-Q04"
-      }
-    },
-    "BR017-Q04": {
-      "text": "Is the rim braking surface visibly worn, scored, or damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D033",
-        "No": "BR-D034"
-      }
-    },
-    "BR018-Q01": {
-      "text": "Is one brake pad noticeably closer to the rim than the other?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR018-Q02",
-        "No": "BR018-Q03"
-      }
-    },
-    "BR018-Q02": {
-      "text": "Do the caliper arms return evenly when the lever is released?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D026",
-        "No": "BR-D023"
-      }
-    },
-    "BR018-Q03": {
-      "text": "Does the brake cable move freely and allow the caliper to open fully?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D024",
-        "No": "BR018-Q04"
-      }
-    },
-    "BR018-Q04": {
-      "text": "Do the caliper arms move freely at their pivots when the cable is disconnected?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D027",
-        "No": "BR-D025"
-      }
-    },
-    "BR019-Q01": {
-      "text": "Are the brake pads worn to or below their wear indicator?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D021",
-        "No": "BR019-Q02"
-      }
-    },
-    "BR019-Q02": {
-      "text": "Is the inner cable frayed, corroded, or kinked, or is the housing damaged?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D024",
-        "No": "BR019-Q03"
-      }
-    },
-    "BR019-Q03": {
-      "text": "Is cable tension too loose, with excessive slack at the brake?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D025",
-        "No": "BR019-Q04"
-      }
-    },
-    "BR019-Q04": {
-      "text": "Do the pads contact the rim before the lever approaches the handlebar?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D025",
-        "No": "BR-D023"
-      }
-    },
-    "BR020-Q01": {
-      "text": "Does any part of a brake pad touch the tire instead of only the rim?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D023",
-        "No": "BR020-Q02"
-      }
-    },
-    "BR020-Q02": {
-      "text": "Are the pads at the correct height and aligned with the rim braking surface?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D023",
-        "No": "BR020-Q03"
-      }
-    },
-    "BR020-Q03": {
-      "text": "Is the caliper centered so both pads contact and release evenly?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D026",
-        "No": "BR020-Q04"
-      }
-    },
-    "BR020-Q04": {
-      "text": "Is the rim braking surface visibly worn, damaged, or uneven?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D033",
-        "No": "BR-D021"
-      }
-    },
-    "BR021-Q01": {
-      "text": "Is the inner brake cable frayed, rusty, or kinked?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D024",
-        "No": "BR021-Q02"
-      }
-    },
-    "BR021-Q02": {
-      "text": "Is the cable housing cracked, sharply bent, corroded, or poorly seated?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D024",
-        "No": "BR021-Q03"
-      }
-    },
-    "BR021-Q03": {
-      "text": "With the cable disconnected from the caliper, does the inner cable still move roughly or resist movement?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D024",
-        "No": "BR021-Q04"
-      }
-    },
-    "BR021-Q04": {
-      "text": "With the cable disconnected, do the caliper arms move freely at their pivots?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D027",
-        "No": "BR-D025"
-      }
-    },
-    "BR022-Q01": {
-      "text": "Are the brake pads worn to or below the manufacturer's wear limit?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D028",
-        "No": "BR022-Q02"
-      }
-    },
-    "BR022-Q02": {
-      "text": "Are the pads or rotor contaminated with oil, grease, or other residue?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D029",
-        "No": "BR022-Q03"
-      }
-    },
-    "BR022-Q03": {
-      "text": "Is cable tension and the caliper's pad-clearance adjustment correct?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D030",
-        "No": "BR022-Q04"
-      }
-    },
-    "BR022-Q04": {
-      "text": "Do the pads appear glazed, shiny, or heat-damaged?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D034",
-        "No": "BR-D030"
-      }
-    },
-    "BR023-Q01": {
-      "text": "Does the rotor visibly wobble or contact a pad once per wheel revolution?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D005",
-        "No": "BR023-Q02"
-      }
-    },
-    "BR023-Q02": {
-      "text": "Is the caliper centered and is the fixed-pad clearance set correctly?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D031",
-        "No": "BR023-Q03"
-      }
-    },
-    "BR023-Q03": {
-      "text": "Does the actuator arm return fully when the brake lever is released?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D035",
-        "No": "BR023-Q04"
-      }
-    },
-    "BR023-Q04": {
-      "text": "Does the cable move freely through the housing without sticking?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D032",
-        "No": "BR-D031"
-      }
-    },
-    "BR024-Q01": {
-      "text": "Are the brake pads worn to or below the manufacturer's wear limit?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D028",
-        "No": "BR024-Q02"
-      }
-    },
-    "BR024-Q02": {
-      "text": "Is the fixed-pad clearance excessive or is the moving pad travel too large?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D030",
-        "No": "BR024-Q03"
-      }
-    },
-    "BR024-Q03": {
-      "text": "Is cable tension correctly adjusted at the lever and caliper?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D030",
-        "No": "BR024-Q04"
-      }
-    },
-    "BR024-Q04": {
-      "text": "Is the cable frayed or the housing kinked, damaged, or poorly seated?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D032",
-        "No": "BR-D030"
-      }
-    },
-    "BR025-Q01": {
-      "text": "Is the inner cable frayed, corroded, or kinked?",
-      "seq": 1,
-      "answers": {
-        "Yes": "BR-D032",
-        "No": "BR025-Q02"
-      }
-    },
-    "BR025-Q02": {
-      "text": "Is the housing kinked, cracked, or poorly seated in its stops?",
-      "seq": 2,
-      "answers": {
-        "Yes": "BR-D032",
-        "No": "BR025-Q03"
-      }
-    },
-    "BR025-Q03": {
-      "text": "With the cable disconnected, does the caliper actuator arm still stick or fail to return?",
-      "seq": 3,
-      "answers": {
-        "Yes": "BR-D035",
-        "No": "BR025-Q04"
-      }
-    },
-    "BR025-Q04": {
-      "text": "Does the rotor rub because the caliper or pad clearance is misadjusted?",
-      "seq": 4,
-      "answers": {
-        "Yes": "BR-D031",
-        "No": "BR-D030"
       }
     },
     "IN001-Q01": {
@@ -4491,7 +3964,37 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Brake Pads, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
+        "Disc Brake Pad Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and note how the pads sit. Don't squeeze the brake lever while the wheel is out."
+        },
+        {
+          "title": "Remove the old pads",
+          "detail": "Pull the retaining pin or bolt, slide out the pads and spring, and check the caliper and pistons for oil or damage."
+        },
+        {
+          "title": "Reset the pistons",
+          "detail": "Gently push the pistons back with a pad spreader or plastic lever. Never use a screwdriver on the piston faces."
+        },
+        {
+          "title": "Fit the new pads",
+          "detail": "Check the new pads match the brake, install pads and spring, and secure the pin or bolt."
+        },
+        {
+          "title": "Refit and bed in",
+          "detail": "Refit the wheel, pump the lever until firm, check the rotor runs without rub, then bed the pads in using the BBB4 procedure."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "BR-D002": {
@@ -4514,7 +4017,37 @@
         "T037"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Brake Pads and Disc Brake Rotors, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
+        "Disc Brake Contamination and Cleaning"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Remove the wheel and pads",
+          "detail": "Take the wheel off and remove the pads. Contaminated pads can't be cleaned reliably, so plan to replace them."
+        },
+        {
+          "title": "Clean the rotor",
+          "detail": "Wipe both sides with isopropyl alcohol or disc brake cleaner on a clean cloth. Don't spray near the pads, bearings or seals."
+        },
+        {
+          "title": "Find the source",
+          "detail": "Look for a leaking brake, lube overspray or greasy hands, and fix the cause so it doesn't happen again."
+        },
+        {
+          "title": "Refit and bed in",
+          "detail": "Fit new pads if they were contaminated, refit the wheel, then bed in using the BBB4 procedure."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D003": {
@@ -4536,7 +4069,37 @@
         "T037"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Disc Brake Rotors, p.151"
+        "Disc Rotor Cleaning and Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Remove the wheel and pads",
+          "detail": "Take the wheel off and remove the pads. Contaminated pads can't be cleaned reliably, so plan to replace them."
+        },
+        {
+          "title": "Clean the rotor",
+          "detail": "Wipe both sides with isopropyl alcohol or disc brake cleaner on a clean cloth. Don't spray near the pads, bearings or seals."
+        },
+        {
+          "title": "Find the source",
+          "detail": "Look for a leaking brake, lube overspray or greasy hands, and fix the cause so it doesn't happen again."
+        },
+        {
+          "title": "Refit and bed in",
+          "detail": "Fit new pads if they were contaminated, refit the wheel, then bed in using the BBB4 procedure."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D004": {
@@ -4558,7 +4121,37 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Brake Caliper Alignment, p.153; Mechanical Disc Brake Systems, pp.162–164"
+        "Disc Brake Caliper Alignment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Loosen the caliper bolts",
+          "detail": "Loosen the two caliper mounting bolts just enough for the caliper to move."
+        },
+        {
+          "title": "Squeeze and hold",
+          "detail": "Pull and hold the brake lever so the caliper centers itself on the rotor."
+        },
+        {
+          "title": "Tighten while held",
+          "detail": "Keep the lever held and tighten the bolts a little at a time, alternating sides. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the gaps",
+          "detail": "Release the lever and spin the wheel. The gap should be even on both sides with no rub."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D005": {
@@ -4581,7 +4174,37 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Disc Brake Rotors, p.151"
+        "Disc Rotor Truing"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: bent rotor. Read the BBB4 section \"Disc Rotor Truing\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"True Rotor\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D006": {
@@ -4603,7 +4226,37 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Brake Caliper Alignment, p.153; Mechanical Disc Brake Systems, pp.162–164"
+        "Disc Brake Caliper Setup"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Loosen the caliper bolts",
+          "detail": "Loosen the two caliper mounting bolts just enough for the caliper to move."
+        },
+        {
+          "title": "Squeeze and hold",
+          "detail": "Pull and hold the brake lever so the caliper centers itself on the rotor."
+        },
+        {
+          "title": "Tighten while held",
+          "detail": "Keep the lever held and tighten the bolts a little at a time, alternating sides. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the gaps",
+          "detail": "Release the lever and spin the wheel. The gap should be even on both sides with no rub."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D007": {
@@ -4626,7 +4279,29 @@
         "T015"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever, pp.162–163; Ch.12, Cable System, pp.171–172"
+        "Mechanical Disc Brake Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: cable stretch. Read the BBB4 section \"Mechanical Disc Brake Adjustment\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "BR-D008": {
@@ -4649,7 +4324,37 @@
         "T014"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever, pp.162–163; Ch.12, Cable System, pp.171–172"
+        "Brake Cable and Housing Service"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: sticky cable. Read the BBB4 section \"Brake Cable and Housing Service\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D009": {
@@ -4671,7 +4376,41 @@
         "T011"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Brake Fluid Service and Brake Bleeding, pp.154–155"
+        "Hydraulic Brake Bleeding"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: air in hydraulic system. Read the BBB4 section \"Hydraulic Brake Bleeding\" before you start."
+        },
+        {
+          "title": "Take it apart",
+          "detail": "Disassemble in order and keep parts laid out in sequence."
+        },
+        {
+          "title": "Clean and inspect",
+          "detail": "Clean every part and look for wear, pitting or cracks. Replace anything damaged."
+        },
+        {
+          "title": "Regrease and reassemble",
+          "detail": "Apply fresh grease or lube where BBB4 says to, reassemble and tighten to spec."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D010": {
@@ -4693,7 +4432,21 @@
         "T011"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Brake Systems and Hydraulic Brake Fluid Service, pp.152–155"
+        "Hydraulic Brake Hose and Fitting Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Repair Hydraulic Leak\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Hydraulic Brake Hose and Fitting Service\" beforehand."
+        }
       ]
     },
     "BR-D011": {
@@ -4716,7 +4469,41 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Disc Brake Rotors, p.151"
+        "Disc Rotor Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: worn rotor. Read the BBB4 section \"Disc Rotor Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D012": {
@@ -4738,7 +4525,37 @@
         "T010"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Brake Pads, pp.150–151"
+        "Disc Brake Pad Preparation and Bedding"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and note how the pads sit. Don't squeeze the brake lever while the wheel is out."
+        },
+        {
+          "title": "Remove the old pads",
+          "detail": "Pull the retaining pin or bolt, slide out the pads and spring, and check the caliper and pistons for oil or damage."
+        },
+        {
+          "title": "Reset the pistons",
+          "detail": "Gently push the pistons back with a pad spreader or plastic lever. Never use a screwdriver on the piston faces."
+        },
+        {
+          "title": "Fit the new pads",
+          "detail": "Check the new pads match the brake, install pads and spring, and secure the pin or bolt."
+        },
+        {
+          "title": "Refit and bed in",
+          "detail": "Refit the wheel, pump the lever until firm, check the rotor runs without rub, then bed the pads in using the BBB4 procedure."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "BR-D013": {
@@ -4760,7 +4577,45 @@
         "T010"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Brake Pads and Disc Brake Rotors, pp.150–151"
+        "Brake Heat Management and Pad Wear"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and note how the pads sit. Don't squeeze the brake lever while the wheel is out."
+        },
+        {
+          "title": "Remove the old pads",
+          "detail": "Pull the retaining pin or bolt, slide out the pads and spring, and check the caliper and pistons for oil or damage."
+        },
+        {
+          "title": "Reset the pistons",
+          "detail": "Gently push the pistons back with a pad spreader or plastic lever. Never use a screwdriver on the piston faces."
+        },
+        {
+          "title": "Fit the new pads",
+          "detail": "Check the new pads match the brake, install pads and spring, and secure the pin or bolt."
+        },
+        {
+          "title": "Refit and bed in",
+          "detail": "Refit the wheel, pump the lever until firm, check the rotor runs without rub, then bed the pads in using the BBB4 procedure."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D014": {
@@ -4783,7 +4638,21 @@
         "T039"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Disc Calipers and Hydraulic Brake Caliper Alignment, pp.152–153"
+        "Hydraulic Brake Piston Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Clean and Free Stuck Piston\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Hydraulic Brake Piston Service\" beforehand."
+        }
       ]
     },
     "BR-D015": {
@@ -4805,7 +4674,21 @@
         "T010"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Disc Calipers and Hydraulic Brake Caliper Alignment, pp.152–153"
+        "Hydraulic Brake Piston Synchronization"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Service Brake Pistons\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Hydraulic Brake Piston Synchronization\" beforehand."
+        }
       ]
     },
     "BR-D016": {
@@ -4827,7 +4710,29 @@
         "T010"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Brake Pads, pp.150–151"
+        "Disc Brake Pad Bedding Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: pad improperly bedded. Read the BBB4 section \"Disc Brake Pad Bedding Procedures\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "BR-D017": {
@@ -4849,7 +4754,37 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Hydraulic Brake Caliper Alignment, p.153; Mechanical Disc Brake Systems, pp.162–164"
+        "Brake Mounting Hardware and Torque"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Loosen the caliper bolts",
+          "detail": "Loosen the two caliper mounting bolts just enough for the caliper to move."
+        },
+        {
+          "title": "Squeeze and hold",
+          "detail": "Pull and hold the brake lever so the caliper centers itself on the rotor."
+        },
+        {
+          "title": "Tighten while held",
+          "detail": "Keep the lever held and tighten the bolts a little at a time, alternating sides. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the gaps",
+          "detail": "Release the lever and spin the wheel. The gap should be even on both sides with no rub."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D018": {
@@ -4871,7 +4806,33 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.12, Caliper Rim Brakes—Brake Pads and Brake Pad Alignment, pp.173–175"
+        "Rim Brake Setup and Alignment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Loosen the pad",
+          "detail": "Loosen the pad bolt just enough to move the pad."
+        },
+        {
+          "title": "Position the pad",
+          "detail": "The pad should hit the flat of the rim, not the tire, with slight toe-in so the front touches first."
+        },
+        {
+          "title": "Tighten and check",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench. Squeeze the lever and check both pads touch the rim evenly."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "BR-D019": {
@@ -4893,7 +4854,33 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.12, Linear-Pull, Cantilever, Dual-Pivot, and Side-Pull Caliper Adjustment, pp.176–181"
+        "Rim Brake Spring Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: weak return spring. Read the BBB4 section \"Rim Brake Spring Adjustment\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Service Brake Return Spring\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "BR-D020": {
@@ -4915,7 +4902,29 @@
         "T035"
       ],
       "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems, pp.162–164; Ch.12, Brake Levers, Cable System, and Caliper Rim Brakes, pp.170–181"
+        "Brake System Setup and Troubleshooting"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Keep oil, lube and greasy gloves away from rotors and pads."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: incorrect brake setup. Read the BBB4 section \"Brake System Setup and Troubleshooting\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Test the brakes",
+          "detail": "In the stand, squeeze the lever hard, spin the wheel and check for rub. Then test at walking speed in a safe area before any real riding."
+        }
       ]
     },
     "SH-D001": {
@@ -4938,6 +4947,32 @@
       ],
       "bbb4": [
         "Rear Derailleur Cable Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Shift to the smallest cog",
+          "detail": "Shift to the hardest gear so the cable is relaxed."
+        },
+        {
+          "title": "Adjust the barrel adjuster",
+          "detail": "Turn it a half turn at a time. Counterclockwise adds cable tension, clockwise reduces it."
+        },
+        {
+          "title": "Test one shift at a time",
+          "detail": "Pedal in the stand and shift up and down one gear. Repeat until each shift is crisp with no noise."
+        },
+        {
+          "title": "Check the end gears",
+          "detail": "Make sure the chain reaches both the largest and smallest cogs without rub."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D002": {
@@ -4960,6 +4995,32 @@
       ],
       "bbb4": [
         "Rear Derailleur Indexing Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Shift to the smallest cog",
+          "detail": "Shift to the hardest gear so the cable is relaxed."
+        },
+        {
+          "title": "Adjust the barrel adjuster",
+          "detail": "Turn it a half turn at a time. Counterclockwise adds cable tension, clockwise reduces it."
+        },
+        {
+          "title": "Test one shift at a time",
+          "detail": "Pedal in the stand and shift up and down one gear. Repeat until each shift is crisp with no noise."
+        },
+        {
+          "title": "Check the end gears",
+          "detail": "Make sure the chain reaches both the largest and smallest cogs without rub."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D003": {
@@ -4983,6 +5044,32 @@
       ],
       "bbb4": [
         "Shift Cable Cleaning and Lubrication"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: dirty cable. Read the BBB4 section \"Shift Cable Cleaning and Lubrication\" before you start."
+        },
+        {
+          "title": "Take it apart",
+          "detail": "Disassemble in order and keep parts laid out in sequence."
+        },
+        {
+          "title": "Clean and inspect",
+          "detail": "Clean every part and look for wear, pitting or cracks. Replace anything damaged."
+        },
+        {
+          "title": "Regrease and reassemble",
+          "detail": "Apply fresh grease or lube where BBB4 says to, reassemble and tighten to spec."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D004": {
@@ -5006,6 +5093,32 @@
       ],
       "bbb4": [
         "Shift Housing Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: damaged housing. Read the BBB4 section \"Shift Housing Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D005": {
@@ -5028,6 +5141,36 @@
       ],
       "bbb4": [
         "Derailleur Hanger Alignment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: bent derailleur hanger. Read the BBB4 section \"Derailleur Hanger Alignment\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Align Derailleur Hanger\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SH-D006": {
@@ -5050,6 +5193,32 @@
       ],
       "bbb4": [
         "Rear Derailleur Low Limit Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Find the screws",
+          "detail": "On the rear derailleur, H (high) stops the chain at the smallest cog and L (low) at the largest cog."
+        },
+        {
+          "title": "Adjust in small turns",
+          "detail": "Turn the screw an eighth of a turn at a time. The chain must never go past the smallest cog or into the spokes."
+        },
+        {
+          "title": "Test both ends",
+          "detail": "Shift to the extreme gears by hand while turning the cranks, and confirm the chain stops cleanly."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SH-D007": {
@@ -5072,6 +5241,32 @@
       ],
       "bbb4": [
         "Rear Derailleur High Limit Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Find the screws",
+          "detail": "On the rear derailleur, H (high) stops the chain at the smallest cog and L (low) at the largest cog."
+        },
+        {
+          "title": "Adjust in small turns",
+          "detail": "Turn the screw an eighth of a turn at a time. The chain must never go past the smallest cog or into the spokes."
+        },
+        {
+          "title": "Test both ends",
+          "detail": "Shift to the extreme gears by hand while turning the cranks, and confirm the chain stops cleanly."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SH-D008": {
@@ -5096,6 +5291,40 @@
       ],
       "bbb4": [
         "Chain Wear Measurement and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Measure wear",
+          "detail": "Use the chain checker to confirm the chain is worn. Replace the cassette too if the chain was well past its limit."
+        },
+        {
+          "title": "Note the routing",
+          "detail": "Photograph how the chain runs through the derailleur before removing it."
+        },
+        {
+          "title": "Remove the old chain",
+          "detail": "Open it with the master link pliers or break a pin with the chain tool."
+        },
+        {
+          "title": "Size the new chain",
+          "detail": "Match the old chain's length. If parts changed, size with the largest ring and cog, skipping the derailleur, then add one full link."
+        },
+        {
+          "title": "Install and join",
+          "detail": "Thread the chain through the derailleur, join with the correct master link for your drivetrain speed, and check the link is fully seated."
+        },
+        {
+          "title": "Check for stiff links",
+          "detail": "Flex the chain sideways at each link. Free any stiff link before riding."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D009": {
@@ -5119,6 +5348,40 @@
       ],
       "bbb4": [
         "Cassette Wear and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and lay it flat or hold it steady."
+        },
+        {
+          "title": "Remove the lockring",
+          "detail": "Hold the cassette with the chain whip and turn the lockring tool counterclockwise."
+        },
+        {
+          "title": "Swap the cassette",
+          "detail": "Slide the old cassette off, clean the freehub body, and fit the new one so the splines line up in the correct order."
+        },
+        {
+          "title": "Tighten the lockring",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the chain",
+          "detail": "A new cassette with a worn chain will skip. Measure the chain and replace it if needed."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D010": {
@@ -5141,6 +5404,36 @@
       ],
       "bbb4": [
         "Rear Derailleur Pulley Service"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: worn derailleur pulleys. Read the BBB4 section \"Rear Derailleur Pulley Service\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D011": {
@@ -5163,6 +5456,20 @@
       ],
       "bbb4": [
         "Rear Derailleur Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Rear Derailleur\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Rear Derailleur Inspection and Replacement\" beforehand."
+        }
       ]
     },
     "SH-D012": {
@@ -5186,6 +5493,32 @@
       ],
       "bbb4": [
         "Shift Cable Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: stretched cable. Read the BBB4 section \"Shift Cable Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D013": {
@@ -5208,6 +5541,36 @@
       ],
       "bbb4": [
         "Chainring Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: bent chainring. Read the BBB4 section \"Chainring Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D014": {
@@ -5230,6 +5593,28 @@
       ],
       "bbb4": [
         "Front Derailleur Height Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Loosen the clamp",
+          "detail": "Loosen the front derailleur clamp bolt so it can slide and rotate."
+        },
+        {
+          "title": "Set height and angle",
+          "detail": "The outer cage plate should clear the tallest chainring tooth by about 1–3 mm and sit parallel to the chainring."
+        },
+        {
+          "title": "Tighten and recheck",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench. Then shift through the front rings to check."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D015": {
@@ -5252,6 +5637,28 @@
       ],
       "bbb4": [
         "Front Derailleur Angle Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Loosen the clamp",
+          "detail": "Loosen the front derailleur clamp bolt so it can slide and rotate."
+        },
+        {
+          "title": "Set height and angle",
+          "detail": "The outer cage plate should clear the tallest chainring tooth by about 1–3 mm and sit parallel to the chainring."
+        },
+        {
+          "title": "Tighten and recheck",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench. Then shift through the front rings to check."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D016": {
@@ -5274,6 +5681,36 @@
       ],
       "bbb4": [
         "Shift Lever Service and Troubleshooting"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: shifter malfunction. Read the BBB4 section \"Shift Lever Service and Troubleshooting\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D017": {
@@ -5296,6 +5733,32 @@
       ],
       "bbb4": [
         "Rear Derailleur Indexing Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Shift to the smallest cog",
+          "detail": "Shift to the hardest gear so the cable is relaxed."
+        },
+        {
+          "title": "Adjust the barrel adjuster",
+          "detail": "Turn it a half turn at a time. Counterclockwise adds cable tension, clockwise reduces it."
+        },
+        {
+          "title": "Test one shift at a time",
+          "detail": "Pedal in the stand and shift up and down one gear. Repeat until each shift is crisp with no noise."
+        },
+        {
+          "title": "Check the end gears",
+          "detail": "Make sure the chain reaches both the largest and smallest cogs without rub."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D018": {
@@ -5318,6 +5781,32 @@
       ],
       "bbb4": [
         "Chainline and Drivetrain Alignment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: chainline issue. Read the BBB4 section \"Chainline and Drivetrain Alignment\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "SH-D019": {
@@ -5340,6 +5829,20 @@
       ],
       "bbb4": [
         "Rear Derailleur Spring Function"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Rear Derailleur\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Rear Derailleur Spring Function\" beforehand."
+        }
       ]
     },
     "SH-D020": {
@@ -5362,6 +5865,32 @@
       ],
       "bbb4": [
         "Drivetrain Cleaning and Maintenance"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand so the rear wheel spins free. Gather the tools listed above."
+        },
+        {
+          "title": "Degrease",
+          "detail": "Apply degreaser with a brush and scrub the chain, cassette, chainrings and derailleur pulleys."
+        },
+        {
+          "title": "Rinse and dry",
+          "detail": "Wipe the parts clean and dry. Keep water and degreaser off the brakes and bearings."
+        },
+        {
+          "title": "Lubricate",
+          "detail": "Turn the cranks backward and put one drop of lube on each chain roller."
+        },
+        {
+          "title": "Wipe the excess",
+          "detail": "Let the lube soak in, then wipe the outside of the chain. Excess lube attracts dirt."
+        },
+        {
+          "title": "Test the shifting",
+          "detail": "With the wheel spinning, shift through every gear up and down. Shifts should be quick and quiet, with no chain rub or skipping."
+        }
       ]
     },
     "WT-D001": {
@@ -5386,6 +5915,40 @@
       ],
       "bbb4": [
         "Tube Repair and Puncture Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Deflate and unseat",
+          "detail": "Let out all the air and push the tire bead into the center of the rim."
+        },
+        {
+          "title": "Remove the tire and tube",
+          "detail": "Use tire levers on one side only, then pull the tube out, starting opposite the valve."
+        },
+        {
+          "title": "Find the cause",
+          "detail": "Run your fingers carefully inside the tire and over the rim tape to find the thorn, glass or sharp edge."
+        },
+        {
+          "title": "Patch or replace the tube",
+          "detail": "Patch small holes following the kit, or fit a new tube. Add a little air so the tube holds its shape."
+        },
+        {
+          "title": "Refit the tire",
+          "detail": "Tuck the tube in, work the tire back onto the rim by hand, and check the tube isn't pinched under the bead."
+        },
+        {
+          "title": "Inflate",
+          "detail": "Pump to the pressure range on the tire sidewall and check the bead line is even all the way round."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D002": {
@@ -5409,6 +5972,40 @@
       ],
       "bbb4": [
         "Pinch Flat Diagnosis and Prevention"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Deflate and unseat",
+          "detail": "Let out all the air and push the tire bead into the center of the rim."
+        },
+        {
+          "title": "Remove the tire and tube",
+          "detail": "Use tire levers on one side only, then pull the tube out, starting opposite the valve."
+        },
+        {
+          "title": "Find the cause",
+          "detail": "Run your fingers carefully inside the tire and over the rim tape to find the thorn, glass or sharp edge."
+        },
+        {
+          "title": "Patch or replace the tube",
+          "detail": "Patch small holes following the kit, or fit a new tube. Add a little air so the tube holds its shape."
+        },
+        {
+          "title": "Refit the tire",
+          "detail": "Tuck the tube in, work the tire back onto the rim by hand, and check the tube isn't pinched under the bead."
+        },
+        {
+          "title": "Inflate",
+          "detail": "Pump to the pressure range on the tire sidewall and check the bead line is even all the way round."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D003": {
@@ -5431,6 +6028,28 @@
       ],
       "bbb4": [
         "Presta and Schrader Valve Service"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Check the valve",
+          "detail": "Remove the cap and listen or use soapy water to confirm where the air is escaping."
+        },
+        {
+          "title": "Snug or replace the core",
+          "detail": "Turn the core snug with the valve core tool. Replace it if the leak continues."
+        },
+        {
+          "title": "Re-inflate and recheck",
+          "detail": "Inflate to the pressure on the sidewall and check again for leaks after a few minutes."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D004": {
@@ -5453,6 +6072,40 @@
       ],
       "bbb4": [
         "Tube Replacement Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Deflate and unseat",
+          "detail": "Let out all the air and push the tire bead into the center of the rim."
+        },
+        {
+          "title": "Remove the tire and tube",
+          "detail": "Use tire levers on one side only, then pull the tube out, starting opposite the valve."
+        },
+        {
+          "title": "Find the cause",
+          "detail": "Run your fingers carefully inside the tire and over the rim tape to find the thorn, glass or sharp edge."
+        },
+        {
+          "title": "Patch or replace the tube",
+          "detail": "Patch small holes following the kit, or fit a new tube. Add a little air so the tube holds its shape."
+        },
+        {
+          "title": "Refit the tire",
+          "detail": "Tuck the tube in, work the tire back onto the rim by hand, and check the tube isn't pinched under the bead."
+        },
+        {
+          "title": "Inflate",
+          "detail": "Pump to the pressure range on the tire sidewall and check the bead line is even all the way round."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D005": {
@@ -5475,6 +6128,40 @@
       ],
       "bbb4": [
         "Rim Tape Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: rim tape failure. Read the BBB4 section \"Rim Tape Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D006": {
@@ -5497,6 +6184,40 @@
       ],
       "bbb4": [
         "Tire Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: tire casing failure. Read the BBB4 section \"Tire Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D007": {
@@ -5519,6 +6240,40 @@
       ],
       "bbb4": [
         "Tire Sidewall Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: sidewall damage. Read the BBB4 section \"Tire Sidewall Inspection\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D008": {
@@ -5541,6 +6296,36 @@
       ],
       "bbb4": [
         "Tire Bead Seating Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: tire bead issue. Read the BBB4 section \"Tire Bead Seating Procedures\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Reseat Tire Bead\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D009": {
@@ -5564,6 +6349,28 @@
       ],
       "bbb4": [
         "Tire Installation and Inflation"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Read the sidewall",
+          "detail": "Find the minimum and maximum pressure printed on the tire."
+        },
+        {
+          "title": "Pump or release air",
+          "detail": "Use a floor pump with a gauge. Choose a pressure inside that range for your weight and where you ride."
+        },
+        {
+          "title": "Recheck",
+          "detail": "Check the pressure again with the gauge and look at the tire for bulges."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D010": {
@@ -5587,6 +6394,36 @@
       ],
       "bbb4": [
         "Spoke Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: broken spoke. Read the BBB4 section \"Spoke Replacement\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Replace Broken Spoke\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D011": {
@@ -5610,6 +6447,36 @@
       ],
       "bbb4": [
         "Spoke Tension Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: uneven spoke tension. Read the BBB4 section \"Spoke Tension Adjustment\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D012": {
@@ -5634,6 +6501,36 @@
       ],
       "bbb4": [
         "Wheel Truing Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: bent rim. Read the BBB4 section \"Wheel Truing Procedures\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"True Wheel\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D013": {
@@ -5660,6 +6557,20 @@
       ],
       "bbb4": [
         "Cup and Cone Hub Bearing Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Hub Bearings\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Cup and Cone Hub Bearing Service\" beforehand."
+        }
       ]
     },
     "WT-D014": {
@@ -5683,6 +6594,36 @@
       ],
       "bbb4": [
         "Hub Bearing Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: hub cone adjustment issue. Read the BBB4 section \"Hub Bearing Adjustment\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D015": {
@@ -5706,6 +6647,36 @@
       ],
       "bbb4": [
         "Hub Axle Service"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: loose axle. Read the BBB4 section \"Hub Axle Service\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Adjust Axle\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D016": {
@@ -5728,6 +6699,20 @@
       ],
       "bbb4": [
         "Freehub Inspection and Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Service Freehub\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Freehub Inspection and Service\" beforehand."
+        }
       ]
     },
     "WT-D017": {
@@ -5750,6 +6735,36 @@
       ],
       "bbb4": [
         "Wheel Installation and Retention Systems"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Open the wheel fastener",
+          "detail": "Open the quick release or unscrew the thru-axle fully."
+        },
+        {
+          "title": "Seat the wheel",
+          "detail": "Drop the wheel straight into the dropouts until the axle is fully seated and the wheel is centered."
+        },
+        {
+          "title": "Close it properly",
+          "detail": "Close the quick release with firm resistance, or tighten the thru-axle to spec."
+        },
+        {
+          "title": "Check clearance and brakes",
+          "detail": "Spin the wheel to check for rub and squeeze the brakes to confirm they work."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "WT-D018": {
@@ -5772,6 +6787,36 @@
       ],
       "bbb4": [
         "Spoke Nipple Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: corroded spoke nipple. Read the BBB4 section \"Spoke Nipple Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D019": {
@@ -5794,6 +6839,28 @@
       ],
       "bbb4": [
         "Tire Pressure Selection"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Read the sidewall",
+          "detail": "Find the minimum and maximum pressure printed on the tire."
+        },
+        {
+          "title": "Pump or release air",
+          "detail": "Use a floor pump with a gauge. Choose a pressure inside that range for your weight and where you ride."
+        },
+        {
+          "title": "Recheck",
+          "detail": "Check the pressure again with the gauge and look at the tire for bulges."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "WT-D020": {
@@ -5816,6 +6883,28 @@
       ],
       "bbb4": [
         "Tire Pressure Troubleshooting"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Gather the tools listed above and work somewhere clean and well lit. Take the wheel off the bike if the steps below need it."
+        },
+        {
+          "title": "Read the sidewall",
+          "detail": "Find the minimum and maximum pressure printed on the tire."
+        },
+        {
+          "title": "Pump or release air",
+          "detail": "Use a floor pump with a gauge. Choose a pressure inside that range for your weight and where you ride."
+        },
+        {
+          "title": "Recheck",
+          "detail": "Check the pressure again with the gauge and look at the tire for bulges."
+        },
+        {
+          "title": "Final check",
+          "detail": "Spin the wheel and look for wobble or rub. Check tire pressure against the sidewall range and that the wheel is firmly seated."
+        }
       ]
     },
     "DT-D001": {
@@ -5840,6 +6929,40 @@
       ],
       "bbb4": [
         "Chain Wear Measurement and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Measure wear",
+          "detail": "Use the chain checker to confirm the chain is worn. Replace the cassette too if the chain was well past its limit."
+        },
+        {
+          "title": "Note the routing",
+          "detail": "Photograph how the chain runs through the derailleur before removing it."
+        },
+        {
+          "title": "Remove the old chain",
+          "detail": "Open it with the master link pliers or break a pin with the chain tool."
+        },
+        {
+          "title": "Size the new chain",
+          "detail": "Match the old chain's length. If parts changed, size with the largest ring and cog, skipping the derailleur, then add one full link."
+        },
+        {
+          "title": "Install and join",
+          "detail": "Thread the chain through the derailleur, join with the correct master link for your drivetrain speed, and check the link is fully seated."
+        },
+        {
+          "title": "Check for stiff links",
+          "detail": "Flex the chain sideways at each link. Free any stiff link before riding."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D002": {
@@ -5863,6 +6986,40 @@
       ],
       "bbb4": [
         "Cassette Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and lay it flat or hold it steady."
+        },
+        {
+          "title": "Remove the lockring",
+          "detail": "Hold the cassette with the chain whip and turn the lockring tool counterclockwise."
+        },
+        {
+          "title": "Swap the cassette",
+          "detail": "Slide the old cassette off, clean the freehub body, and fit the new one so the splines line up in the correct order."
+        },
+        {
+          "title": "Tighten the lockring",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the chain",
+          "detail": "A new cassette with a worn chain will skip. Measure the chain and replace it if needed."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D003": {
@@ -5886,6 +7043,36 @@
       ],
       "bbb4": [
         "Chainring Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: worn chainrings. Read the BBB4 section \"Chainring Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D004": {
@@ -5908,6 +7095,28 @@
       ],
       "bbb4": [
         "Chain Link Service"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: stiff chain link. Read the BBB4 section \"Chain Link Service\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Free Stiff Chain Link\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D005": {
@@ -5930,6 +7139,32 @@
       ],
       "bbb4": [
         "Chain Lubrication"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Degrease",
+          "detail": "Apply degreaser with a brush and scrub the chain, cassette, chainrings and derailleur pulleys."
+        },
+        {
+          "title": "Rinse and dry",
+          "detail": "Wipe the parts clean and dry. Keep water and degreaser off the brakes and bearings."
+        },
+        {
+          "title": "Lubricate",
+          "detail": "Turn the cranks backward and put one drop of lube on each chain roller."
+        },
+        {
+          "title": "Wipe the excess",
+          "detail": "Let the lube soak in, then wipe the outside of the chain. Excess lube attracts dirt."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D006": {
@@ -5952,6 +7187,32 @@
       ],
       "bbb4": [
         "Drivetrain Cleaning Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Degrease",
+          "detail": "Apply degreaser with a brush and scrub the chain, cassette, chainrings and derailleur pulleys."
+        },
+        {
+          "title": "Rinse and dry",
+          "detail": "Wipe the parts clean and dry. Keep water and degreaser off the brakes and bearings."
+        },
+        {
+          "title": "Lubricate",
+          "detail": "Turn the cranks backward and put one drop of lube on each chain roller."
+        },
+        {
+          "title": "Wipe the excess",
+          "detail": "Let the lube soak in, then wipe the outside of the chain. Excess lube attracts dirt."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D007": {
@@ -5975,6 +7236,36 @@
       ],
       "bbb4": [
         "Chainring Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: bent chainring. Read the BBB4 section \"Chainring Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D008": {
@@ -5997,6 +7288,36 @@
       ],
       "bbb4": [
         "Crank Arm Installation and Torque"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Check the bolt",
+          "detail": "Check the crank bolt or nut is the right type and the threads look undamaged."
+        },
+        {
+          "title": "Torque the crank",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check for play",
+          "detail": "Grip the crank arm and wiggle it sideways. If there's movement, stop and tell your teacher."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "DT-D009": {
@@ -6019,6 +7340,20 @@
       ],
       "bbb4": [
         "Bottom Bracket Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Bottom Bracket\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Bottom Bracket Replacement\" beforehand."
+        }
       ]
     },
     "DT-D010": {
@@ -6042,6 +7377,36 @@
       ],
       "bbb4": [
         "Bottom Bracket Installation"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: loose bottom bracket. Read the BBB4 section \"Bottom Bracket Installation\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "DT-D011": {
@@ -6065,6 +7430,20 @@
       ],
       "bbb4": [
         "Bottom Bracket Cleaning and Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Clean and Regrease Bottom Bracket\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Bottom Bracket Cleaning and Inspection\" beforehand."
+        }
       ]
     },
     "DT-D012": {
@@ -6087,6 +7466,40 @@
       ],
       "bbb4": [
         "Pedal Bearing Service"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: pedal bearing wear. Read the BBB4 section \"Pedal Bearing Service\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "DT-D013": {
@@ -6109,6 +7522,40 @@
       ],
       "bbb4": [
         "Pedal Installation and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: pedal body looseness. Read the BBB4 section \"Pedal Installation and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "DT-D014": {
@@ -6131,6 +7578,24 @@
       ],
       "bbb4": [
         "Gear Selection and Cross-Chaining"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Spot cross-chaining",
+          "detail": "Cross-chaining is using the big ring with the biggest cog, or the small ring with the smallest cog."
+        },
+        {
+          "title": "Change gears",
+          "detail": "Shift the front ring so the chain stays closer to straight."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D015": {
@@ -6153,6 +7618,32 @@
       ],
       "bbb4": [
         "Chainline Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: chainline issue. Read the BBB4 section \"Chainline Inspection\" before you start."
+        },
+        {
+          "title": "Make one small change",
+          "detail": "Adjust one thing at a time in small steps, following BBB4."
+        },
+        {
+          "title": "Retest",
+          "detail": "Test after each change until the problem is gone, then tighten any fasteners to spec."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D016": {
@@ -6175,6 +7666,32 @@
       ],
       "bbb4": [
         "Chain Suck Troubleshooting"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: chain suck. Read the BBB4 section \"Chain Suck Troubleshooting\" before you start."
+        },
+        {
+          "title": "Carry out the repair",
+          "detail": "Follow the BBB4 procedure for \"Correct Chain Suck Condition\" step by step."
+        },
+        {
+          "title": "Refit and check",
+          "detail": "Refit the part, tighten fasteners to spec, and confirm the original problem is gone."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D017": {
@@ -6198,6 +7715,40 @@
       ],
       "bbb4": [
         "Cassette Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Remove the wheel",
+          "detail": "Take the wheel off and lay it flat or hold it steady."
+        },
+        {
+          "title": "Remove the lockring",
+          "detail": "Hold the cassette with the chain whip and turn the lockring tool counterclockwise."
+        },
+        {
+          "title": "Swap the cassette",
+          "detail": "Slide the old cassette off, clean the freehub body, and fit the new one so the splines line up in the correct order."
+        },
+        {
+          "title": "Tighten the lockring",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the chain",
+          "detail": "A new cassette with a worn chain will skip. Measure the chain and replace it if needed."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D018": {
@@ -6220,6 +7771,40 @@
       ],
       "bbb4": [
         "Chainring and Cassette Tooth Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: missing tooth. Read the BBB4 section \"Chainring and Cassette Tooth Inspection\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "DT-D019": {
@@ -6242,6 +7827,32 @@
       ],
       "bbb4": [
         "Drivetrain Cleaning Procedures"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Degrease",
+          "detail": "Apply degreaser with a brush and scrub the chain, cassette, chainrings and derailleur pulleys."
+        },
+        {
+          "title": "Rinse and dry",
+          "detail": "Wipe the parts clean and dry. Keep water and degreaser off the brakes and bearings."
+        },
+        {
+          "title": "Lubricate",
+          "detail": "Turn the cranks backward and put one drop of lube on each chain roller."
+        },
+        {
+          "title": "Wipe the excess",
+          "detail": "Let the lube soak in, then wipe the outside of the chain. Excess lube attracts dirt."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "DT-D020": {
@@ -6264,6 +7875,40 @@
       ],
       "bbb4": [
         "Chain Sizing and Installation"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand and gather the tools listed above. Wear gloves and keep lube off brake surfaces."
+        },
+        {
+          "title": "Measure wear",
+          "detail": "Use the chain checker to confirm the chain is worn. Replace the cassette too if the chain was well past its limit."
+        },
+        {
+          "title": "Note the routing",
+          "detail": "Photograph how the chain runs through the derailleur before removing it."
+        },
+        {
+          "title": "Remove the old chain",
+          "detail": "Open it with the master link pliers or break a pin with the chain tool."
+        },
+        {
+          "title": "Size the new chain",
+          "detail": "Match the old chain's length. If parts changed, size with the largest ring and cog, skipping the derailleur, then add one full link."
+        },
+        {
+          "title": "Install and join",
+          "detail": "Thread the chain through the derailleur, join with the correct master link for your drivetrain speed, and check the link is fully seated."
+        },
+        {
+          "title": "Check for stiff links",
+          "detail": "Flex the chain sideways at each link. Free any stiff link before riding."
+        },
+        {
+          "title": "Final check",
+          "detail": "Turn the cranks in the stand and listen for noise or stiffness. Re-check every fastener you touched."
+        }
       ]
     },
     "SC-D001": {
@@ -6286,6 +7931,36 @@
       ],
       "bbb4": [
         "Threadless Headset Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Loosen the stem",
+          "detail": "Loosen the stem's side (steerer) pinch bolts so the stem can move on the steerer."
+        },
+        {
+          "title": "Set the preload",
+          "detail": "Tighten the top cap bolt in small steps (about 1/8 turn) until play is gone. This only sets bearing preload; it doesn't hold the bars."
+        },
+        {
+          "title": "Check for play and binding",
+          "detail": "Hold the front brake and rock the bike forward and back. Feel for knocking. The bars should turn freely with no tight spots."
+        },
+        {
+          "title": "Align and clamp the stem",
+          "detail": "Line the stem up with the front wheel, then tighten the pinch bolts evenly, alternating. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SC-D002": {
@@ -6308,6 +7983,40 @@
       ],
       "bbb4": [
         "Headset Bearing Inspection and Replacement"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: worn headset bearings. Read the BBB4 section \"Headset Bearing Inspection and Replacement\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SC-D003": {
@@ -6330,6 +8039,32 @@
       ],
       "bbb4": [
         "Headset Preload Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Loosen the stem",
+          "detail": "Loosen the stem's side (steerer) pinch bolts so the stem can move on the steerer."
+        },
+        {
+          "title": "Set the preload",
+          "detail": "Tighten the top cap bolt in small steps (about 1/8 turn) until play is gone. This only sets bearing preload; it doesn't hold the bars."
+        },
+        {
+          "title": "Check for play and binding",
+          "detail": "Hold the front brake and rock the bike forward and back. Feel for knocking. The bars should turn freely with no tight spots."
+        },
+        {
+          "title": "Align and clamp the stem",
+          "detail": "Line the stem up with the front wheel, then tighten the pinch bolts evenly, alternating. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        }
       ]
     },
     "SC-D004": {
@@ -6352,6 +8087,36 @@
       ],
       "bbb4": [
         "Stem Installation and Torque"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Check alignment",
+          "detail": "Make sure the stem points straight ahead in line with the front wheel."
+        },
+        {
+          "title": "Tighten evenly",
+          "detail": "Tighten the faceplate bolts a little at a time in a cross pattern, keeping the gap even top and bottom. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Check the steerer clamp",
+          "detail": "Check the side pinch bolts are at the same torque."
+        },
+        {
+          "title": "Twist test",
+          "detail": "Hold the front wheel between your knees and try to twist the bars. Nothing should move."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SC-D005": {
@@ -6374,6 +8139,36 @@
       ],
       "bbb4": [
         "Threadless Headset Setup"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Loosen the stem",
+          "detail": "Loosen the stem's side (steerer) pinch bolts so the stem can move on the steerer."
+        },
+        {
+          "title": "Set the preload",
+          "detail": "Tighten the top cap bolt in small steps (about 1/8 turn) until play is gone. This only sets bearing preload; it doesn't hold the bars."
+        },
+        {
+          "title": "Check for play and binding",
+          "detail": "Hold the front brake and rock the bike forward and back. Feel for knocking. The bars should turn freely with no tight spots."
+        },
+        {
+          "title": "Align and clamp the stem",
+          "detail": "Line the stem up with the front wheel, then tighten the pinch bolts evenly, alternating. Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SC-D006": {
@@ -6396,6 +8191,36 @@
       ],
       "bbb4": [
         "Seatpost Fit and Sizing"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: seatpost undersized. Read the BBB4 section \"Seatpost Fit and Sizing\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        }
       ]
     },
     "SC-D007": {
@@ -6418,6 +8243,28 @@
       ],
       "bbb4": [
         "Seatpost Clamp Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Check insertion",
+          "detail": "Make sure the seatpost isn't above its minimum insertion line."
+        },
+        {
+          "title": "Set the height",
+          "detail": "Adjust the saddle height and keep the saddle straight with the frame."
+        },
+        {
+          "title": "Tighten the clamp",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench. Then check the saddle doesn't move under your weight."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        }
       ]
     },
     "SC-D008": {
@@ -6440,6 +8287,40 @@
       ],
       "bbb4": [
         "Saddle Rail Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand or hold it steady. Gather the tools listed above."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: saddle rail failure. Read the BBB4 section \"Saddle Rail Inspection\" before you start."
+        },
+        {
+          "title": "Note how it's fitted",
+          "detail": "Photograph or note position, direction and cable or chain routing, then loosen and remove the fasteners in order."
+        },
+        {
+          "title": "Fit the new part",
+          "detail": "Match the new part to the old one (size, speed, standard). Clean the mating surfaces and only grease where BBB4 says to."
+        },
+        {
+          "title": "Tighten to spec",
+          "detail": "Tighten to the torque printed on the part or in the manufacturer's spec, using the torque wrench."
+        },
+        {
+          "title": "Final check",
+          "detail": "Check the bars are straight, there is no play (hold the front brake and rock the bike), and nothing twists under firm pressure."
+        },
+        {
+          "title": "Teacher sign-off",
+          "detail": "This is a safety-critical system. Have your teacher inspect your work before the bike goes back into service."
+        }
       ]
     },
     "SC-D009": {
@@ -6462,6 +8343,20 @@
       ],
       "bbb4": [
         "Handlebar and Stem Clamping Systems"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Inspect and Replace Handlebar Components\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Handlebar and Stem Clamping Systems\" beforehand."
+        }
       ]
     },
     "SC-D010": {
@@ -6484,6 +8379,20 @@
       ],
       "bbb4": [
         "Fork Crown Race Installation"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Install Crown Race Correctly\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Fork Crown Race Installation\" beforehand."
+        }
       ]
     },
     "SU-D001": {
@@ -6506,6 +8415,36 @@
       ],
       "bbb4": [
         "Air Spring Setup and Adjustment"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand, clean the area around the part, and note the current settings before changing anything."
+        },
+        {
+          "title": "Check the settings",
+          "detail": "Note the current pressure and sag, and find the manufacturer's pressure chart for the rider's weight."
+        },
+        {
+          "title": "Set the pressure",
+          "detail": "Use the shock pump, attaching and removing it smoothly to avoid losing air."
+        },
+        {
+          "title": "Measure sag",
+          "detail": "Sit on the bike in your riding position and measure sag against the manufacturer's target (often 20–30%)."
+        },
+        {
+          "title": "Check the lockout",
+          "detail": "Make sure the lockout is open before testing."
+        },
+        {
+          "title": "Final check",
+          "detail": "Cycle the suspension a few times, check pressure and settings, and look for leaks or noise."
+        }
       ]
     },
     "SU-D002": {
@@ -6528,6 +8467,36 @@
       ],
       "bbb4": [
         "Suspension Sag Setup"
+      ],
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand, clean the area around the part, and note the current settings before changing anything."
+        },
+        {
+          "title": "Check the settings",
+          "detail": "Note the current pressure and sag, and find the manufacturer's pressure chart for the rider's weight."
+        },
+        {
+          "title": "Set the pressure",
+          "detail": "Use the shock pump, attaching and removing it smoothly to avoid losing air."
+        },
+        {
+          "title": "Measure sag",
+          "detail": "Sit on the bike in your riding position and measure sag against the manufacturer's target (often 20–30%)."
+        },
+        {
+          "title": "Check the lockout",
+          "detail": "Make sure the lockout is open before testing."
+        },
+        {
+          "title": "Final check",
+          "detail": "Cycle the suspension a few times, check pressure and settings, and look for leaks or noise."
+        }
       ]
     },
     "SU-D003": {
@@ -6550,6 +8519,24 @@
       ],
       "bbb4": [
         "Suspension Controls and Lockouts"
+      ],
+      "steps": [
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand, clean the area around the part, and note the current settings before changing anything."
+        },
+        {
+          "title": "Find the lockout",
+          "detail": "Locate the lockout lever on the fork or shock and note its position."
+        },
+        {
+          "title": "Open it",
+          "detail": "Switch it to open and bounce the suspension to confirm it moves freely."
+        },
+        {
+          "title": "Final check",
+          "detail": "Cycle the suspension a few times, check pressure and settings, and look for leaks or noise."
+        }
       ]
     },
     "SU-D004": {
@@ -6572,6 +8559,20 @@
       ],
       "bbb4": [
         "Suspension Damper Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Service Suspension Damper\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Suspension Damper Service\" beforehand."
+        }
       ]
     },
     "SU-D005": {
@@ -6594,6 +8595,20 @@
       ],
       "bbb4": [
         "Air Spring Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Repair Air Spring Leak\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Air Spring Inspection\" beforehand."
+        }
       ]
     },
     "SU-D006": {
@@ -6617,6 +8632,20 @@
       ],
       "bbb4": [
         "Fork Seal Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Fork Seals\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Fork Seal Service\" beforehand."
+        }
       ]
     },
     "SU-D007": {
@@ -6640,6 +8669,20 @@
       ],
       "bbb4": [
         "Rear Shock Seal Service"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Shock Seals\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Rear Shock Seal Service\" beforehand."
+        }
       ]
     },
     "SU-D008": {
@@ -6662,6 +8705,20 @@
       ],
       "bbb4": [
         "Suspension Pivot Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Suspension Pivot Bearings\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Suspension Pivot Inspection\" beforehand."
+        }
       ]
     },
     "SU-D009": {
@@ -6684,6 +8741,20 @@
       ],
       "bbb4": [
         "Suspension Bushing Inspection"
+      ],
+      "steps": [
+        {
+          "title": "Stop: teacher repair",
+          "detail": "\"Replace Suspension Bushings\" is teacher-only. Don't take the part apart."
+        },
+        {
+          "title": "Tag the bike and report",
+          "detail": "Tag the bike 'Do not ride'. Tell your teacher the symptom, what you checked and what you saw."
+        },
+        {
+          "title": "Learn from it",
+          "detail": "Ask to watch the repair, and read BBB4 \"Suspension Bushing Inspection\" beforehand."
+        }
       ]
     },
     "SU-D010": {
@@ -6706,460 +8777,36 @@
       ],
       "bbb4": [
         "Suspension Service Intervals"
-      ]
-    },
-    "WT-D021": {
-      "name": "Incorrect tire size",
-      "category": "Wheels & Tires",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Replace",
-      "rideable": "No",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "20",
-      "warnings": [
-        "A tire that is too large for the frame or fork can rub, jam the wheel and cause a crash."
       ],
-      "repairs": [
-        "Replace With Correct Tire Size"
-      ],
-      "tools": [
-        "T021",
-        "T036"
-      ],
-      "bbb4": [
-        "Tire Installation and Inflation"
-      ]
-    },
-    "SU-D011": {
-      "name": "Incorrect rebound setting",
-      "category": "Suspension",
-      "difficulty": "Intermediate",
-      "safetyCritical": false,
-      "repairLevel": "Adjust",
-      "rideable": "Yes",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "10",
-      "warnings": [
-        "Incorrect rebound can make the fork top out harshly or pack down and reduce control."
-      ],
-      "repairs": [
-        "Set Rebound Damping"
-      ],
-      "tools": [
-        "T031"
-      ],
-      "bbb4": [
-        "Air Spring Setup and Adjustment"
-      ]
-    },
-    "SU-D012": {
-      "name": "Shock air valve leak",
-      "category": "Suspension",
-      "difficulty": "Advanced",
-      "safetyCritical": false,
-      "repairLevel": "Repair",
-      "rideable": "Caution",
-      "studentRepairable": "Teacher Only",
-      "timeEstimate": "30",
-      "warnings": [
-        "A leaking air valve lets the shock lose pressure and ride poorly."
-      ],
-      "repairs": [
-        "Inspect Valve O-Rings or Replace Valve"
-      ],
-      "tools": [
-        "T031",
-        "T032"
-      ],
-      "bbb4": [
-        "Air Spring Inspection"
-      ]
-    },
-    "DT-D021": {
-      "name": "Loose chainring bolts",
-      "category": "Drivetrain",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "Caution",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "15",
-      "warnings": [
-        "Loose chainring bolts can strip or fall out, causing chain drops and crank damage."
-      ],
-      "repairs": [
-        "Tighten Chainring Bolts to Torque"
-      ],
-      "tools": [
-        "T035"
-      ],
-      "bbb4": [
-        "Chainring Inspection and Replacement"
-      ]
-    },
-    "BR-D021": {
-      "name": "Rim brake pads worn",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Replace",
-      "rideable": "Caution",
-      "studentRepairable": "Yes",
-      "timeEstimate": "15",
-      "warnings": [
-        "Worn rim brake pads reduce stopping power. Replace pads before riding and confirm the wear indicators and pad type are correct."
-      ],
-      "repairs": [
-        "1. Inspect pad wear indicators and pad compound. 2. Remove worn pads and install the correct replacement pads. 3. Set pad position and toe-in as specified for the brake. 4. Check secure fasteners and test braking while stationary, then at walking speed."
-      ],
-      "tools": [
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Caliper Rim Brakes—Brake Pads, pp.173–175"
-      ]
-    },
-    "BR-D022": {
-      "name": "Rim or brake-pad braking surfaces contaminated",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Clean / replace",
-      "rideable": "No",
-      "studentRepairable": "Yes",
-      "timeEstimate": "20",
-      "warnings": [
-        "Oil or cleaning-product residue on pads or the rim can severely reduce braking. Do not ride until braking surfaces are cleaned and contaminated pads are replaced."
-      ],
-      "repairs": [
-        "1. Identify whether contamination is on the pad, rim, or both. 2. Clean the rim braking track with an appropriate non-oily cleaner. 3. Replace pads contaminated by oil or grease; do not rely on sanding to recover oil-soaked pads. 4. Recheck braking performance before riding."
-      ],
-      "tools": [
-        "T037",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Cable System and Caliper Rim Brakes—Brake Pads, pp.171–175"
-      ]
-    },
-    "BR-D023": {
-      "name": "Rim brake pads incorrectly positioned or aligned",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "Caution",
-      "studentRepairable": "Yes",
-      "timeEstimate": "15",
-      "warnings": [
-        "A pad contacting the tire can damage the tire and cause sudden failure. Confirm the entire pad contacts only the rim braking track before riding."
-      ],
-      "repairs": [
-        "1. Loosen pad fixing hardware enough to adjust the pad. 2. Position the pad fully on the rim braking track, clear of the tire and rim edge. 3. Set the pad face and toe-in according to the brake design. 4. Tighten to the manufacturer's torque and verify clearance through a full wheel rotation."
-      ],
-      "tools": [
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Brake Pad Alignment—Vertical Height, Tangential, Vertical Face, and Pad Toe, pp.174–175"
-      ]
-    },
-    "BR-D024": {
-      "name": "Rim brake cable or housing damaged or sticking",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Replace / service",
-      "rideable": "No",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "25",
-      "warnings": [
-        "A frayed, corroded, or sticking brake cable can fail or prevent the brake from releasing. Replace damaged cable or housing; do not ride until checked."
-      ],
-      "repairs": [
-        "1. Inspect the inner cable for fraying, corrosion, kinks, and broken strands. 2. Inspect housing for cracks, crushing, sharp bends, and poor seating. 3. Replace damaged cable and/or housing using correct brake-rated components. 4. Cut and cap cable ends, set tension, and verify smooth return."
-      ],
-      "tools": [
-        "T013",
-        "T014",
-        "T015",
-        "T035"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Cable System—Cable Lubrication and Cable Housing Length, pp.171–172; Ch.17, Broken Brake Cable, p.222"
-      ]
-    },
-    "BR-D025": {
-      "name": "Rim brake cable tension incorrectly adjusted",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "Caution",
-      "studentRepairable": "Yes",
-      "timeEstimate": "10",
-      "warnings": [
-        "Incorrect cable tension can cause inadequate braking or excessive lever travel. Test both brakes and confirm full release before riding."
-      ],
-      "repairs": [
-        "1. Inspect pad wear and wheel seating first. 2. Use the barrel adjuster or cable clamp to set appropriate cable tension. 3. Confirm both pads clear the rim when released and engage before the lever approaches the handlebar. 4. Secure the cable pinch bolt to specification and test."
-      ],
-      "tools": [
-        "T013",
-        "T015",
-        "T035"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Brake Levers and Cable System, pp.170–172"
-      ]
-    },
-    "BR-D026": {
-      "name": "Rim brake caliper not centered or return spring unbalanced",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "Caution",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "20",
-      "warnings": [
-        "An off-centre caliper or weak return spring can cause rubbing or uneven braking. Confirm both pads engage and release correctly."
-      ],
-      "repairs": [
-        "1. Confirm the wheel is correctly seated and rim is true. 2. Center the caliper using its mounting/centering adjustment. 3. Adjust return spring tension evenly where the brake design allows. 4. Confirm equal pad clearance and reliable return after repeated lever pulls."
-      ],
-      "tools": [
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Linear-Pull Caliper Adjustment, p.176; Cantilever Caliper Adjustment, p.177; Dual-Pivot Caliper Adjustment, p.180; Side-Pull Caliper Adjustment, p.181"
-      ]
-    },
-    "BR-D027": {
-      "name": "Rim brake caliper pivots binding",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Service / replace",
-      "rideable": "No",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "25",
-      "warnings": [
-        "Binding caliper pivots can prevent reliable brake application or release. Service or replace the caliper and verify operation before riding."
-      ],
-      "repairs": [
-        "1. Disconnect the cable and check caliper arm movement. 2. Inspect pivots for corrosion, dirt, or damage. 3. Clean and service only as permitted by the brake manufacturer. 4. Replace a damaged or persistently binding caliper; verify return and braking."
-      ],
-      "tools": [
-        "T041",
-        "T037",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Caliper Rim Brakes and Caliper Adjustment, pp.173–181"
-      ]
-    },
-    "BR-D028": {
-      "name": "Mechanical disc brake pads worn",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Replace",
-      "rideable": "Caution",
-      "studentRepairable": "Yes",
-      "timeEstimate": "15",
-      "warnings": [
-        "Worn mechanical disc pads reduce braking and may damage the rotor. Replace pads before riding and verify the manufacturer's minimum thickness."
-      ],
-      "repairs": [
-        "1. Remove the wheel and inspect pad thickness against the manufacturer's limit. 2. Replace worn pads as a set using the correct compound and orientation. 3. Set fixed and moving pad clearance. 4. Reinstall the wheel, check rotor clearance, and follow the manufacturer's bedding-in procedure."
-      ],
-      "tools": [
-        "T010",
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Brake Pads, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
-      ]
-    },
-    "BR-D029": {
-      "name": "Mechanical disc brake pads or rotor contaminated",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Clean / replace",
-      "rideable": "No",
-      "studentRepairable": "Yes",
-      "timeEstimate": "20",
-      "warnings": [
-        "Contaminated pads or rotor can cause severe loss of braking. Replace contaminated pads and clean the rotor using an appropriate method before riding."
-      ],
-      "repairs": [
-        "1. Identify the contaminant and its source. 2. Clean the rotor with an appropriate disc-brake cleaner or isopropyl alcohol on a clean lint-free cloth. 3. Replace oil-contaminated pads. 4. Reinstall, set pad clearance, and bed in replacement pads as specified."
-      ],
-      "tools": [
-        "T037",
-        "T041",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Brake Pads and Disc Brake Rotors, pp.150–151; Mechanical Disc Brake Systems, pp.162–164"
-      ]
-    },
-    "BR-D030": {
-      "name": "Mechanical disc brake cable tension or pad clearance incorrectly adjusted",
-      "category": "Brakes",
-      "difficulty": "Beginner",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "Caution",
-      "studentRepairable": "Yes",
-      "timeEstimate": "15",
-      "warnings": [
-        "Incorrect cable tension or pad clearance can cause poor braking or rotor drag. Adjust to the brake manufacturer's specifications and test before riding."
-      ],
-      "repairs": [
-        "1. Inspect pad wear and confirm the wheel is seated. 2. Set the fixed pad and moving-pad clearance according to the caliper design. 3. Adjust cable tension so the actuator has the specified travel and reserve. 4. Tighten all cable and caliper fasteners to specification and test."
-      ],
-      "tools": [
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever and Caliper Pad Alignment and Clearance, pp.162–163"
-      ]
-    },
-    "BR-D031": {
-      "name": "Mechanical disc brake caliper or rotor misaligned",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Adjust",
-      "rideable": "No",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "20",
-      "warnings": [
-        "A misaligned caliper or rotor can cause persistent rubbing and reduced braking. Correct alignment and verify secure mounting before riding."
-      ],
-      "repairs": [
-        "1. Confirm the wheel is fully seated and rotor is not visibly damaged. 2. Loosen caliper mounting bolts enough to align the caliper. 3. Set pad clearance using the caliper's adjustment method. 4. Tighten mounting bolts to specification and spin the wheel to confirm clearance."
-      ],
-      "tools": [
-        "T009",
-        "T041",
-        "T035",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Caliper Pad Alignment and Clearance, pp.162–164"
-      ]
-    },
-    "BR-D032": {
-      "name": "Mechanical disc brake cable or housing damaged or sticking",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Replace / service",
-      "rideable": "No",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "25",
-      "warnings": [
-        "A damaged or sticking cable can prevent braking or full release. Replace damaged cable/housing and confirm the actuator returns freely."
-      ],
-      "repairs": [
-        "1. Inspect cable and housing for corrosion, fraying, crushing, and tight bends. 2. Disconnect the cable and check for smooth movement. 3. Replace damaged brake cable/housing with compatible parts. 4. Reconnect, set tension, secure the pinch bolt, and confirm actuator return."
-      ],
-      "tools": [
-        "T013",
-        "T014",
-        "T015",
-        "T041",
-        "T035"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Brake Lever, pp.162–163; Ch.12, Cable System, pp.171–172"
-      ]
-    },
-    "BR-D033": {
-      "name": "Rim braking surface worn or damaged",
-      "category": "Brakes",
-      "difficulty": "Advanced",
-      "safetyCritical": true,
-      "repairLevel": "Inspect / replace wheel or rim",
-      "rideable": "No",
-      "studentRepairable": "Teacher Only",
-      "timeEstimate": "30",
-      "warnings": [
-        "A worn, cracked, or damaged rim braking surface may fail under braking. Remove the wheel from service and have it assessed; replace if outside wear limits."
-      ],
-      "repairs": [
-        "1. Inspect the rim braking track for a wear-indicator change, concavity, cracks, bulges, or other damage. 2. Compare findings with the rim manufacturer's wear limits. 3. Do not attempt to repair a structurally worn or cracked rim. 4. Replace the rim/wheel as required and inspect brake-pad setup."
-      ],
-      "tools": [
-        "T037",
-        "T036",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Caliper Rim Brakes and Brake Pads, pp.173–175"
-      ]
-    },
-    "BR-D034": {
-      "name": "Rim brake pads glazed or hardened",
-      "category": "Brakes",
-      "difficulty": "Intermediate",
-      "safetyCritical": true,
-      "repairLevel": "Prepare / replace",
-      "rideable": "Caution",
-      "studentRepairable": "Teacher Assist",
-      "timeEstimate": "20",
-      "warnings": [
-        "Glazed or heat-damaged pads can reduce braking and cause noise. Prepare or replace pads according to manufacturer guidance and verify braking performance."
-      ],
-      "repairs": [
-        "1. Inspect pads for a shiny, hardened, or heat-damaged surface. 2. Replace pads if contaminated, overheated, or beyond service limits. 3. If manufacturer guidance permits, lightly prepare the pad surface and remove residue. 4. Clean the rim braking track, set pad alignment, and test."
-      ],
-      "tools": [
-        "T041",
-        "T037",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.12, Caliper Rim Brakes—Brake Pads and Pad Alignment, pp.173–175"
-      ]
-    },
-    "BR-D035": {
-      "name": "Mechanical disc brake actuator arm or pivot binding",
-      "category": "Brakes",
-      "difficulty": "Advanced",
-      "safetyCritical": true,
-      "repairLevel": "Service / replace",
-      "rideable": "No",
-      "studentRepairable": "Teacher Only",
-      "timeEstimate": "30",
-      "warnings": [
-        "A sticking actuator arm can prevent consistent brake application or release. Do not ride until the caliper is serviced or replaced and tested."
-      ],
-      "repairs": [
-        "1. Disconnect the cable and move the actuator arm through its range. 2. Inspect for damage, contamination, or seized pivot movement. 3. Service only according to the caliper manufacturer's procedure; do not dismantle sealed assemblies. 4. Replace the caliper if the arm still binds, then set pad clearance and test."
-      ],
-      "tools": [
-        "T041",
-        "T037",
-        "T038"
-      ],
-      "bbb4": [
-        "BBB4 Ch.11, Mechanical Disc Brake Systems—Caliper Pad Alignment and Clearance, pp.162–164"
+      "steps": [
+        {
+          "title": "Get your teacher first",
+          "detail": "Have your teacher with you for this repair and for the final check."
+        },
+        {
+          "title": "Set up",
+          "detail": "Put the bike in the work stand, clean the area around the part, and note the current settings before changing anything."
+        },
+        {
+          "title": "Confirm the problem",
+          "detail": "Inspect the part and confirm: suspension overdue for service. Read the BBB4 section \"Suspension Service Intervals\" before you start."
+        },
+        {
+          "title": "Take it apart",
+          "detail": "Disassemble in order and keep parts laid out in sequence."
+        },
+        {
+          "title": "Clean and inspect",
+          "detail": "Clean every part and look for wear, pitting or cracks. Replace anything damaged."
+        },
+        {
+          "title": "Regrease and reassemble",
+          "detail": "Apply fresh grease or lube where BBB4 says to, reassemble and tighten to spec."
+        },
+        {
+          "title": "Final check",
+          "detail": "Cycle the suspension a few times, check pressure and settings, and look for leaks or noise."
+        }
       ]
     },
     "IN-D001": {
@@ -7180,6 +8827,24 @@
       "tools": [],
       "bbb4": [
         "General inspection; consult component manufacturer service documentation"
+      ],
+      "steps": [
+        {
+          "title": "Identify the fastener",
+          "detail": "Identify the exact bolt and the part it secures. Check whether it is structural or safety-critical."
+        },
+        {
+          "title": "Inspect before tightening",
+          "detail": "Check for damaged threads, cracks, missing washers, or movement. Stop and ask the teacher if anything is damaged."
+        },
+        {
+          "title": "Tighten to specification",
+          "detail": "Use the correct tool and manufacturer torque specification. Do not guess a torque value."
+        },
+        {
+          "title": "Verify and sign off",
+          "detail": "Check the part is secure and operates normally. Have the teacher approve safety-critical fasteners."
+        }
       ]
     },
     "IN-D002": {
@@ -7200,6 +8865,24 @@
       "tools": [],
       "bbb4": [
         "General inspection; consult component manufacturer service documentation"
+      ],
+      "steps": [
+        {
+          "title": "Stop using the bicycle",
+          "detail": "Tag the bike out of service. Do not ride or load the frame."
+        },
+        {
+          "title": "Document the suspected crack",
+          "detail": "Record its location and photograph it without sanding, drilling, or altering the frame."
+        },
+        {
+          "title": "Request qualified assessment",
+          "detail": "Have the teacher arrange inspection by a qualified mechanic or the frame manufacturer."
+        },
+        {
+          "title": "Follow the assessment",
+          "detail": "Do not return the bike to service unless the frame has been professionally cleared or replaced as appropriate."
+        }
       ]
     },
     "IN-D003": {
@@ -7220,6 +8903,24 @@
       "tools": [],
       "bbb4": [
         "General inspection; consult component manufacturer service documentation"
+      ],
+      "steps": [
+        {
+          "title": "Inspect the cage and mounts",
+          "detail": "Check whether bolts are loose, cage is bent, or frame inserts move."
+        },
+        {
+          "title": "Secure intact hardware",
+          "detail": "Use suitable bolts and tighten to the manufacturer specification without overtightening."
+        },
+        {
+          "title": "Check for damaged threads",
+          "detail": "If the mounting insert spins or threads are damaged, stop and refer to the teacher."
+        },
+        {
+          "title": "Verify fit",
+          "detail": "Ensure the cage is secure and does not interfere with moving parts."
+        }
       ]
     },
     "IN-D004": {
@@ -7240,6 +8941,24 @@
       "tools": [],
       "bbb4": [
         "General inspection; consult component manufacturer service documentation"
+      ],
+      "steps": [
+        {
+          "title": "Stop and identify the damaged part",
+          "detail": "Do not ride. Determine whether the damaged threads are on the pedal spindle or crank arm."
+        },
+        {
+          "title": "Check pedal orientation",
+          "detail": "Confirm left- and right-hand pedal threads and check for cross-threading; do not force the pedal."
+        },
+        {
+          "title": "Refer repair",
+          "detail": "Have a qualified mechanic assess whether the crank or pedal requires replacement or an approved thread repair."
+        },
+        {
+          "title": "Verify installation",
+          "detail": "After authorized repair, check the pedal seats correctly and is tightened to the manufacturer specification before sign-off."
+        }
       ]
     },
     "IN-D005": {
@@ -7260,6 +8979,24 @@
       "tools": [],
       "bbb4": [
         "General inspection; consult component manufacturer service documentation"
+      ],
+      "steps": [
+        {
+          "title": "Remove bicycle from service",
+          "detail": "Do not ride if the hanger cannot be securely mounted or the frame interface is damaged."
+        },
+        {
+          "title": "Inspect attachment",
+          "detail": "With the teacher, inspect hanger, mounting bolts, and frame mounting point for cracks or stripped threads."
+        },
+        {
+          "title": "Determine approved repair",
+          "detail": "Consult the frame manufacturer or qualified mechanic. Replace a replaceable hanger only if the frame mount is sound."
+        },
+        {
+          "title": "Verify and approve",
+          "detail": "Check attachment and derailleur alignment after repair; obtain teacher approval before riding."
+        }
       ]
     }
   },
@@ -7423,10 +9160,6 @@
     "T040": {
       "name": "Threadlocker",
       "category": "General"
-    },
-    "T041": {
-      "name": "Hex Wrench Set",
-      "category": "Brakes"
     }
   }
 }
